@@ -21,5 +21,11 @@ See .github/workflows/eblagram-windows.yml in integration for the build recipes 
 ## Integration checks
 
 * Verify login on each network, server selection after restart, deep links, dialogs, forum topics and per-account switching. Layer 236 remains the Telegram schema. The layer 233 adapter supports legacy constructors and basic join and forum requests. Newer features require corresponding server support. compat_test.cpp exercises the generated dialog and draft readers.
-* Open Money on a server returning an empty public key and gram:<own ID>. Check the address and balance. Add Funds opens the copy menu for receiving an internal transfer. No fiat or blockchain funding is provided. Comments are stored unencrypted. Review the recipient and amount before confirming. Retry an uncertain transfer in the same form to reuse the transfer ID.
+* Open Money on a server returning an empty public key and gram:<own ID>. Check the address and balance. Receive opens the copy menu for receiving an internal transfer. No fiat or blockchain funding is provided. Comments are stored unencrypted. Review the recipient and amount before confirming. Retry an uncertain transfer in the same form to reuse the transfer ID.
 * Verify the standard wallet on other networks, themes, custom icons, streamer mode, channel feed and the Python runtime. These are manual integration tests. Inclusion of upstream source does not establish feature parity.
+
+[Матрица функций и границы проверок](FEATURES.ru.md). For the CI branch use feature/eblagram-ci in the integration checkout above. The internal wallet's Receive button opens the address menu. On Linux with GCC 14, Python 3, pkg-config and Qt 6 Core development files, run the offline checks from integration after applying the patch and initializing submodules:
+
+```sh
+bash eblagram/test-linux.sh ../desktop
+```
