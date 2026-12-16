@@ -2,7 +2,7 @@ name: eblaGram Windows x64
 on:
   workflow_dispatch:
   push:
-    branches: [feature/eblagram]
+    branches: [feature/eblagram, feature/eblagram-ci]
     paths:
       - '.github/workflows/eblagram-windows.yml'
       - 'eblagram/**'
@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: eblagram-windows-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   desktop:
@@ -37,6 +37,8 @@ jobs:
       - name: Apply eblaGram changes to the complete exDesktop source
         shell: pwsh
         run: |
+          git -C desktop apply --check ../integration/eblagram/eblagram.patch
+          if ($LASTEXITCODE) { throw 'Patch check failed' }
           git -C desktop apply --whitespace=nowarn ../integration/eblagram/eblagram.patch
           if ($LASTEXITCODE) { throw 'Patch failed' }
           if (!(Test-Path desktop/Telegram/SourceFiles/wallet/wallet_internal_gram.cpp)) { throw 'GRAM missing' }
@@ -209,9 +211,9 @@ jobs:
         shell: pwsh
         run: |
           $dir = "$env:OG_ROOT\desktop\out\Release"
-          $exe = @("eblaGram.exe", "Telegram.exe") | ForEach-Object { Join-Path $dir $_ } |
-            Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
-          if (!$exe) { throw "No release executable found" }
+          $exe = Join-Path $dir 'eblaGram.exe'
+          if (!(Test-Path $exe)) { throw 'Missing eblaGram.exe' }
+          if ((Get-Item $exe).VersionInfo.ProductName -ne 'eblaGram') { throw 'Wrong product name' }
           $reader = [IO.BinaryReader]::new([IO.File]::OpenRead($exe))
           try {
             if ($reader.ReadUInt16() -ne 0x5A4D) { throw 'Expected an executable' }
@@ -228,10 +230,19 @@ jobs:
           Copy-Item "$env:OG_ROOT\desktop\LICENSE" dist\LICENSE
           Copy-Item "$env:OG_ROOT\desktop\LEGAL" dist\LEGAL
           Copy-Item integration\eblagram\README.md dist\README.md
-          $hash = (Get-FileHash dist\eblaGram.exe -Algorithm SHA256).Hash
-          "$hash  eblaGram.exe" | Set-Content dist\SHA256SUMS.txt -Encoding ascii
-          "Commit $env:GITHUB_SHA" >> $env:GITHUB_STEP_SUMMARY
-          "SHA256 $hash" >> $env:GITHUB_STEP_SUMMARY
+          Copy-Item "$env:OG_ROOT\desktop\README.en.md" dist\exDesktop.md
+          Push-Location dist
+          try {
+            & .\python\python.exe -B -c "import sys, ssl, h2, cryptography, httpx, pathlib, ast; assert sys.version_info[:2] == (3,11); sys.path.insert(0,'python/tgws'); import proxy.tg_ws_proxy; ast.parse(pathlib.Path('python/extera/extera_host.py').read_text(encoding='utf-8'))"
+            if ($LASTEXITCODE) { throw 'Packaged Python check failed' }
+            $files = Get-ChildItem -File -Recurse | Sort-Object FullName
+            $files | ForEach-Object {
+              $name = [IO.Path]::GetRelativePath($PWD.Path, $_.FullName).Replace('\','/')
+              "$((Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash)  $name"
+            } | Set-Content SHA256SUMS.txt -Encoding utf8NoBOM
+            "Commit $env:GITHUB_SHA" >> $env:GITHUB_STEP_SUMMARY
+            "SHA256 $((Get-FileHash eblaGram.exe).Hash)" >> $env:GITHUB_STEP_SUMMARY
+          } finally { Pop-Location }
       - uses: actions/upload-artifact@v4
         with:
           name: eblaGram-Windows-x64
