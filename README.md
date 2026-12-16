@@ -1,25 +1,26 @@
 <p align="center">
-  <img src="media/readme/owpengram_splash.png" alt="OwpenGram" width="440">
+  <img src="media/readme/eblaGram_splash.png" alt="eblaGram" width="440">
 </p>
 
-# 💻 OwpenGram for Desktop
+# 💻 eblaGram for Desktop
 
 **One familiar app. Any server you trust.**
 
-OwpenGram for Desktop is a multi-server messenger built on a fast, familiar
+eblaGram for Desktop is a multi-server messenger built on a fast, familiar
 experience. Use the official network, your own private server, or any community
 node — each account independent, all in one app. Private by design, comfortable
 to use, and free from lock-in.
+Additionally, eblaGram features [exDesktop](https://github.com/metawka/exDesktop) functions.
 
-> 🪟🐧 **Available now for Windows and Linux** — grab a build from the
-> [Releases](https://github.com/owpengram/owpengram-desktop-client/releases)
-> tab. The web client is live at [web.owpengram.org](https://web.owpengram.org);
-> macOS is planned.
+> 🪟🐧 **Available now for Windows** — grab a build from the
+> [Releases](https://github.com/eblaGram/eblaGram-desktop-client/releases)
+> tab. The web client is live at https://web.lozhka.fun https://web.telegram.org/k;
+> macOS and Linux is planned.
 
 > 🔗 Built on **MTProto API layer 233**, on top of Telegram Desktop `v7.4.1`.
 
 <p align="center">
-  <img src="media/readme/desktop_hero.png" alt="OwpenGram Desktop — chats" width="880">
+  <img src="media/readme/desktop_hero.png" alt="eblaGram Desktop — chats" width="880">
 </p>
 
 ---
@@ -27,32 +28,18 @@ to use, and free from lock-in.
 ## 📥 Download
 
 Builds live in the
-[Releases](https://github.com/owpengram/owpengram-desktop-client/releases) tab.
+[Releases](https://github.com/eblaGram/eblaGram-desktop-client/releases) tab.
 
 | Platform | File | What it is |
 |---|---|---|
-| 🪟 Windows | `OwpenGram.exe` | **The client itself, no installer** — put it in a folder of its own and run it. Windows 10/11 x64, built against Qt 6 like the official Windows client. |
-| 🐧 Ubuntu / Debian | `OwpenGram.deb` | A real distro package for **Ubuntu 18.04+ / Debian 10+** — installs to `/usr/bin`, adds the app-menu entry with proper icons, the `tg://` and `owpg://` link handlers, and a D-Bus activation service. Install with `sudo apt install ./OwpenGram.deb`. |
-| 🐧 Any modern distro | `OwpenGram` | **Not an installer — the client binary itself.** `chmod +x OwpenGram && ./OwpenGram` and you're in. Qt, WebRTC and the X11/EGL client libraries are bundled and lazy-loaded, so it needs nothing but a current glibc. |
-| 🐧 Fedora, Arch, others | `OwpenGram-linux-x64.tar.gz` | The same binary plus [`install-linux.sh`](install-linux.sh), its icons and desktop files: unpack and run `./install-linux.sh ./OwpenGram` for the app-menu entry and link handlers under `~/.local`, no root needed. |
-
-All Linux files come out of the same portable build, so pick by taste: the
-`.deb` if you want OwpenGram registered as an installed app, the bare binary if
-you'd rather keep it self-contained or your distro isn't Debian-based. On a
-Debian-based distro you can use either.
+| 🪟 Windows | `eblaGram.exe` | **The client itself, no installer** — put it in a folder of its own and run it. Windows 10/11 x64, built against Qt 6 like the official Windows client. |
 
 `tg://` and `owpg://` links work in both cases — the app registers itself as
 their handler on first launch, no install step involved. What the `.deb` adds is
 the desktop integration around that: an entry in the application menu with the
-right name and icons, `OwpenGram` on your `PATH`, D-Bus activation, and a fixed
+right name and icons, `eblaGram` on your `PATH`, D-Bus activation, and a fixed
 install path, so the link handler doesn't break the day you move the binary
 somewhere else.
-
-Want that integration without a package — on Arch, Fedora, anything — run
-[`install-linux.sh`](install-linux.sh) next to the binary. It does the same
-thing under `~/.local`, no root needed, and re-running it after an update
-refreshes the installed copy.
-
 ## 🔄 Updates
 
 The client updates itself from the project's GitHub releases: it compares the
@@ -65,9 +52,9 @@ are in [docs/updates.md](docs/updates.md). A build made with release number
 
 ## 🚀 Try it without setting up anything
 
-We run a **public OwpenGram server**, and it is already built into this client —
+We run a **public eblaGram server**, and it is already built into this client —
 no address to type, no key to paste, no Docker. Install the app, and on the
-server-selection screen at login pick **OwpenGram** instead of Telegram, then
+server-selection screen at login pick **eblaGram** instead of Telegram, then
 sign in as usual.
 
 That account sits alongside your Telegram one, so you can try the project
@@ -87,10 +74,10 @@ it in the same app and keep both.
 ## 🌐 How multi-server works
 
 Every account is tied to a server, and you choose that server when you sign in.
-OwpenGram comes with ready-to-use options:
+eblaGram comes with ready-to-use options:
 
 - **Telegram** — the official network (use your normal Telegram account)
-- **OwpenGram** — our public server, live and ready to use, already in the list
+- **eblaGram** — our public server, live and ready to use, already in the list
 - **Custom** — any server you or your community runs
 
 Add several accounts on different servers and they stay cleanly separated —
@@ -114,7 +101,7 @@ On the **server selection screen** (shown when you log in or add a new account),
 click **➕ Add server** and type the address — `chat.example.com:2398`, or
 `203.0.113.10:2398`. That is the only field you have to fill in.
 
-The client then asks the server who it is (`/owpengram/server-info` on that same
+The client then asks the server who it is (`/eblaGram/server-info` on that same
 port) and fills in the rest by itself: RSA public key, data-centre id, and the
 name, description and icon the server's operator set. Rename it or swap the icon
 if you like — those are yours to edit. Save, pick the server, log in as usual.
@@ -137,89 +124,23 @@ anything. Only those cosmetics — host, port, key and DC id are never touched
 after you've saved them.
 
 Don't have a server yet? Spin one up in one command:
-👉 [owpengram-server](https://github.com/owpengram/owpengram-server)
+👉 [owpengram-server](https://github.com/OwpenGram/OwpenGram-server)
 
-## 🛠️ Build (Windows)
+## 📦 Part of the eblaGram project
 
-Run the interactive build script — double-click it or run from a terminal:
-
-```bat
-build-windows.bat
-```
-
-It guides you through API credentials, submodules, `prepare`, `configure` and the
-MSBuild step, and remembers your answers in `.owpengram-build.local.json`
-(gitignored). It also asks for the build's **release number** (`N` or `N.M`, as
-in the GitHub tag `ON` / `ON.M`); blank means a local build without self-update, and the
-`OWPENGRAM_BUILD` environment variable skips the question.
-
-**Requirements:** Visual Studio 2022 Build Tools with the MSVC 14.44 (v143)
-toolset, Python 3.10, Git. x64 builds against **Qt 6**, the upstream default
-since tdesktop 7.3.5. Libraries and the app must be built with the same MSVC
-toolset, or the final link fails. For manual steps and other platforms,
-see `docs/building-win.md` and the upstream
-[Telegram Desktop](https://github.com/telegramdesktop/tdesktop) build docs.
-
-## 🐧 Build (Linux)
-
-Two modes, same script:
-
-```bash
-scripts/build-linux.sh            # native, Release (default)
-scripts/build-linux.sh --debug    # native, Debug
-scripts/build-linux.sh --docker   # portable, Release
-```
-
-**Native** builds against this machine's system libraries (the same packaged
-mode Arch's own `telegram-desktop` uses). Fast, and fine for local work — but
-the binary is tied to this machine's exact Qt/glibc, so it is not what you
-distribute. It installs missing pacman dependencies, builds `tde2e` locally,
-initializes submodules, and uses `mold` when available. Output: `out/OwpenGram`.
-
-**Portable** (`--docker`) builds inside the official Rocky Linux 8 image, so the
-result runs on essentially any Linux from the last ~6 years (Ubuntu 18.04+,
-Debian 10+). Slower — it compiles Qt and WebRTC from scratch once. Output:
-`out-docker/Release/OwpenGram`. This is the binary the Releases tab ships, and the one
-the `.deb` is built from. From Windows, `build-linux.bat` runs the same thing
-through WSL2 + Docker Desktop.
-
-Then, optionally:
-
-```bash
-./install-linux.sh          # per-user install into ~/.local (no root)
-./package-deb-linux.sh      # -> owpengram-desktop_<version>_amd64.deb
-```
-
-For a release build set the release number and, on a machine with little RAM
-per core, the compile job count: `OWPENGRAM_BUILD=10 OWPENGRAM_BUILD_JOBS=4
-scripts/build-linux.sh --docker`. Releases ship the package as `OwpenGram.deb`
-and the binary as `OwpenGram` — the built-in updater looks for exactly those
-names.
-
-`install-linux.sh` gives you the app-menu entry, icons, D-Bus service and a
-`~/.local/bin/OwpenGram` on `PATH` without touching system directories;
-`package-deb-linux.sh` produces the release `.deb` and needs only `dpkg-deb` —
-it runs fine on Arch.
-
-**Requirements:** native mode — Arch/Manjaro (pacman-based) or a distro with
-equivalent packages, CMake, Ninja, Git. Portable mode — Docker.
-
-## 📦 Part of the OwpenGram project
-
-- 🚀 [Server](https://github.com/owpengram/owpengram-server)
-- 🤖 [Android client](https://github.com/owpengram/owpengram-android-client)
+- 🚀 [Server](https://github.com/OwpenGram/OwpenGram-server)
+- 🤖 [Android client] We don’t have one, but we’re planning on it.
 - 🌐 [Web client](https://github.com/owpengram/owpengram-web-client)
 - 🎁 [Gift packs](https://github.com/owpengram/owpengram-giftpacks)
 - 🏢 [GitHub organization](https://github.com/owpengram)
 
 ## 💬 Community
 
-- 📢 Channel: [@owpengram](https://t.me/owpengram)
-- 💬 Chat: [Join the discussion](https://t.me/+sVB6Ymv70jEwNTAy)
+- 📢 Channel: [@eblaGram](https://t.me/eblaGram)
 
 ## 📄 License
 
-Based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) —
+Based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) and [exDesktop](https://github.com/metawka/exDesktop) —
 **GPLv3 with the OpenSSL exception** ([LICENSE](LICENSE)).
 
 ### Third-party
@@ -253,7 +174,9 @@ Based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) —
 * Gumbo ([Apache License 2.0](https://github.com/google/gumbo-parser/blob/master/COPYING))
 * QuickJS-ng ([MIT License](https://github.com/quickjs-ng/quickjs/blob/master/LICENSE))
 * FrequencyWords by Hermit Dave ([Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
+* [exDesktop](https://github.com/metawka/exDesktop)
+* [Telegram Desktop](https://github.com/telegramdesktop/tdesktop)
 
 ---
 
-⭐ If OwpenGram is useful to you, a star on GitHub helps a lot.
+⭐ If eblaGram is useful to you, a star on GitHub helps a lot.
