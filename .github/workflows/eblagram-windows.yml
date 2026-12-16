@@ -189,7 +189,7 @@ jobs:
           $env:CMAKE_BUILD_PARALLEL_LEVEL = '2'
           $env:_LINK_ = '/CGTHREADS:1 /INCREMENTAL:NO /DEBUG:NONE'
           foreach ($jobs in @(2,1)) {
-            $env:_CL_ = "/MP$jobs /diagnostics:classic"
+            $env:_CL_ = "/MP$jobs"
             $log = "$env:OG_ROOT\desktop\logs\msbuild-$jobs.log"
             $argsList = @('out\Telegram.sln','/t:Telegram','/p:Configuration=Release',"/p:CL_MPCount=$jobs",'/m:1','/p:UseStructuredOutput=false','/p:StructuredOutput=false','/nr:false','/v:minimal')
             $proc = Start-Process -FilePath $builder -ArgumentList $argsList -RedirectStandardOutput $log -RedirectStandardError "$log.stderr" -PassThru -NoNewWindow
