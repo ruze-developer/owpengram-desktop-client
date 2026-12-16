@@ -13,7 +13,7 @@ to use, and free from lock-in.
 Additionally, eblaGram features [exDesktop](https://github.com/metawka/exDesktop) functions.
 
 > 🪟🐧 **Available now for Windows** — grab a build from the
-> [Releases](https://github.com/eblaGram/eblaGram-desktop-client/releases)
+> [Releases](https://github.com/ruze-developer/owpengram-desktop-client/releases)
 > tab. The web client is live at https://web.lozhka.fun https://web.telegram.org/k;
 > macOS and Linux is planned.
 
@@ -28,7 +28,7 @@ Additionally, eblaGram features [exDesktop](https://github.com/metawka/exDesktop
 ## 📥 Download
 
 Builds live in the
-[Releases](https://github.com/eblaGram/eblaGram-desktop-client/releases) tab.
+[Releases](https://github.com/ruze-developer/owpenGram-desktop-client/releases) tab.
 
 | Platform | File | What it is |
 |---|---|---|
@@ -99,7 +99,7 @@ behind pointing at a host that no longer exists.
 
 On the **server selection screen** (shown when you log in or add a new account),
 click **➕ Add server** and type the address — `chat.example.com:2398`, or
-`203.0.113.10:2398`. That is the only field you have to fill in.
+`48.102.206.129:2398`. That is the only field you have to fill in.
 
 The client then asks the server who it is (`/eblaGram/server-info` on that same
 port) and fills in the rest by itself: RSA public key, data-centre id, and the
