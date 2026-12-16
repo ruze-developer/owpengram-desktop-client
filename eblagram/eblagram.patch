@@ -50,7 +50,7 @@ index 00000000..051db47e
 +    </g>
 +</svg>
 diff --git a/Telegram/Resources/langs/lang.strings b/Telegram/Resources/langs/lang.strings
-index 3f203b26..ee359d02 100644
+index 3f203b26..b2b0272b 100644
 --- a/Telegram/Resources/langs/lang.strings
 +++ b/Telegram/Resources/langs/lang.strings
 @@ -28,9 +28,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -83,6 +83,15 @@ index 3f203b26..ee359d02 100644
  "lng_proxy_incorrect_secret" = "This proxy link uses invalid **secret** parameter. Please contact the proxy provider and ask him to update MTProxy source code and configure it with a correct **secret** value. Then let him provide a new link.";
  "lng_proxy_check_ip_warning_title" = "Warning";
  "lng_proxy_check_ip_warning" = "This will expose your IP address to the admin of the proxy server.";
+@@ -406,7 +406,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_edit_caption_attach" = "Sorry, you can't attach new media while editing a message.";
+ "lng_edit_caption_voice" = "Sorry, you can't edit messages when you have an unsent voice message.";
+ 
+-"lng_intro_about" = "Unofficial Windows client based on Telegram Desktop.\nMaintained independently.";
++"lng_intro_about" = "eblaGram for Windows.\nTelegram and independent servers in one app.";
+ "lng_start_msgs" = "Start Messaging";
+ 
+ "lng_intro_next" = "Next";
 @@ -702,7 +702,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
  "lng_settings_qt_frame" = "Use Qt window frame";
  "lng_settings_auto_start" = "Launch Telegram when system starts";
@@ -193,6 +202,289 @@ index 3f203b26..ee359d02 100644
  "lng_wallet_protection_open_warning_nolock" = "Anyone who gains access to this computer will be able to steal your wallet's funds.\n\nYou can change this later from Passcode Lock in the wallet menu.";
  "lng_wallet_protection_open_confirm" = "Store anyway";
  "lng_wallet_protection_create_about" = "This passcode protects your wallet key on this device. It does not lock Telegram until you turn that on in Settings.";
+@@ -9485,7 +9485,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_tgw_log" = "Widget log";
+ "lng_tgw_copied" = "Copied: {text}";
+ "lng_in_dlg_widget" = "Widget";
+-"lng_exd_title" = "exDesktop Settings";
++"lng_exd_title" = "eblaGram Settings";
+ "lng_exd_categories" = "Categories";
+ "lng_exd_links" = "Links";
+ "lng_exd_general" = "General";
+@@ -9499,7 +9499,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_crowdin" = "Translate";
+ "lng_exd_badge_developer" = "{name} is the developer of exDesktop.";
+ "lng_exd_badge_resource" = "{name} is an official exDesktop resource.";
+-"lng_exd_port" = "exDesktop";
++"lng_exd_port" = "eblaGram";
+ "lng_exd_port_developer" = "Developer";
+ "lng_exd_translate_messages" = "Translate Messages";
+ "lng_exd_translate_button" = "Show Translate Button";
+@@ -9620,10 +9620,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_export" = "Export Settings";
+ "lng_exd_import" = "Import Settings";
+ "lng_exd_reset" = "Reset Settings";
+-"lng_exd_reset_sure" = "All exDesktop settings will be restored to their default values.";
++"lng_exd_reset_sure" = "All eblaGram settings will be restored to their default values.";
+ "lng_exd_exported" = "Settings exported.";
+ "lng_exd_imported" = "Settings imported.";
+-"lng_exd_import_failed" = "The file does not contain exDesktop settings.";
++"lng_exd_import_failed" = "The file does not contain eblaGram settings.";
+ "lng_exd_ai_chat" = "AI Chat";
+ "lng_exd_ai_model" = "AI Chat Model";
+ "lng_exd_ai_model_flash" = "Gemini 2.5 Flash";
+@@ -9649,7 +9649,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_md3_view_about" = "Font changes apply after restart.";
+ "lng_exd_md3_restart" = "Appearance changes apply after restart.";
+ "lng_exd_md3_intro_title" = "New appearance";
+-"lng_exd_md3_intro_text" = "exDesktop now uses Material Design 3. The Telegram interface can be restored here or in the appearance settings.";
++"lng_exd_md3_intro_text" = "eblaGram now uses Material Design 3. The Telegram interface can be restored here or in the appearance settings.";
+ "lng_exd_md3_intro_keep" = "Keep Material Design 3";
+ "lng_exd_md3_intro_revert" = "Telegram interface";
+ "lng_exd_md3_rounded_selection" = "Rounded chat selection";
+@@ -9687,7 +9687,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_perm_details_code" = "Call:";
+ "lng_exd_perm_request_system_short" = "System function";
+ "lng_exd_kpm_nav" = "KPM Catalog";
+-"lng_exd_catalog_nav" = "exDesktop Catalog";
++"lng_exd_catalog_nav" = "eblaGram Catalog";
+ "lng_exd_home_show" = "Show";
+ "lng_exd_home_hide" = "Hide";
+ "lng_exd_home_unread" = "Unread chats";
+@@ -9696,7 +9696,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_home_recommended" = "Recommended";
+ "lng_exd_home_rec_news" = "News";
+ "lng_exd_home_rec_news_about" = "Posts from your channels in one feed.";
+-"lng_exd_home_rec_catalog_about" = "Plugins optimized for exDesktop.";
++"lng_exd_home_rec_catalog_about" = "Plugins optimized for eblaGram.";
+ "lng_exd_home_rec_ai_about" = "Ask questions and draft texts.";
+ "lng_exd_home_read_all" = "Read all";
+ "lng_exd_home_hotkeys" = "Ctrl+K search  ·  Ctrl+0 Saved Messages";
+@@ -9704,8 +9704,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_md3_home_summary" = "Summary on home screen";
+ "lng_exd_catalog_publish" = "Publish a plugin";
+ "lng_exd_catalog_port" = "Request a port";
+-"lng_exd_kpm_optimize_about" = "KPM plugins are made for Android and need manual or AI optimization to run well on desktop. Plugins already optimized for exDesktop are in the exDesktop Catalog.";
+-"lng_exd_catalog_title" = "exDesktop Catalog";
++"lng_exd_kpm_optimize_about" = "KPM plugins are made for Android and need manual or AI optimization to run well on desktop. Plugins already optimized for eblaGram are in the eblaGram Catalog.";
++"lng_exd_catalog_title" = "eblaGram Catalog";
+ "lng_exd_catalog_moderated" = "Published and checked in @exDesktopPlugins";
+ "lng_exd_kpm_title" = "KPM Catalog";
+ "lng_exd_kpm_search" = "Search Catalog";
+@@ -9730,7 +9730,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_kpm_download_failed" = "Failed to download the plugin";
+ "lng_exd_kpm_bad_signature" = "The plugin file failed signature verification";
+ "lng_exd_kpm_notice_title" = "KPM Catalog";
+-"lng_exd_kpm_notice_text" = "The catalog is moderated by the Kangel Plugin Manager team. Plugins are reviewed by this team, not by the exDesktop developers.";
++"lng_exd_kpm_notice_text" = "The catalog is moderated by the Kangel Plugin Manager team. Plugins are reviewed by this team, not by the eblaGram developers.";
+ "lng_exd_kpm_notice_ok" = "Got It";
+ "lng_exd_kpm_moderated" = "Moderated by the Kangel Plugin Manager team";
+ "lng_exd_perm_key_messages_read" = "Read Messages";
+@@ -9827,9 +9827,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_plugin_ported_os" = "Ported from Android with AI for {os}";
+ "lng_exd_plugins_actions" = "Plugin actions";
+ "lng_exd_unknown_risk_title" = "Risks";
+-"lng_exd_unknown_risk_account" = "The plugin works on behalf of your account: it can read chats and send messages. A malicious plugin can harm you through the account even with the protection of exDesktop.";
++"lng_exd_unknown_risk_account" = "The plugin works on behalf of your account: it can read chats and send messages. A malicious plugin can harm you through the account even with the protection of eblaGram.";
+ "lng_exd_unknown_risk_check" = "Download plugins only from official sources. If part of the code is encrypted or unreadable, do not use the plugin.";
+-"lng_exd_unknown_protect_title" = "Protection of exDesktop";
++"lng_exd_unknown_protect_title" = "Protection of eblaGram";
+ "lng_exd_unknown_protect_guard" = "PluginGuard checks the code before installation";
+ "lng_exd_unknown_protect_sandbox" = "Session files, other plugins, browsers and wallets are not accessible to the plugin";
+ "lng_exd_unknown_protect_permissions" = "Internet access and folders outside the plugin folder are requested separately";
+@@ -9910,10 +9910,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_port_mode" = "Mode";
+ "lng_exd_port_mode_agent" = "Check and fix";
+ "lng_exd_port_mode_single" = "Single request";
+-"lng_exd_port_about" = "Android plugins are rewritten for exDesktop by the model of the selected service with the user's API key. The result is installed as a separate plugin. Weak and local models produce worse results.";
++"lng_exd_port_about" = "Android plugins are rewritten for eblaGram by the model of the selected service with the user's API key. The result is installed as a separate plugin. Weak and local models produce worse results.";
+ "lng_exd_plugin_partial" = "Works partially";
+ "lng_exd_plugin_partial_title" = "Unavailable on Desktop";
+-"lng_exd_plugin_partial_about" = "The plugin modifies Android interface elements. The following functions do not work in exDesktop:";
++"lng_exd_plugin_partial_about" = "The plugin modifies Android interface elements. The following functions do not work in eblaGram:";
+ "lng_exd_plugin_permissions" = "Permissions";
+ "lng_exd_plugin_perm_allowed" = "Allowed";
+ "lng_exd_plugin_perm_denied" = "Denied";
+@@ -9923,8 +9923,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_plugin_perm_reset_all" = "Reset All Permissions";
+ "lng_exd_plugin_perm_reset_all_sure" = "Reset all permissions of this plugin? It will request them again.";
+ "lng_exd_plugin_perm_about" = "Sending protected data is always blocked. Domains and folders listed above can be reset to request access again.";
+-"lng_exd_plugin_desktop" = "Optimized for exDesktop";
+-"lng_exd_plugin_desktop_short" = "For exDesktop";
++"lng_exd_plugin_desktop" = "Optimized for eblaGram";
++"lng_exd_plugin_desktop_short" = "For eblaGram";
+ "lng_exd_plugin_ported" = "Ported from Android with AI";
+ "lng_exd_badge_unique" = "the only one of its kind";
+ "lng_exd_badge_holders#one" = "{count} user has this badge";
+@@ -9940,7 +9940,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_jump_streamer_off" = "Disable Streamer Mode";
+ "lng_exd_jump_ghost_on" = "Enable Ghost Mode";
+ "lng_exd_jump_ghost_off" = "Disable Ghost Mode";
+-"lng_exd_plugins_dll_failed" = "Python engine could not be loaded (code {code}). Reinstall exDesktop with the installer or install Microsoft Visual C++ Redistributable 2015-2022 x64.";
++"lng_exd_plugins_dll_failed" = "Python engine could not be loaded (code {code}). Reinstall eblaGram with the installer or install Microsoft Visual C++ Redistributable 2015-2022 x64.";
+ "lng_exd_ayu_features_about" = "Ghost mode, saved deleted messages and edit history.";
+ "lng_exd_badge_box_number" = "Badge #{number}";
+ "lng_exd_badge_info_owner" = "Owner";
+@@ -9966,7 +9966,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_sync_clear" = "Delete Cloud Copy";
+ "lng_exd_sync_auto" = "Auto Sync";
+ "lng_exd_sync_keys" = "Include API Keys";
+-"lng_exd_sync_about" = "exDesktop settings and presets are stored in the Telegram cloud via @exDesktop_bot and are available on other devices with this account.";
++"lng_exd_sync_about" = "eblaGram settings and presets are stored in the Telegram cloud via @exDesktop_bot and are available on other devices with this account.";
+ "lng_exd_sync_uploaded" = "Settings uploaded to the cloud";
+ "lng_exd_sync_restored" = "Settings restored. Some changes apply after restart.";
+ "lng_exd_sync_cleared" = "Cloud copy deleted";
+@@ -9975,12 +9975,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_sync_restore_sure" = "Current settings will be replaced with the cloud copy.";
+ "lng_exd_sync_clear_sure" = "The settings copy in the cloud will be deleted.";
+ "lng_exd_presets" = "Settings Presets";
+-"lng_exd_presets_about" = "A preset stores the current exDesktop settings under a name and syncs together with them.";
++"lng_exd_presets_about" = "A preset stores the current eblaGram settings under a name and syncs together with them.";
+ "lng_exd_presets_save" = "Save Current Settings";
+ "lng_exd_presets_name" = "Preset name";
+ "lng_exd_presets_empty" = "No saved presets";
+ "lng_exd_presets_apply" = "Apply";
+-"lng_exd_presets_apply_about" = "exDesktop settings will be replaced with the values from the preset.";
++"lng_exd_presets_apply_about" = "eblaGram settings will be replaced with the values from the preset.";
+ "lng_exd_presets_delete" = "Delete";
+ "lng_exd_presets_applied" = "Preset \"{name}\" applied";
+ "lng_exd_presets_saved" = "Preset saved";
+@@ -10105,7 +10105,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_clear_deleted_chat" = "Clear Deleted Messages";
+ "lng_exd_clear_deleted_chat_sure" = "Saved deleted messages of this chat will be removed from the client data.";
+ "lng_exd_save_ttl" = "Save view-once media";
+-"lng_exd_save_ttl_about" = "Downloads / exDesktop / View Once";
++"lng_exd_save_ttl_about" = "Downloads / eblaGram / View Once";
+ "lng_exd_link_hint_hidden" = "The link leads to a different address than its text";
+ "lng_exd_link_hint_open" = "Open";
+ "lng_exd_link_hint_title" = "Suspicious link";
+@@ -10181,7 +10181,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_ayu_edit_history" = "Save Edit History";
+ "lng_exd_ai_typing" = "typing...";
+ "lng_exd_ai_hide" = "Hide (Move to Plugins)";
+-"lng_exd_ai_moved" = "AI Chat is moved to exDesktop settings.";
++"lng_exd_ai_moved" = "AI Chat is moved to eblaGram settings.";
+ "lng_exd_ai_show_main" = "Show in Main Settings";
+ "lng_exd_cat_ai_about" = "Chat with AI, providers and models";
+ "lng_exd_ai_main_button" = "Button in main settings";
+@@ -10302,8 +10302,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_donate_card" = "Bank Card (Russia)";
+ "lng_exd_beta" = "beta";
+ "lng_exd_default_client" = "Default Client for Links";
+-"lng_exd_default_client_about" = "tg://, tonsite:// and ton:// links open in exDesktop.";
+-"lng_exd_default_client_done" = "exDesktop is set as the default client.";
++"lng_exd_default_client_about" = "tg://, tonsite:// and ton:// links open in eblaGram.";
++"lng_exd_default_client_done" = "eblaGram is set as the default client.";
+ "lng_exd_streamer_hotkey_manual" = "Or enter manually, for example Ctrl+PrtSc";
+ "lng_exd_ayu_save_bots" = "Save in Bot Chats";
+ "lng_exd_deleted_mark" = "Deleted Mark";
+@@ -10328,7 +10328,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_premium_gemini_set" = "Set";
+ "lng_exd_premium_about" = "Saved Messages tags, folder colors and AI Tools are stored and checked by the server and require a real Premium subscription. Transcription through Telegram without Premium is limited to a few trial attempts.";
+ "lng_exd_premium_wizard_text" = "Premium features that work without a subscription.";
+-"lng_exd_premium_wizard_about" = "For transcription without a subscription choose Gemini and enter a key from aistudio.google.com. Settings are available in exDesktop settings, Chats section.";
++"lng_exd_premium_wizard_about" = "For transcription without a subscription choose Gemini and enter a key from aistudio.google.com. Settings are available in eblaGram settings, Chats section.";
+ "lng_exd_ayu_ghost_mode" = "Ghost mode";
+ "lng_exd_ayu_ghost_stories" = "Do not send story views";
+ "lng_exd_ayu_ghost_offline" = "Send offline status after any action";
+@@ -10425,7 +10425,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_badge_trusted" = "{name} is a trusted source of exDesktop plugins.";
+ "lng_exd_plugins_sdk" = "Plugin SDK";
+ "lng_exd_plugins_sdk_version" = "exteraGram SDK";
+-"lng_exd_plugins_engine" = "exDesktop plugin engine";
++"lng_exd_plugins_engine" = "eblaGram plugin engine";
+ "lng_exd_changelog_title" = "Changelog";
+ "lng_exd_changelog_loading" = "Loading...";
+ "lng_exd_changelog_failed" = "Could not load the changelog. Check your connection.";
+@@ -10439,7 +10439,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_user_deleted_write" = "This account has been deleted.";
+ "lng_exd_user_unavailable_write" = "This account is unavailable.";
+ "lng_exd_plugin_danger_title" = "Dangerous Plugin";
+-"lng_exd_plugin_danger_text" = "The code of this plugin is encrypted or obfuscated, so its contents cannot be checked. Such a plugin is completely unsafe and cannot be installed. Contact the plugin developer or the exDesktop developers.";
++"lng_exd_plugin_danger_text" = "The code of this plugin is encrypted or obfuscated, so its contents cannot be checked. Such a plugin is completely unsafe and cannot be installed. Contact the plugin developer or the eblaGram developers.";
+ "lng_exd_plugin_unknown_blocked" = "This plugin was not found in trusted sources. Installing plugins from unknown sources is turned off in plugin settings.";
+ "lng_exd_plugin_checking_source" = "Checking the plugin source";
+ "lng_exd_unknown_warning" = "Download plugins only from official sources. Always check the code of a plugin before installing it, for example by sending its file to any AI model for review. If part of the code is encrypted or unreadable, do not use the plugin.\n\nA plugin has full access to your account and device. A malicious plugin can steal your data, sessions and cookies or take over your account.";
+@@ -10497,14 +10497,14 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_notify_sound" = "Notification sound";
+ "lng_exd_notify_sound_default" = "Default";
+ "lng_exd_notify_sound_reset" = "Restore default sound";
+-"lng_exd_notify_about" = "The position applies to exDesktop notifications. The sound file is used for all chats without their own sound.";
+-"lng_exd_wizard_welcome" = "Welcome to exDesktop!";
++"lng_exd_notify_about" = "The position applies to eblaGram notifications. The sound file is used for all chats without their own sound.";
++"lng_exd_wizard_welcome" = "Welcome to eblaGram!";
+ "lng_exd_wizard_welcome_text" = "Unofficial Telegram client with features from community mobile clients.";
+ "lng_exd_wizard_setup" = "Set Up";
+ "lng_exd_wizard_icon" = "App Icon";
+ "lng_exd_wizard_next" = "Next";
+ "lng_exd_wizard_settings" = "Main Settings";
+-"lng_exd_wizard_settings_about" = "All options are available in exDesktop settings.";
++"lng_exd_wizard_settings_about" = "All options are available in eblaGram settings.";
+ "lng_exd_wizard_finish" = "Finish";
+ "lng_exd_cat_appearance_about" = "Icon, chat list, folders, navigation";
+ "lng_exd_cat_messages" = "Messages";
+@@ -10523,11 +10523,11 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_cat_support_about" = "Badge, donation, links";
+ "lng_exd_badge_invite_support" = "Support the development too?";
+ "lng_exd_badge_invite_get" = "Want a badge of your own? Support the development!";
+-"lng_exd_ws_proxy_about" = "Connection to Telegram through WebSocket via the built-in tg-ws-proxy. The proxy runs locally and is configured automatically.";
++"lng_exd_ws_proxy_about" = "The built-in WebSocket proxy is used only for Telegram. Accounts on other servers do not use it.";
+ "lng_exd_round_video_send" = "Send as Round Video";
+ "lng_exd_full_members" = "Members in Groups with Hidden List";
+ "lng_exd_full_members_about" = "The group profile shows administrators and message authors when the member list is hidden.";
+-"lng_exd_ws_proxy" = "Use tg-ws-proxy";
++"lng_exd_ws_proxy" = "TgWsProxy for Telegram";
+ "lng_exd_round_video" = "Round Video";
+ "lng_exd_round_video_hint" = "Drag the circle to move the area. Use the mouse wheel to resize it.";
+ "lng_exd_round_video_preparing" = "The video is being prepared for sending.";
+@@ -10613,9 +10613,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_streamer_capture_black" = "Black Window";
+ "lng_exd_streamer_capture_hidden" = "Hidden Window";
+ "lng_exd_streamer_capture_about" = "Screenshots, OBS and screen sharing get a black or empty window instead of the client.";
+-"lng_exd_update" = "Update exDesktop";
++"lng_exd_update" = "Update eblaGram";
+ "lng_exd_streamer_row_about" = "Click the title to choose what to hide. The switch turns the mode on and off.";
+-"lng_exd_streamer_preview_bio" = "Bio: exDesktop Developer";
++"lng_exd_streamer_preview_bio" = "Bio: eblaGram Developer";
+ "lng_exd_streamer_preview_private" = "Continue with it tomorrow";
+ "lng_exd_streamer_preview_channel" = "Work on the release is nearly complete. The latest version is always available on our GitHub!";
+ "lng_exd_streamer_private_title" = "Private Chats";
+@@ -10676,7 +10676,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_plugins_runtime_python" = "Python 3.11 Runtime";
+ "lng_exd_plugins_runtime_running" = "Running";
+ "lng_exd_plugins_runtime_stopped" = "Stopped";
+-"lng_exd_plugins_runtime_about" = "exteraGram plugins run on the computer through the exDesktop engine, compatible with exteraGram SDK.";
++"lng_exd_plugins_runtime_about" = "exteraGram plugins run on the computer through the eblaGram engine, compatible with exteraGram SDK.";
+ "lng_exd_plugins_unknown_allow" = "Allow";
+ "lng_exd_plugins_unknown_warning" = "You are agreeing to install plugins from unknown sources. Every plugin has:\n\n**Full access to your account**\nAct on your behalf: read, send and delete messages.\n\n**App files and data**\nRead cached chats, media, settings and authorization data.\n\n**Unrestricted code**\nRun any code and send anything to any server.\n\nA malicious plugin can take over your account.";
+ "lng_exd_plugins_shared" = "Plugin file sent";
+@@ -10737,7 +10737,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_premium_emoji_about" = "Premium emoji without Premium, visible to compatible clients.";
+ "lng_exd_chat_not_found" = "The chat is not loaded on this device.";
+ "lng_exd_unofficial_title" = "Unofficial Client";
+-"lng_exd_unofficial_text" = "exDesktop is an unofficial Windows client built from Telegram Desktop sources. It is maintained independently.";
++"lng_exd_unofficial_text" = "eblaGram is an independent client based on Telegram Desktop, exDesktop and OwpenGram.";
+ "lng_exd_welcome_supported" = "The client is maintained and kept up to date.";
+ "lng_exd_welcome_features" = "The client includes a wide range of custom features. More improvements are in progress.";
+ "lng_exd_welcome_help" = "The project is looking for developers.";
+@@ -10754,7 +10754,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_plugins_open_settings" = "Plugin Settings";
+ "lng_exd_plugins_delete" = "Delete Plugin";
+ "lng_exd_plugins_delete_sure" = "The plugin and its settings will be deleted.";
+-"lng_exd_plugins_bad_file" = "The file is not an exDesktop plugin.";
++"lng_exd_plugins_bad_file" = "The file is not an eblaGram plugin.";
+ "lng_exd_plugins_install_title" = "Install Plugin";
+ "lng_exd_plugins_trusted_source" = "Trusted source";
+ "lng_exd_plugins_unknown_source" = "Unknown source";
+@@ -10817,7 +10817,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ "lng_exd_badge_kind_second" = "Additional badge";
+ "lng_exd_search_link_copied" = "Link copied";
+ "lng_exd_auto_pause" = "Auto-Pause";
+-"lng_exd_auto_pause_about" = "Pauses media playback when exDesktop is minimized.";
++"lng_exd_auto_pause_about" = "Pauses media playback when eblaGram is minimized.";
+ "lng_story_post_button" = "Post Story";
+ "lng_story_add_button" = "Add Story";
+ "lng_story_post_title" = "New Story";
 @@ -10965,3 +10965,61 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
  "lng_dictation_original" = "Restore Original";
  
@@ -396,6 +688,35 @@ index 78ad1b96..b59d2fce 100644
  		}
  	} break;
  
+diff --git a/Telegram/SourceFiles/boxes/about_box.cpp b/Telegram/SourceFiles/boxes/about_box.cpp
+index 401b1743..2f7a6438 100644
+--- a/Telegram/SourceFiles/boxes/about_box.cpp
++++ b/Telegram/SourceFiles/boxes/about_box.cpp
+@@ -49,11 +49,11 @@ rpl::producer<TextWithEntities> Text2() {
+ 		lt_gpl_link,
+ 		rpl::single(tr::link(
+ 			"GNU GPL",
+-			"https://github.com/metawka/exDesktop/blob/main/LICENSE")),
++			"https://github.com/ruze-developer/owpengram-desktop-client/blob/feature/eblagram-ci/LICENSE")),
+ 		lt_github_link,
+ 		rpl::single(tr::link(
+ 			"GitHub",
+-			"https://github.com/metawka/exDesktop")),
++			"https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram")),
+ 		tr::marked);
+ }
+ 
+@@ -61,8 +61,8 @@ rpl::producer<TextWithEntities> Text3() {
+ 	return tr::lng_exd_about_links(
+ 		lt_site_link,
+ 		rpl::single(tr::link(
+-			"exdesktop.xyz",
+-			"https://exdesktop.xyz")),
++			"eblaGram",
++			"https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram")),
+ 		lt_channel_link,
+ 		rpl::single(tr::link("@exDesktop", "https://t.me/exDesktop")),
+ 		lt_chat_link,
 diff --git a/Telegram/SourceFiles/boxes/owpengram_add_server_box.cpp b/Telegram/SourceFiles/boxes/owpengram_add_server_box.cpp
 new file mode 100644
 index 00000000..e992a0fe
@@ -2776,6 +3097,19 @@ index da3a87f3..e371d543 100644
  	bool _systemAccentColorEnabled = false;
  	rpl::variable<WindowTitleContent> _windowTitleContent;
  	WindowPosition _windowPosition; // per-window
+diff --git a/Telegram/SourceFiles/core/crash_report_window.cpp b/Telegram/SourceFiles/core/crash_report_window.cpp
+index 5e02730a..6357e200 100644
+--- a/Telegram/SourceFiles/core/crash_report_window.cpp
++++ b/Telegram/SourceFiles/core/crash_report_window.cpp
+@@ -40,7 +40,7 @@ PreLaunchWindow::PreLaunchWindow(QString title) {
+ 	setWindowIcon(Window::CreateIcon());
+ 	setWindowFlags(Qt::Dialog | Qt::CustomizeWindowHint | Qt::WindowTitleHint | Qt::WindowCloseButtonHint);
+ 
+-	setWindowTitle(title.isEmpty() ? u"exDesktop"_q : title);
++	setWindowTitle(title.isEmpty() ? u"eblaGram"_q : title);
+ 
+ 	QPalette p(palette());
+ 	p.setColor(QPalette::Window, QColor(255, 255, 255));
 diff --git a/Telegram/SourceFiles/core/email_signup_phone.cpp b/Telegram/SourceFiles/core/email_signup_phone.cpp
 new file mode 100644
 index 00000000..301afe5e
@@ -3083,6 +3417,20 @@ index 1af185e7..1e15575a 100644
  [[nodiscard]] bool IsGetPremiumLocalUrl(const QString &url);
  
  [[nodiscard]] bool IsMiniAppUrl(const QString &url);
+diff --git a/Telegram/SourceFiles/core/proxy_rotation_manager.cpp b/Telegram/SourceFiles/core/proxy_rotation_manager.cpp
+index 01a90cba..930390a9 100644
+--- a/Telegram/SourceFiles/core/proxy_rotation_manager.cpp
++++ b/Telegram/SourceFiles/core/proxy_rotation_manager.cpp
+@@ -58,7 +58,8 @@ std::vector<not_null<Main::Account*>> ProxyRotationManager::productionAccounts()
+ 	auto result = std::vector<not_null<Main::Account*>>();
+ 	for (const auto &entry : App().domain().accounts()) {
+ 		const auto account = entry.account.get();
+-		if (!account->sessionExists() || account->mtp().isTestMode()) {
++		if (!account->sessionExists() || account->mtp().isTestMode()
++			|| !account->mtp().proxyEnabled()) {
+ 			continue;
+ 		}
+ 		result.push_back(account);
 diff --git a/Telegram/SourceFiles/core/ui_integration.cpp b/Telegram/SourceFiles/core/ui_integration.cpp
 index 0e93b2c2..3be76ee1 100644
 --- a/Telegram/SourceFiles/core/ui_integration.cpp
@@ -3115,6 +3463,27 @@ index 00cd9460..2619360b 100644
  constexpr auto AppVersion = 7005001;
  constexpr auto AppVersionStr = "7.5.1";
  constexpr auto AppBetaVersion = false;
+diff --git a/Telegram/SourceFiles/data/components/promo_suggestions.cpp b/Telegram/SourceFiles/data/components/promo_suggestions.cpp
+index 0e16fc76..d4ee3346 100644
+--- a/Telegram/SourceFiles/data/components/promo_suggestions.cpp
++++ b/Telegram/SourceFiles/data/components/promo_suggestions.cpp
+@@ -19,6 +19,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ #include "data/data_session.h"
+ #include "data/data_user.h"
+ #include "history/history.h"
++#include "main/main_account.h"
+ #include "main/main_session.h"
+ #include "main/main_session_settings.h"
+ 
+@@ -74,7 +75,7 @@ void PromoSuggestions::refreshTopPromotion() {
+ 		return;
+ 	}
+ 	const auto key = [&]() -> std::pair<QString, uint32> {
+-		if (!Core::App().settings().proxy().isEnabled()) {
++		if (!_session->account().mtp().proxyEnabled()) {
+ 			return {};
+ 		}
+ 		const auto &proxy = Core::App().settings().proxy().selected();
 diff --git a/Telegram/SourceFiles/data/data_message_reactions.cpp b/Telegram/SourceFiles/data/data_message_reactions.cpp
 index 6b774e7e..40d6cc8b 100644
 --- a/Telegram/SourceFiles/data/data_message_reactions.cpp
@@ -3246,14 +3615,198 @@ index 43f64806..bf8f38c9 100644
  			MTPstring(), // last_name
  			MTPstring(), // username
  			MTP_string("42777"),
+diff --git a/Telegram/SourceFiles/exd/ebla_proxy_policy.h b/Telegram/SourceFiles/exd/ebla_proxy_policy.h
+new file mode 100644
+index 00000000..34f0a990
+--- /dev/null
++++ b/Telegram/SourceFiles/exd/ebla_proxy_policy.h
+@@ -0,0 +1,28 @@
++#pragma once
++
++#include <QtCore/QStringView>
++
++namespace Exd::WsProxy {
++
++// Match both forms generated by Launch(). No fixed port dependency:
++// the helper picks another loopback port if its preferred one is busy.
++[[nodiscard]] inline bool MatchesLocalBridge(
++		QStringView host,
++		QStringView password,
++		QStringView configured) {
++	if (host != u"127.0.0.1" || configured.size() != 32) {
++		return false;
++	}
++	return ((password.size() == 34 && password.startsWith(u"dd"))
++			|| (password.size() > 34 && password.startsWith(u"ee")))
++		&& password.mid(2, 32) == configured;
++}
++
++[[nodiscard]] constexpr bool UseSelectedProxy(
++		bool enabled,
++		bool telegram,
++		bool builtInBridge) {
++	return enabled && (telegram || !builtInBridge);
++}
++
++} // namespace Exd::WsProxy
+diff --git a/Telegram/SourceFiles/exd/exd_app_icon.cpp b/Telegram/SourceFiles/exd/exd_app_icon.cpp
+index e0eb9174..10dbde07 100644
+--- a/Telegram/SourceFiles/exd/exd_app_icon.cpp
++++ b/Telegram/SourceFiles/exd/exd_app_icon.cpp
+@@ -54,7 +54,7 @@ namespace {
+ 
+ [[nodiscard]] QString IconPath(const QString &id, bool square) {
+ 	return IconFolder()
+-		+ u"/exDesktop_"_q
++		+ u"/eblaGram_"_q
+ 		+ (id.isEmpty() ? u"default"_q : id)
+ 		+ (square ? u"_square"_q : u"_round"_q)
+ 		+ u".ico"_q;
+@@ -63,7 +63,7 @@ namespace {
+ void RemoveOldIcons(const QString &keep) {
+ 	const auto dir = QDir(IconFolder());
+ 	for (const auto &info : dir.entryInfoList(
+-			{ u"exDesktop.ico"_q, u"exDesktop_*.ico"_q },
++			{ u"eblaGram.ico"_q, u"eblaGram_*.ico"_q },
+ 			QDir::Files)) {
+ 		if (info.absoluteFilePath() != QFileInfo(keep).absoluteFilePath()) {
+ 			QFile::remove(info.absoluteFilePath());
+diff --git a/Telegram/SourceFiles/exd/exd_badges.cpp b/Telegram/SourceFiles/exd/exd_badges.cpp
+index f08b9520..29893877 100644
+--- a/Telegram/SourceFiles/exd/exd_badges.cpp
++++ b/Telegram/SourceFiles/exd/exd_badges.cpp
+@@ -256,7 +256,7 @@ bool ApplyHashes(const QByteArray &bytes) {
+ 			+ u"?ref=main"_q)
+ 		: (u"https://raw.githubusercontent.com/metawka/exDesktop/main/"_q
+ 			+ name)));
+-	request.setRawHeader("User-Agent", "exDesktop");
++	request.setRawHeader("User-Agent", "eblaGram");
+ 	if (fresh) {
+ 		request.setRawHeader("Accept", "application/vnd.github.raw");
+ 		request.setRawHeader("Cache-Control", "no-cache");
+@@ -328,7 +328,7 @@ void RefreshOwnFromSite(
+ 		Fn<void(bool)> done) {
+ 	auto request = QNetworkRequest(QUrl(u"https://exdesktop.xyz/api/badges/?t="_q
+ 		+ QString::number(QDateTime::currentSecsSinceEpoch())));
+-	request.setRawHeader("User-Agent", "exDesktop");
++	request.setRawHeader("User-Agent", "eblaGram");
+ 	request.setRawHeader("Cache-Control", "no-cache");
+ 	request.setAttribute(
+ 		QNetworkRequest::CacheLoadControlAttribute,
+@@ -355,7 +355,7 @@ void RefreshOwnFromSite(
+ 
+ void RefreshOwn(QNetworkAccessManager *manager, bool fresh = false) {
+ 	auto request = QNetworkRequest(QUrl(u"https://exdesktop.xyz/api/badges/"_q));
+-	request.setRawHeader("User-Agent", "exDesktop");
++	request.setRawHeader("User-Agent", "eblaGram");
+ 	request.setAttribute(
+ 		QNetworkRequest::CacheLoadControlAttribute,
+ 		QNetworkRequest::AlwaysNetwork);
+diff --git a/Telegram/SourceFiles/exd/exd_changelog.cpp b/Telegram/SourceFiles/exd/exd_changelog.cpp
+index e8f58d6d..39a69573 100644
+--- a/Telegram/SourceFiles/exd/exd_changelog.cpp
++++ b/Telegram/SourceFiles/exd/exd_changelog.cpp
+@@ -124,10 +124,10 @@ void Load(Fn<void()> done) {
+ 		state.manager = new QNetworkAccessManager(qApp);
+ 	}
+ 	auto request = QNetworkRequest(QUrl(
+-		u"https://api.github.com/repos/metawka/exDesktop/releases?per_page=%1"_q
++		u"https://api.github.com/repos/ruze-developer/owpengram-desktop-client/releases?per_page=%1"_q
+ 			.arg(kMaxReleases)));
+ 	request.setRawHeader("Accept", "application/vnd.github+json");
+-	request.setRawHeader("User-Agent", "exDesktop");
++	request.setRawHeader("User-Agent", "eblaGram");
+ 	const auto reply = state.manager->get(request);
+ 	QObject::connect(reply, &QNetworkReply::finished, [=] {
+ 		reply->deleteLater();
+@@ -238,7 +238,7 @@ void Fill(
+ 			Ui::AddSkip(content);
+ 		}
+ 		first = false;
+-		auto title = Ui::Text::Bold(u"exDesktop "_q + release.version);
++		auto title = Ui::Text::Bold(u"eblaGram "_q + release.version);
+ 		if (release.date.isValid()) {
+ 			title.append(QString::fromUtf8("  \xC2\xB7  ")).append(
+ 				QLocale().toString(release.date, QLocale::LongFormat));
+@@ -268,7 +268,7 @@ void Fill(
+ 		if (text.empty()) {
+ 			continue;
+ 		}
+-		auto part = Ui::Text::Bold(u"exDesktop "_q + release.version);
++		auto part = Ui::Text::Bold(u"eblaGram "_q + release.version);
+ 		part.append(QChar('\n')).append(text);
+ 		if (!result.empty()
+ 			&& result.text.size() + part.text.size() + 2 > kLimit) {
+diff --git a/Telegram/SourceFiles/exd/exd_crash_log.cpp b/Telegram/SourceFiles/exd/exd_crash_log.cpp
+index e1024065..96e9ac75 100644
+--- a/Telegram/SourceFiles/exd/exd_crash_log.cpp
++++ b/Telegram/SourceFiles/exd/exd_crash_log.cpp
+@@ -156,7 +156,7 @@ void AppendHeader(const char *reason) {
+ 	SYSTEMTIME time;
+ 	GetLocalTime(&time);
+ 	Append(
+-		"exDesktop crash report\n"
++		"eblaGram crash report\n"
+ 		"======================\n"
+ 		"Version: %s (base %s), Windows, build %08lx\n"
+ 		"Time: %04d-%02d-%02d %02d:%02d:%02d, thread %lu\n"
+@@ -535,7 +535,7 @@ void AppendHeader(const char *reason) {
+ 	auto parts = tm();
+ 	localtime_r(&now, &parts);
+ 	Append(
+-		"exDesktop crash report\n"
++		"eblaGram crash report\n"
+ 		"======================\n"
+ 		"Version: %s (base %s), %s, build %s\n"
+ 		"Time: %04d-%02d-%02d %02d:%02d:%02d\n"
+diff --git a/Telegram/SourceFiles/exd/exd_cross_send.cpp b/Telegram/SourceFiles/exd/exd_cross_send.cpp
+index 752daece..9e6a4e31 100644
+--- a/Telegram/SourceFiles/exd/exd_cross_send.cpp
++++ b/Telegram/SourceFiles/exd/exd_cross_send.cpp
+@@ -57,7 +57,7 @@ struct State {
+ 
+ [[nodiscard]] QString TempFolder() {
+ 	const auto result = QDir::tempPath()
+-		+ u"/exDesktop/"_q
++		+ u"/eblaGram/"_q
+ 		+ QUuid::createUuid().toString(QUuid::WithoutBraces);
+ 	QDir().mkpath(result);
+ 	return result;
+diff --git a/Telegram/SourceFiles/exd/exd_full_player.cpp b/Telegram/SourceFiles/exd/exd_full_player.cpp
+index 3ced137a..d3895fb3 100644
+--- a/Telegram/SourceFiles/exd/exd_full_player.cpp
++++ b/Telegram/SourceFiles/exd/exd_full_player.cpp
+@@ -462,7 +462,7 @@ void View::tryLyrics(
+ 		return;
+ 	}
+ 	auto request = QNetworkRequest(urls[index].first);
+-	request.setHeader(QNetworkRequest::UserAgentHeader, u"exDesktop"_q);
++	request.setHeader(QNetworkRequest::UserAgentHeader, u"eblaGram"_q);
+ 	const auto single = urls[index].second;
+ 	const auto reply = _network->get(request);
+ 	connect(reply, &QNetworkReply::finished, this, [=] {
+diff --git a/Telegram/SourceFiles/exd/exd_home.cpp b/Telegram/SourceFiles/exd/exd_home.cpp
+index 6dc7d92c..ce8d54c2 100644
+--- a/Telegram/SourceFiles/exd/exd_home.cpp
++++ b/Telegram/SourceFiles/exd/exd_home.cpp
+@@ -522,7 +522,7 @@ void HomeScreen::paintEvent(QPaintEvent *e) {
+ 	p.drawText(
+ 		left,
+ 		footer + st::normalFont->ascent,
+-		u"exDesktop "_q + Update::VersionText());
++		u"eblaGram "_q + Update::VersionText());
+ }
+ 
+ void HomeScreen::mouseMoveEvent(QMouseEvent *e) {
 diff --git a/Telegram/SourceFiles/exd/exd_lang.cpp b/Telegram/SourceFiles/exd/exd_lang.cpp
-index 69a1b2ec..4d460799 100644
+index 69a1b2ec..4cc8bd08 100644
 --- a/Telegram/SourceFiles/exd/exd_lang.cpp
 +++ b/Telegram/SourceFiles/exd/exd_lang.cpp
-@@ -8,6 +8,14 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -8,7 +8,15 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		const char16_t *value;
  	};
  	static const Entry entries[] = {
+-		{ "lng_exd_title", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop" },
 +		{ "lng_internal_gram_title", u"Внутренний GRAM" },
 +		{ "lng_internal_gram_receive", u"Получить" },
 +		{ "lng_internal_gram_notice", u"Только на этом сервере. Чтобы получить GRAM, сообщите свой ID. Комментарии хранятся без шифрования." },
@@ -3262,9 +3815,379 @@ index 69a1b2ec..4d460799 100644
 +		{ "lng_internal_gram_unknown", u"Результат перевода неизвестен. Проверьте историю. Повтор использует тот же ID перевода." },
 +		{ "lng_internal_gram_empty", u"Операций пока нет." },
 +		{ "lng_internal_gram_admin", u"Корректировка баланса" },
- 		{ "lng_exd_title", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop" },
++		{ "lng_exd_title", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 eblaGram" },
  		{ "lng_exd_categories", u"\u041A\u0430\u0442\u0435\u0433\u043E\u0440\u0438\u0438" },
  		{ "lng_exd_links", u"\u0421\u0441\u044B\u043B\u043A\u0438" },
+ 		{ "lng_exd_general", u"\u041E\u0441\u043D\u043E\u0432\u043D\u044B\u0435" },
+@@ -22,7 +30,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_crowdin", u"\u041F\u0435\u0440\u0435\u0432\u043E\u0434" },
+ 		{ "lng_exd_badge_developer", u"{name} - \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A exDesktop." },
+ 		{ "lng_exd_badge_resource", u"{name} - \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0440\u0435\u0441\u0443\u0440\u0441 exDesktop." },
+-		{ "lng_exd_port", u"exDesktop" },
++		{ "lng_exd_port", u"eblaGram" },
+ 		{ "lng_exd_port_developer", u"\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A" },
+ 		{ "lng_exd_translate_messages", u"\u041F\u0435\u0440\u0435\u0432\u043E\u0434 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439" },
+ 		{ "lng_exd_translate_button", u"\u041A\u043D\u043E\u043F\u043A\u0430 \u00AB\u041F\u0435\u0440\u0435\u0432\u0435\u0441\u0442\u0438\u00BB" },
+@@ -146,13 +154,13 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_export", u"\u042D\u043A\u0441\u043F\u043E\u0440\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
+ 		{ "lng_exd_import", u"\u0418\u043C\u043F\u043E\u0440\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
+ 		{ "lng_exd_reset", u"\u0421\u0431\u0440\u043E\u0441 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
+-		{ "lng_exd_reset_sure", u"\u0412\u0441\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop \u0432\u0435\u0440\u043D\u0443\u0442\u0441\u044F \u043A \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F\u043C \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E." },
++		{ "lng_exd_reset_sure", u"\u0412\u0441\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 eblaGram \u0432\u0435\u0440\u043D\u0443\u0442\u0441\u044F \u043A \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F\u043C \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E." },
+ 		{ "lng_exd_exported", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u044D\u043A\u0441\u043F\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u044B." },
+ 		{ "lng_exd_imported", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0438\u043C\u043F\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u044B." },
+-		{ "lng_exd_import_failed", u"\u0424\u0430\u0439\u043B \u043D\u0435 \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A exDesktop." },
++		{ "lng_exd_import_failed", u"\u0424\u0430\u0439\u043B \u043D\u0435 \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A eblaGram." },
+ 		{ "lng_exd_chat_not_found", u"\u0427\u0430\u0442 \u043D\u0435 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D \u043D\u0430 \u044D\u0442\u043E\u043C \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0435." },
+ 		{ "lng_exd_unofficial_title", u"\u041D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442" },
+-		{ "lng_exd_unofficial_text", u"exDesktop - \u043D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442 \u0434\u043B\u044F Windows \u043D\u0430 \u043E\u0441\u043D\u043E\u0432\u0435 \u0438\u0441\u0445\u043E\u0434\u043D\u0438\u043A\u043E\u0432 Telegram Desktop. \u041F\u0440\u043E\u0435\u043A\u0442 \u0440\u0430\u0437\u0432\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u043E." },
++		{ "lng_exd_unofficial_text", u"eblaGram — независимый клиент на основе Telegram Desktop, exDesktop и OwpenGram." },
+ 		{ "lng_exd_welcome_supported", u"\u041A\u043B\u0438\u0435\u043D\u0442 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u0438 \u043E\u0431\u043D\u043E\u0432\u043B\u044F\u0435\u0442\u0441\u044F." },
+ 		{ "lng_exd_welcome_features", u"\u0412 \u043A\u043B\u0438\u0435\u043D\u0442\u0435 \u043C\u043D\u043E\u0433\u043E \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0445 \u0444\u0443\u043D\u043A\u0446\u0438\u0439, \u0440\u0430\u0431\u043E\u0442\u0430 \u043D\u0430\u0434 \u043D\u043E\u0432\u044B\u043C\u0438 \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0435\u0442\u0441\u044F." },
+ 		{ "lng_exd_welcome_help", u"\u041F\u0440\u043E\u0435\u043A\u0442\u0443 \u043D\u0443\u0436\u043D\u044B \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0438." },
+@@ -169,7 +177,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_plugins_open_settings", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0430" },
+ 		{ "lng_exd_plugins_delete", u"\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D" },
+ 		{ "lng_exd_plugins_delete_sure", u"\u041F\u043B\u0430\u0433\u0438\u043D \u0438 \u0435\u0433\u043E \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0431\u0443\u0434\u0443\u0442 \u0443\u0434\u0430\u043B\u0435\u043D\u044B." },
+-		{ "lng_exd_plugins_bad_file", u"\u0424\u0430\u0439\u043B \u043D\u0435 \u044F\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u043C exDesktop." },
++		{ "lng_exd_plugins_bad_file", u"\u0424\u0430\u0439\u043B \u043D\u0435 \u044F\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u043C eblaGram." },
+ 		{ "lng_exd_plugins_install_title", u"\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u0430" },
+ 		{ "lng_exd_plugins_trusted_source", u"\u041F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A" },
+ 		{ "lng_exd_plugins_unknown_source", u"\u041D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A" },
+@@ -224,7 +232,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_badge_kind_second", u"\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439 \u0431\u0435\u0439\u0434\u0436" },
+ 		{ "lng_exd_search_link_copied", u"\u0421\u0441\u044B\u043B\u043A\u0430 \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u0430" },
+ 		{ "lng_exd_auto_pause", u"\u0410\u0432\u0442\u043E\u043F\u0430\u0443\u0437\u0430" },
+-		{ "lng_exd_auto_pause_about", u"\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u0441\u0442\u0430\u0432\u0438\u0442\u0441\u044F \u043D\u0430 \u043F\u0430\u0443\u0437\u0443 \u043F\u0440\u0438 \u0441\u0432\u043E\u0440\u0430\u0447\u0438\u0432\u0430\u043D\u0438\u0438 exDesktop." },
++		{ "lng_exd_auto_pause_about", u"\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u0441\u0442\u0430\u0432\u0438\u0442\u0441\u044F \u043D\u0430 \u043F\u0430\u0443\u0437\u0443 \u043F\u0440\u0438 \u0441\u0432\u043E\u0440\u0430\u0447\u0438\u0432\u0430\u043D\u0438\u0438 eblaGram." },
+ 		{ "lng_exd_premium_emoji", u"\u041B\u043E\u043A\u0430\u043B\u044C\u043D\u044B\u0439 \u043F\u0440\u0435\u043C\u0438\u0443\u043C \u044D\u043C\u043E\u0434\u0437\u0438" },
+ 		{ "lng_exd_premium_emoji_about", u"\u041F\u0440\u0435\u043C\u0438\u0443\u043C-\u044D\u043C\u043E\u0434\u0437\u0438 \u0431\u0435\u0437 Premium, \u0432\u0438\u0434\u043D\u044B \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F\u043C \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u044B\u0445 \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u0432." },
+ 		{ "lng_exd_today", u"\u0421\u0435\u0433\u043E\u0434\u043D\u044F" },
+@@ -308,7 +316,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_plugins_runtime_python", u"\u0421\u0440\u0435\u0434\u0430 Python 3.11" },
+ 		{ "lng_exd_plugins_runtime_running", u"\u0420\u0430\u0431\u043E\u0442\u0430\u0435\u0442" },
+ 		{ "lng_exd_plugins_runtime_stopped", u"\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D" },
+-		{ "lng_exd_plugins_runtime_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B exteraGram \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442 \u043D\u0430 \u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440\u0435 \u0447\u0435\u0440\u0435\u0437 \u0434\u0432\u0438\u0436\u043E\u043A exDesktop, \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u044B\u0439 \u0441 exteraGram SDK." },
++		{ "lng_exd_plugins_runtime_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B exteraGram \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442 \u043D\u0430 \u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440\u0435 \u0447\u0435\u0440\u0435\u0437 \u0434\u0432\u0438\u0436\u043E\u043A eblaGram, \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u044B\u0439 \u0441 exteraGram SDK." },
+ 		{ "lng_exd_plugins_unknown_allow", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u044C" },
+ 		{ "lng_exd_plugins_unknown_warning", u"\u0412\u044B \u0441\u043E\u0433\u043B\u0430\u0448\u0430\u0435\u0442\u0435\u0441\u044C \u0443\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0438\u0437 \u043D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432. \u041A\u0430\u0436\u0434\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442:\n\n**\u041F\u043E\u043B\u043D\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F \u043A \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u0443**\n\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u044F \u043E\u0442 \u0432\u0430\u0448\u0435\u0433\u043E \u0438\u043C\u0435\u043D\u0438: \u0447\u0442\u0435\u043D\u0438\u0435, \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0430 \u0438 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439.\n\n**\u0424\u0430\u0439\u043B\u044B \u0438 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F**\n\u0427\u0442\u0435\u043D\u0438\u0435 \u043A\u044D\u0448\u0430 \u0447\u0430\u0442\u043E\u0432, \u043C\u0435\u0434\u0438\u0430, \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0438 \u0434\u0430\u043D\u043D\u044B\u0445 \u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u0438.\n\n**\u041A\u043E\u0434 \u0431\u0435\u0437 \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0438\u0439**\n\u0417\u0430\u043F\u0443\u0441\u043A \u043B\u044E\u0431\u043E\u0433\u043E \u043A\u043E\u0434\u0430 \u0438 \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0430 \u043B\u044E\u0431\u044B\u0445 \u0434\u0430\u043D\u043D\u044B\u0445 \u043D\u0430 \u043B\u044E\u0431\u044B\u0435 \u0441\u0435\u0440\u0432\u0435\u0440\u044B.\n\n\u0412\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043C\u043E\u0436\u0435\u0442 \u0437\u0430\u0445\u0432\u0430\u0442\u0438\u0442\u044C \u0432\u0430\u0448 \u0430\u043A\u043A\u0430\u0443\u043D\u0442." },
+ 		{ "lng_exd_nav_title", u"\u041D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u044F" },
+@@ -349,7 +357,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_ai_temperature_about", u"\u0422\u0435\u043C\u043F\u0435\u0440\u0430\u0442\u0443\u0440\u0430 \u0437\u0430\u0434\u0430\u0451\u0442 \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u043E\u0441\u0442\u044C \u043E\u0442\u0432\u0435\u0442\u0430: \u0447\u0435\u043C \u0432\u044B\u0448\u0435, \u0442\u0435\u043C \u043A\u0440\u0435\u0430\u0442\u0438\u0432\u043D\u0435\u0435, \u0447\u0435\u043C \u043D\u0438\u0436\u0435, \u0442\u0435\u043C \u0442\u043E\u0447\u043D\u0435\u0435." },
+ 		{ "lng_exd_wide_feed", u"\u041B\u0435\u043D\u0442\u0430" },
+ 		{ "lng_exd_wide_channels", u"\u041A\u0430\u043D\u0430\u043B\u044B" },
+-		{ "lng_exd_streamer_preview_bio", u"Bio: exDesktop Developer" },
++		{ "lng_exd_streamer_preview_bio", u"Bio: eblaGram Developer" },
+ 		{ "lng_exd_streamer_preview_private", u"\u0417\u0430\u043A\u043E\u043D\u0447\u0443 \u044D\u0442\u0443 \u0444\u0443\u043D\u043A\u0446\u0438\u044E \u0437\u0430\u0432\u0442\u0440\u0430" },
+ 		{ "lng_exd_streamer_preview_channel", u"\u0420\u0430\u0431\u043E\u0442\u0430 \u043D\u0430\u0434 \u0440\u0435\u043B\u0438\u0437\u043E\u043C \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043D\u0430. \u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F \u0432\u0441\u0435\u0433\u0434\u0430 \u043D\u0430 \u043D\u0430\u0448\u0435\u043C GitHub!" },
+ 		{ "lng_exd_streamer_private_title", u"\u041B\u0438\u0447\u043D\u044B\u0435 \u0447\u0430\u0442\u044B" },
+@@ -369,7 +377,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_streamer_always_show", u"\u0412\u0441\u0435\u0433\u0434\u0430 \u043F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C" },
+ 		{ "lng_exd_streamer_always_hide", u"\u0412\u0441\u0435\u0433\u0434\u0430 \u0441\u043A\u0440\u044B\u0432\u0430\u0442\u044C" },
+ 		{ "lng_exd_streamer_row_about", u"\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435, \u0447\u0442\u043E\u0431\u044B \u0432\u044B\u0431\u0440\u0430\u0442\u044C, \u0447\u0442\u043E \u0441\u043A\u0440\u044B\u0432\u0430\u0442\u044C. \u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0430\u0442\u0435\u043B\u044C \u0432\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u0438 \u0432\u044B\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u0440\u0435\u0436\u0438\u043C." },
+-		{ "lng_exd_update", u"\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C exDesktop" },
++		{ "lng_exd_update", u"\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C eblaGram" },
+ 		{ "lng_exd_streamer_full_mode", u"\u0421\u043A\u0440\u044B\u0432\u0430\u0442\u044C \u0432\u0441\u0451" },
+ 		{ "lng_exd_streamer_capture", u"\u0417\u0430\u0445\u0432\u0430\u0442 \u044D\u043A\u0440\u0430\u043D\u0430" },
+ 		{ "lng_exd_streamer_capture_shown", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0451\u043D" },
+@@ -456,12 +464,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_app_icon_square", u"\u0424\u043E\u0440\u043C\u0430 \u0441\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u043E\u0433\u043E \u043A\u0432\u0430\u0434\u0440\u0430\u0442\u0430" },
+ 		{ "lng_exd_full_members", u"\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A\u0438 \u0432 \u0433\u0440\u0443\u043F\u043F\u0430\u0445 \u0441\u043E \u0441\u043A\u0440\u044B\u0442\u044B\u043C \u0441\u043F\u0438\u0441\u043A\u043E\u043C" },
+ 		{ "lng_exd_full_members_about", u"\u0412 \u043F\u0440\u043E\u0444\u0438\u043B\u0435 \u0433\u0440\u0443\u043F\u043F\u044B \u0441\u043E \u0441\u043A\u0440\u044B\u0442\u044B\u043C \u0441\u043F\u0438\u0441\u043A\u043E\u043C \u0443\u0447\u0430\u0441\u0442\u043D\u0438\u043A\u043E\u0432 \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u044E\u0442\u0441\u044F \u0430\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u044B \u0438 \u0430\u0432\u0442\u043E\u0440\u044B \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439." },
+-		{ "lng_exd_ws_proxy", u"\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C tg-ws-proxy" },
++		{ "lng_exd_ws_proxy", u"TgWsProxy для Telegram" },
+ 		{ "lng_exd_round_video", u"\u0412\u0438\u0434\u0435\u043E \u043A\u0440\u0443\u0436\u043A\u043E\u043C" },
+ 		{ "lng_exd_round_video_hint", u"\u041F\u0435\u0440\u0435\u043C\u0435\u0449\u0435\u043D\u0438\u0435 \u043E\u0431\u043B\u0430\u0441\u0442\u0438: \u043F\u0435\u0440\u0435\u0442\u0430\u0441\u043A\u0438\u0432\u0430\u043D\u0438\u0435 \u043A\u0440\u0443\u0433\u0430. \u0420\u0430\u0437\u043C\u0435\u0440: \u043A\u043E\u043B\u0435\u0441\u043E \u043C\u044B\u0448\u0438." },
+ 		{ "lng_exd_round_video_preparing", u"\u0412\u0438\u0434\u0435\u043E \u043F\u043E\u0434\u0433\u043E\u0442\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043A \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0435." },
+ 		{ "lng_exd_round_video_failed", u"\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u0432\u0438\u0434\u0435\u043E." },
+-		{ "lng_exd_ws_proxy_about", u"\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A Telegram \u0447\u0435\u0440\u0435\u0437 WebSocket \u0441 \u043F\u043E\u043C\u043E\u0449\u044C\u044E \u0432\u0441\u0442\u0440\u043E\u0435\u043D\u043D\u043E\u0433\u043E tg-ws-proxy. \u041F\u0440\u043E\u043A\u0441\u0438 \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E \u0438 \u043D\u0430\u0441\u0442\u0440\u0430\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u0430\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438." },
++		{ "lng_exd_ws_proxy_about", u"Встроенный WebSocket-прокси работает только для Telegram. Аккаунты на других серверах его не используют." },
+ 		{ "lng_exd_round_video_send", u"\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043A\u0440\u0443\u0436\u043A\u043E\u043C" },
+ 		{ "lng_exd_badge_invite_support", u"\u0425\u043E\u0442\u0438\u0442\u0435 \u0442\u043E\u0436\u0435 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0430\u0442\u044C \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0443?" },
+ 		{ "lng_exd_badge_invite_get", u"\u0422\u043E\u0436\u0435 \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0441\u0432\u043E\u0439 \u0431\u0435\u0439\u0434\u0436? \u041F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0442\u0435 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0443!" },
+@@ -480,13 +488,13 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_cat_updates_about", u"\u0410\u0432\u0442\u043E\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u0430\u044F \u043A\u043E\u043F\u0438\u044F" },
+ 		{ "lng_exd_cat_support", u"\u041F\u043E\u0434\u0434\u0435\u0440\u0436\u043A\u0430" },
+ 		{ "lng_exd_cat_support_about", u"\u0411\u0435\u0439\u0434\u0436, \u0434\u043E\u043D\u0430\u0442, \u0441\u0441\u044B\u043B\u043A\u0438" },
+-		{ "lng_exd_wizard_welcome", u"\u0414\u043E\u0431\u0440\u043E \u043F\u043E\u0436\u0430\u043B\u043E\u0432\u0430\u0442\u044C \u0432 exDesktop!" },
++		{ "lng_exd_wizard_welcome", u"\u0414\u043E\u0431\u0440\u043E \u043F\u043E\u0436\u0430\u043B\u043E\u0432\u0430\u0442\u044C \u0432 eblaGram!" },
+ 		{ "lng_exd_wizard_welcome_text", u"\u041D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442 Telegram \u0441 \u0444\u0443\u043D\u043A\u0446\u0438\u044F\u043C\u0438 \u043C\u043E\u0431\u0438\u043B\u044C\u043D\u044B\u0445 \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u0432 \u0441\u043E\u043E\u0431\u0449\u0435\u0441\u0442\u0432\u0430." },
+ 		{ "lng_exd_wizard_setup", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C" },
+ 		{ "lng_exd_wizard_icon", u"\u0418\u043A\u043E\u043D\u043A\u0430 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F" },
+ 		{ "lng_exd_wizard_next", u"\u0414\u0430\u043B\u0435\u0435" },
+ 		{ "lng_exd_wizard_settings", u"\u041E\u0441\u043D\u043E\u0432\u043D\u044B\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438" },
+-		{ "lng_exd_wizard_settings_about", u"\u0412\u0441\u0435 \u043F\u0430\u0440\u0430\u043C\u0435\u0442\u0440\u044B \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445 exDesktop." },
++		{ "lng_exd_wizard_settings_about", u"\u0412\u0441\u0435 \u043F\u0430\u0440\u0430\u043C\u0435\u0442\u0440\u044B \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445 eblaGram." },
+ 		{ "lng_exd_wizard_finish", u"\u0417\u0430\u0432\u0435\u0440\u0448\u0438\u0442\u044C" },
+ 		{ "lng_exd_notify_title", u"\u0423\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u044F" },
+ 		{ "lng_exd_notify_native", u"\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u044B\u0435 \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u044F" },
+@@ -498,7 +506,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_notify_sound", u"\u0417\u0432\u0443\u043A \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0439" },
+ 		{ "lng_exd_notify_sound_default", u"\u0421\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u044B\u0439" },
+ 		{ "lng_exd_notify_sound_reset", u"\u0412\u0435\u0440\u043D\u0443\u0442\u044C \u0441\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u044B\u0439 \u0437\u0432\u0443\u043A" },
+-		{ "lng_exd_notify_about", u"\u041F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442 \u0434\u043B\u044F \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0439 exDesktop. \u0417\u0432\u0443\u043A \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442\u0441\u044F \u043A\u043E \u0432\u0441\u0435\u043C \u0447\u0430\u0442\u0430\u043C \u0431\u0435\u0437 \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0433\u043E \u0437\u0432\u0443\u043A\u0430." },
++		{ "lng_exd_notify_about", u"\u041F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442 \u0434\u043B\u044F \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0439 eblaGram. \u0417\u0432\u0443\u043A \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442\u0441\u044F \u043A\u043E \u0432\u0441\u0435\u043C \u0447\u0430\u0442\u0430\u043C \u0431\u0435\u0437 \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0433\u043E \u0437\u0432\u0443\u043A\u0430." },
+ 		{ "lng_exd_open_profile_id", u"\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043F\u0440\u043E\u0444\u0438\u043B\u044C \u043F\u043E ID" },
+ 		{ "lng_exd_profile_id_not_found", u"\u041F\u0440\u043E\u0444\u0438\u043B\u044C \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D" },
+ 		{ "lng_exd_player_lyrics_loading", u"\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430 \u0442\u0435\u043A\u0441\u0442\u0430 \u043F\u0435\u0441\u043D\u0438" },
+@@ -547,7 +555,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_user_unavailable_write", u"\u0410\u043A\u043A\u0430\u0443\u043D\u0442 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D." },
+ 		{ "lng_exd_plugin_code_open", u"\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0432 \u0440\u0435\u0434\u0430\u043A\u0442\u043E\u0440\u0435" },
+ 		{ "lng_exd_plugin_danger_title", u"\u041E\u043F\u0430\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D" },
+-		{ "lng_exd_plugin_danger_text", u"\u041A\u043E\u0434 \u044D\u0442\u043E\u0433\u043E \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0437\u0430\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u043D \u0438\u043B\u0438 \u0437\u0430\u043F\u0443\u0442\u0430\u043D, \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u043F\u0440\u043E\u0432\u0435\u0440\u0438\u0442\u044C \u0435\u0433\u043E \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u043C\u043E\u0435 \u043D\u0435\u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E. \u0422\u0430\u043A\u043E\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u043E\u043F\u0430\u0441\u0435\u043D, \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u0437\u0430\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u043D\u0430. \u041E\u0431\u0440\u0430\u0442\u0438\u0442\u0435\u0441\u044C \u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0443 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0438\u043B\u0438 \u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0430\u043C exDesktop." },
++		{ "lng_exd_plugin_danger_text", u"\u041A\u043E\u0434 \u044D\u0442\u043E\u0433\u043E \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0437\u0430\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u043D \u0438\u043B\u0438 \u0437\u0430\u043F\u0443\u0442\u0430\u043D, \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u043F\u0440\u043E\u0432\u0435\u0440\u0438\u0442\u044C \u0435\u0433\u043E \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u043C\u043E\u0435 \u043D\u0435\u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E. \u0422\u0430\u043A\u043E\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u043E\u043F\u0430\u0441\u0435\u043D, \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u0437\u0430\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u043D\u0430. \u041E\u0431\u0440\u0430\u0442\u0438\u0442\u0435\u0441\u044C \u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0443 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0438\u043B\u0438 \u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0430\u043C eblaGram." },
+ 		{ "lng_exd_plugin_unknown_blocked", u"\u042D\u0442\u043E\u0442 \u043F\u043B\u0430\u0433\u0438\u043D \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D \u0432 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430\u0445. \u0423\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432 \u0438\u0437 \u043D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432 \u0432\u044B\u043A\u043B\u044E\u0447\u0435\u043D\u0430 \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445 \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432." },
+ 		{ "lng_exd_plugin_checking_source", u"\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u0430" },
+ 		{ "lng_exd_unknown_warning", u"\u0421\u043A\u0430\u0447\u0438\u0432\u0430\u0439\u0442\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0442\u043E\u043B\u044C\u043A\u043E \u0438\u0437 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432. \u0412\u0441\u0435\u0433\u0434\u0430 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0439\u0442\u0435 \u043A\u043E\u0434 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u043F\u0435\u0440\u0435\u0434 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u043E\u0439, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440 \u043E\u0442\u043F\u0440\u0430\u0432\u044C\u0442\u0435 \u0435\u0433\u043E \u0444\u0430\u0439\u043B \u043B\u044E\u0431\u043E\u0439 \u043D\u0435\u0439\u0440\u043E\u0441\u0435\u0442\u0438 \u043D\u0430 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0443. \u0415\u0441\u043B\u0438 \u0447\u0430\u0441\u0442\u044C \u043A\u043E\u0434\u0430 \u0437\u0430\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u043D\u0430 \u0438\u043B\u0438 \u043D\u0435\u0447\u0438\u0442\u0430\u0435\u043C\u0430, \u043D\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435 \u0442\u0430\u043A\u043E\u0439 \u043F\u043B\u0430\u0433\u0438\u043D.\n\n\u041F\u043B\u0430\u0433\u0438\u043D \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442 \u043F\u043E\u043B\u043D\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F \u043A \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u0443 \u0438 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0443. \u0412\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043C\u043E\u0436\u0435\u0442 \u0443\u043A\u0440\u0430\u0441\u0442\u044C \u0432\u0430\u0448\u0438 \u0434\u0430\u043D\u043D\u044B\u0435, \u0441\u0435\u0441\u0441\u0438\u0438 \u0438 cookie \u0438\u043B\u0438 \u0437\u0430\u0445\u0432\u0430\u0442\u0438\u0442\u044C \u0430\u043A\u043A\u0430\u0443\u043D\u0442." },
+@@ -601,7 +609,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_badge_trusted", u"{name} - \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432 exDesktop." },
+ 		{ "lng_exd_plugins_sdk", u"SDK \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432" },
+ 		{ "lng_exd_plugins_sdk_version", u"exteraGram SDK" },
+-		{ "lng_exd_plugins_engine", u"\u0414\u0432\u0438\u0436\u043E\u043A \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432 exDesktop" },
++		{ "lng_exd_plugins_engine", u"\u0414\u0432\u0438\u0436\u043E\u043A \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432 eblaGram" },
+ 		{ "lng_exd_hide_phone_mode", u"\u0421\u043F\u043E\u0441\u043E\u0431 \u0441\u043A\u0440\u044B\u0442\u0438\u044F \u043D\u043E\u043C\u0435\u0440\u0430" },
+ 		{ "lng_exd_hide_phone_blur", u"\u0420\u0430\u0437\u043C\u044B\u0442\u0438\u0435" },
+ 		{ "lng_exd_hide_phone_unknown", u"Unknown Number" },
+@@ -671,7 +679,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_premium_gemini_set", u"\u0417\u0430\u0434\u0430\u043D" },
+ 		{ "lng_exd_premium_about", u"\u0422\u0435\u0433\u0438 \u0432 \u00AB\u0418\u0437\u0431\u0440\u0430\u043D\u043D\u043E\u043C\u00BB, \u0446\u0432\u0435\u0442\u0430 \u043F\u0430\u043F\u043E\u043A \u0438 AI Tools \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F \u0441\u0435\u0440\u0432\u0435\u0440\u043E\u043C \u0438 \u0442\u0440\u0435\u0431\u0443\u044E\u0442 \u043D\u0430\u0441\u0442\u043E\u044F\u0449\u0435\u0439 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438 Premium. \u0420\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u043A\u0430 \u0447\u0435\u0440\u0435\u0437 Telegram \u0431\u0435\u0437 Premium \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0430 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u0438\u043C\u0438 \u043F\u0440\u043E\u0431\u043D\u044B\u043C\u0438 \u043F\u043E\u043F\u044B\u0442\u043A\u0430\u043C\u0438." },
+ 		{ "lng_exd_premium_wizard_text", u"\u0424\u0443\u043D\u043A\u0446\u0438\u0438 Premium, \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B\u0435 \u0431\u0435\u0437 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438." },
+-		{ "lng_exd_premium_wizard_about", u"\u0414\u043B\u044F \u0440\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u043A\u0438 \u0431\u0435\u0437 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 Gemini \u0438 \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u043A\u043B\u044E\u0447 \u0441 aistudio.google.com. \u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u0432 \u0440\u0430\u0437\u0434\u0435\u043B\u0435 \u00AB\u0427\u0430\u0442\u044B\u00BB \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A exDesktop." },
++		{ "lng_exd_premium_wizard_about", u"\u0414\u043B\u044F \u0440\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u043A\u0438 \u0431\u0435\u0437 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 Gemini \u0438 \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u043A\u043B\u044E\u0447 \u0441 aistudio.google.com. \u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u0432 \u0440\u0430\u0437\u0434\u0435\u043B\u0435 \u00AB\u0427\u0430\u0442\u044B\u00BB \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A eblaGram." },
+ 		{ "lng_exd_ayu_save_bots", u"\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u0442\u044C \u0432 \u0447\u0430\u0442\u0430\u0445 \u0441 \u0431\u043E\u0442\u0430\u043C\u0438" },
+ 		{ "lng_exd_deleted_mark", u"\u041E\u0442\u043C\u0435\u0442\u043A\u0430 \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0445" },
+ 		{ "lng_exd_deleted_mark_none", u"\u0411\u0435\u0437 \u043E\u0442\u043C\u0435\u0442\u043A\u0438" },
+@@ -685,8 +693,8 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_keep_locally", u"\u041E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0443 \u0441\u0435\u0431\u044F" },
+ 		{ "lng_exd_streamer_hotkey_manual", u"\u0418\u043B\u0438 \u0432\u0440\u0443\u0447\u043D\u0443\u044E, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440 Ctrl+PrtSc" },
+ 		{ "lng_exd_default_client", u"\u041A\u043B\u0438\u0435\u043D\u0442 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E \u0434\u043B\u044F \u0441\u0441\u044B\u043B\u043E\u043A" },
+-		{ "lng_exd_default_client_about", u"\u0421\u0441\u044B\u043B\u043A\u0438 tg://, tonsite:// \u0438 ton:// \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u044E\u0442\u0441\u044F \u0432 exDesktop." },
+-		{ "lng_exd_default_client_done", u"exDesktop \u043D\u0430\u0437\u043D\u0430\u0447\u0435\u043D \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u043C \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E." },
++		{ "lng_exd_default_client_about", u"\u0421\u0441\u044B\u043B\u043A\u0438 tg://, tonsite:// \u0438 ton:// \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u044E\u0442\u0441\u044F \u0432 eblaGram." },
++		{ "lng_exd_default_client_done", u"eblaGram \u043D\u0430\u0437\u043D\u0430\u0447\u0435\u043D \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u043C \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E." },
+ 		{ "lng_exd_support_other", u"\u00AB\u0414\u0440\u0443\u0433\u043E\u0435\u00BB" },
+ 		{ "lng_exd_donate_card", u"\u041A\u0430\u0440\u0442\u0430 \u0420\u0424" },
+ 		{ "lng_exd_beta", u"\u0431\u0435\u0442\u0430" },
+@@ -804,7 +812,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_guard_rule_malware", u"\u041D\u0430\u0439\u0434\u0435\u043D\u043E \u0432\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0445 \u0444\u0440\u0430\u0433\u043C\u0435\u043D\u0442\u043E\u0432: {amount}" },
+ 		{ "lng_exd_ai_typing", u"\u043F\u0435\u0447\u0430\u0442\u0430\u0435\u0442..." },
+ 		{ "lng_exd_ai_hide", u"\u0421\u043A\u0440\u044B\u0442\u044C (\u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u0432 \u00AB\u041F\u043B\u0430\u0433\u0438\u043D\u044B\u00BB)" },
+-		{ "lng_exd_ai_moved", u"\u0418\u0418-\u0447\u0430\u0442 \u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0451\u043D \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop." },
++		{ "lng_exd_ai_moved", u"\u0418\u0418-\u0447\u0430\u0442 \u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0451\u043D \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 eblaGram." },
+ 		{ "lng_exd_cat_ai_about", u"\u0427\u0430\u0442 \u0441 \u0418\u0418, \u043F\u0440\u043E\u0432\u0430\u0439\u0434\u0435\u0440\u044B \u0438 \u043C\u043E\u0434\u0435\u043B\u0438" },
+ 		{ "lng_exd_ai_show_main", u"\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u0432 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u0445 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445" },
+ 		{ "lng_exd_ai_main_button", u"\u041A\u043D\u043E\u043F\u043A\u0430 \u0432 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u0445 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445" },
+@@ -871,7 +879,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_sync_clear", u"\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u043A\u043E\u043F\u0438\u044E \u0432 \u043E\u0431\u043B\u0430\u043A\u0435" },
+ 		{ "lng_exd_sync_auto", u"\u0410\u0432\u0442\u043E\u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0430\u0446\u0438\u044F" },
+ 		{ "lng_exd_sync_keys", u"\u0412\u043A\u043B\u044E\u0447\u0430\u0442\u044C \u043A\u043B\u044E\u0447\u0438 API" },
+-		{ "lng_exd_sync_about", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop \u0438 \u043F\u0440\u0435\u0441\u0435\u0442\u044B \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0432 \u043E\u0431\u043B\u0430\u043A\u0435 Telegram \u0447\u0435\u0440\u0435\u0437 @exDesktop_bot \u0438 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u043D\u0430 \u0434\u0440\u0443\u0433\u0438\u0445 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0430\u0445 \u0441 \u044D\u0442\u0438\u043C \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u043E\u043C." },
++		{ "lng_exd_sync_about", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 eblaGram \u0438 \u043F\u0440\u0435\u0441\u0435\u0442\u044B \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0432 \u043E\u0431\u043B\u0430\u043A\u0435 Telegram \u0447\u0435\u0440\u0435\u0437 @exDesktop_bot \u0438 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u043D\u0430 \u0434\u0440\u0443\u0433\u0438\u0445 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0430\u0445 \u0441 \u044D\u0442\u0438\u043C \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u043E\u043C." },
+ 		{ "lng_exd_sync_uploaded", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D\u044B \u0432 \u043E\u0431\u043B\u0430\u043A\u043E" },
+ 		{ "lng_exd_sync_restored", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B. \u0427\u0430\u0441\u0442\u044C \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0439 \u043F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430." },
+ 		{ "lng_exd_sync_cleared", u"\u041A\u043E\u043F\u0438\u044F \u0432 \u043E\u0431\u043B\u0430\u043A\u0435 \u0443\u0434\u0430\u043B\u0435\u043D\u0430" },
+@@ -880,12 +888,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_sync_restore_sure", u"\u0422\u0435\u043A\u0443\u0449\u0438\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0431\u0443\u0434\u0443\u0442 \u0437\u0430\u043C\u0435\u043D\u0435\u043D\u044B \u043A\u043E\u043F\u0438\u0435\u0439 \u0438\u0437 \u043E\u0431\u043B\u0430\u043A\u0430." },
+ 		{ "lng_exd_sync_clear_sure", u"\u041A\u043E\u043F\u0438\u044F \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0432 \u043E\u0431\u043B\u0430\u043A\u0435 \u0431\u0443\u0434\u0435\u0442 \u0443\u0434\u0430\u043B\u0435\u043D\u0430." },
+ 		{ "lng_exd_presets", u"\u041F\u0440\u0435\u0441\u0435\u0442\u044B \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
+-		{ "lng_exd_presets_about", u"\u041F\u0440\u0435\u0441\u0435\u0442 \u0445\u0440\u0430\u043D\u0438\u0442 \u0442\u0435\u043A\u0443\u0449\u0438\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop \u043F\u043E\u0434 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435\u043C \u0438 \u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0438\u0440\u0443\u0435\u0442\u0441\u044F \u0432\u043C\u0435\u0441\u0442\u0435 \u0441 \u043D\u0438\u043C\u0438." },
++		{ "lng_exd_presets_about", u"\u041F\u0440\u0435\u0441\u0435\u0442 \u0445\u0440\u0430\u043D\u0438\u0442 \u0442\u0435\u043A\u0443\u0449\u0438\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 eblaGram \u043F\u043E\u0434 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435\u043C \u0438 \u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0438\u0440\u0443\u0435\u0442\u0441\u044F \u0432\u043C\u0435\u0441\u0442\u0435 \u0441 \u043D\u0438\u043C\u0438." },
+ 		{ "lng_exd_presets_save", u"\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u0442\u0435\u043A\u0443\u0449\u0438\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438" },
+ 		{ "lng_exd_presets_name", u"\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u0435\u0441\u0435\u0442\u0430" },
+ 		{ "lng_exd_presets_empty", u"\u0421\u043E\u0445\u0440\u0430\u043D\u0451\u043D\u043D\u044B\u0445 \u043F\u0440\u0435\u0441\u0435\u0442\u043E\u0432 \u043D\u0435\u0442" },
+ 		{ "lng_exd_presets_apply", u"\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C" },
+-		{ "lng_exd_presets_apply_about", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop \u0431\u0443\u0434\u0443\u0442 \u0437\u0430\u043C\u0435\u043D\u0435\u043D\u044B \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F\u043C\u0438 \u0438\u0437 \u043F\u0440\u0435\u0441\u0435\u0442\u0430." },
++		{ "lng_exd_presets_apply_about", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 eblaGram \u0431\u0443\u0434\u0443\u0442 \u0437\u0430\u043C\u0435\u043D\u0435\u043D\u044B \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F\u043C\u0438 \u0438\u0437 \u043F\u0440\u0435\u0441\u0435\u0442\u0430." },
+ 		{ "lng_exd_presets_delete", u"\u0423\u0434\u0430\u043B\u0438\u0442\u044C" },
+ 		{ "lng_exd_presets_applied", u"\u041F\u0440\u0435\u0441\u0435\u0442 \u00AB{name}\u00BB \u043F\u0440\u0438\u043C\u0435\u043D\u0451\u043D" },
+ 		{ "lng_exd_presets_saved", u"\u041F\u0440\u0435\u0441\u0435\u0442 \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D" },
+@@ -1012,7 +1020,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_clear_deleted_chat", u"\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u044C \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F" },
+ 		{ "lng_exd_clear_deleted_chat_sure", u"\u0421\u043E\u0445\u0440\u0430\u043D\u0451\u043D\u043D\u044B\u0435 \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F \u044D\u0442\u043E\u0433\u043E \u0447\u0430\u0442\u0430 \u0431\u0443\u0434\u0443\u0442 \u0441\u0442\u0451\u0440\u0442\u044B \u0438\u0437 \u0434\u0430\u043D\u043D\u044B\u0445 \u043A\u043B\u0438\u0435\u043D\u0442\u0430." },
+ 		{ "lng_exd_save_ttl", u"\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u0442\u044C \u043E\u0434\u043D\u043E\u0440\u0430\u0437\u043E\u0432\u044B\u0435 \u043C\u0435\u0434\u0438\u0430" },
+-		{ "lng_exd_save_ttl_about", u"\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438 / exDesktop / View Once" },
++		{ "lng_exd_save_ttl_about", u"\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0438 / eblaGram / View Once" },
+ 		{ "lng_exd_link_hint_hidden", u"\u0421\u0441\u044B\u043B\u043A\u0430 \u0432\u0435\u0434\u0451\u0442 \u043D\u0430 \u0434\u0440\u0443\u0433\u043E\u0439 \u0430\u0434\u0440\u0435\u0441, \u0447\u0435\u043C \u0443\u043A\u0430\u0437\u0430\u043D\u043E \u0432 \u0442\u0435\u043A\u0441\u0442\u0435" },
+ 		{ "lng_exd_link_hint_open", u"\u041F\u0435\u0440\u0435\u0439\u0442\u0438" },
+ 		{ "lng_exd_link_hint_title", u"\u041F\u043E\u0434\u043E\u0437\u0440\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0441\u0441\u044B\u043B\u043A\u0430" },
+@@ -1049,7 +1057,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_badge_box_howto_title", u"\u041A\u0430\u043A \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0431\u0435\u0439\u0434\u0436" },
+ 		{ "lng_exd_badge_box_change", u"\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0431\u0435\u0439\u0434\u0436" },
+ 		{ "lng_exd_ayu_features_about", u"\u0420\u0435\u0436\u0438\u043C \u043F\u0440\u0438\u0437\u0440\u0430\u043A\u0430, \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u0435 \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0445 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439 \u0438 \u0438\u0441\u0442\u043E\u0440\u0438\u044F \u043F\u0440\u0430\u0432\u043E\u043A." },
+-		{ "lng_exd_plugins_dll_failed", u"\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0434\u0432\u0438\u0436\u043E\u043A Python (\u043A\u043E\u0434 {code}). \u041F\u0435\u0440\u0435\u0443\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 exDesktop \u0447\u0435\u0440\u0435\u0437 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u0449\u0438\u043A \u0438\u043B\u0438 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 Microsoft Visual C++ Redistributable 2015-2022 x64." },
++		{ "lng_exd_plugins_dll_failed", u"\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0434\u0432\u0438\u0436\u043E\u043A Python (\u043A\u043E\u0434 {code}). \u041F\u0435\u0440\u0435\u0443\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 eblaGram \u0447\u0435\u0440\u0435\u0437 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u0449\u0438\u043A \u0438\u043B\u0438 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 Microsoft Visual C++ Redistributable 2015-2022 x64." },
+ 		{ "lng_exd_jump_streamer_on", u"\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0440\u0435\u0436\u0438\u043C \u0441\u0442\u0440\u0438\u043C\u0435\u0440\u0430" },
+ 		{ "lng_exd_jump_streamer_off", u"\u0412\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0440\u0435\u0436\u0438\u043C \u0441\u0442\u0440\u0438\u043C\u0435\u0440\u0430" },
+ 		{ "lng_exd_jump_ghost_on", u"\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0440\u0435\u0436\u0438\u043C \u043F\u0440\u0438\u0437\u0440\u0430\u043A\u0430" },
+@@ -1068,12 +1076,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_badge_holders#few", u"\u0442\u0430\u043A\u043E\u0439 \u0435\u0441\u0442\u044C \u0443 {count} \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439" },
+ 		{ "lng_exd_badge_holders#many", u"\u0442\u0430\u043A\u043E\u0439 \u0435\u0441\u0442\u044C \u0443 {count} \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439" },
+ 		{ "lng_exd_badge_holders#other", u"\u0442\u0430\u043A\u043E\u0439 \u0435\u0441\u0442\u044C \u0443 {count} \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439" },
+-		{ "lng_exd_plugin_desktop", u"\u041E\u043F\u0442\u0438\u043C\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043E \u0434\u043B\u044F exDesktop" },
+-		{ "lng_exd_plugin_desktop_short", u"\u0414\u043B\u044F exDesktop" },
++		{ "lng_exd_plugin_desktop", u"\u041E\u043F\u0442\u0438\u043C\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043E \u0434\u043B\u044F eblaGram" },
++		{ "lng_exd_plugin_desktop_short", u"\u0414\u043B\u044F eblaGram" },
+ 		{ "lng_exd_plugin_ported", u"\u041F\u0435\u0440\u0435\u043D\u0435\u0441\u0435\u043D\u043E \u0441 Android \u043F\u0440\u0438 \u043F\u043E\u043C\u043E\u0449\u0438 \u0418\u0418" },
+ 		{ "lng_exd_plugin_partial", u"\u0420\u0430\u0431\u043E\u0442\u0430\u0435\u0442 \u0447\u0430\u0441\u0442\u0438\u0447\u043D\u043E" },
+ 		{ "lng_exd_plugin_partial_title", u"\u041D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E \u043D\u0430 \u041F\u041A" },
+-		{ "lng_exd_plugin_partial_about", u"\u041F\u043B\u0430\u0433\u0438\u043D \u0438\u0437\u043C\u0435\u043D\u044F\u0435\u0442 \u044D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Android. \u0421\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0435 \u0444\u0443\u043D\u043A\u0446\u0438\u0438 \u0432 exDesktop \u043D\u0435 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442:" },
++		{ "lng_exd_plugin_partial_about", u"\u041F\u043B\u0430\u0433\u0438\u043D \u0438\u0437\u043C\u0435\u043D\u044F\u0435\u0442 \u044D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Android. \u0421\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0435 \u0444\u0443\u043D\u043A\u0446\u0438\u0438 \u0432 eblaGram \u043D\u0435 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442:" },
+ 		{ "lng_exd_plugin_permissions", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u044F" },
+ 		{ "lng_exd_plugin_perm_allowed", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u043E" },
+ 		{ "lng_exd_plugin_perm_denied", u"\u0417\u0430\u043F\u0440\u0435\u0449\u0435\u043D\u043E" },
+@@ -1118,7 +1126,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_port_mode", u"\u0420\u0435\u0436\u0438\u043C" },
+ 		{ "lng_exd_port_mode_agent", u"\u0421 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u043E\u0439 \u0438 \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435\u043C" },
+ 		{ "lng_exd_port_mode_single", u"\u041E\u0434\u0438\u043D \u0437\u0430\u043F\u0440\u043E\u0441" },
+-		{ "lng_exd_port_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B Android \u043F\u0435\u0440\u0435\u043F\u0438\u0441\u044B\u0432\u0430\u044E\u0442\u0441\u044F \u043F\u043E\u0434 exDesktop \u043C\u043E\u0434\u0435\u043B\u044C\u044E \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u043E\u0433\u043E \u0441\u0435\u0440\u0432\u0438\u0441\u0430 \u043D\u0430 \u043A\u043B\u044E\u0447\u0435 \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F. \u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442 \u0443\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u044B\u043C \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u043C. \u0421\u043B\u0430\u0431\u044B\u0435 \u0438 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u044B\u0435 \u043C\u043E\u0434\u0435\u043B\u0438 \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u044F\u0442 \u0445\u0443\u0436\u0435." },
++		{ "lng_exd_port_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B Android \u043F\u0435\u0440\u0435\u043F\u0438\u0441\u044B\u0432\u0430\u044E\u0442\u0441\u044F \u043F\u043E\u0434 eblaGram \u043C\u043E\u0434\u0435\u043B\u044C\u044E \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u043E\u0433\u043E \u0441\u0435\u0440\u0432\u0438\u0441\u0430 \u043D\u0430 \u043A\u043B\u044E\u0447\u0435 \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F. \u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442 \u0443\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u044B\u043C \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u043C. \u0421\u043B\u0430\u0431\u044B\u0435 \u0438 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u044B\u0435 \u043C\u043E\u0434\u0435\u043B\u0438 \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u044F\u0442 \u0445\u0443\u0436\u0435." },
+ 		{ "lng_exd_port_provider_gemini", u"Gemini (Google)" },
+ 		{ "lng_exd_port_error_limit", u"\u0417\u0430\u043F\u0440\u043E\u0441 \u043F\u0440\u0435\u0432\u044B\u0448\u0430\u0435\u0442 \u043B\u0438\u043C\u0438\u0442 \u0442\u0430\u0440\u0438\u0444\u0430 \u0441\u0435\u0440\u0432\u0438\u0441\u0430. \u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u0435 \u0442\u0430\u0440\u0438\u0444\u044B Groq \u0438 OpenRouter \u0434\u043E\u043F\u0443\u0441\u043A\u0430\u044E\u0442 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0442\u044B\u0441\u044F\u0447 \u0442\u043E\u043A\u0435\u043D\u043E\u0432 \u043D\u0430 \u0437\u0430\u043F\u0440\u043E\u0441, \u044D\u0442\u043E\u0433\u043E \u043C\u0430\u043B\u043E \u0434\u043B\u044F \u0431\u043E\u043B\u044C\u0448\u0438\u043D\u0441\u0442\u0432\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432. \u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0443\u044E\u0442\u0441\u044F Gemini \u0441 \u0431\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u043C \u043A\u043B\u044E\u0447\u043E\u043C Google AI Studio \u0438\u043B\u0438 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u0430\u044F \u043C\u043E\u0434\u0435\u043B\u044C." },
+ 		{ "lng_exd_port_nothing", u"\u0424\u0443\u043D\u043A\u0446\u0438\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442 \u0442\u043E\u043B\u044C\u043A\u043E \u0432 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0435 Android. \u0421 \u0442\u0435\u043A\u0443\u0449\u0438\u043C SDK \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u0438\u0442\u044C \u043D\u0435\u0447\u0435\u0433\u043E." },
+@@ -1162,9 +1170,9 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_partial_area_data", u"\u0414\u0430\u043D\u043D\u044B\u0435 \u0438 \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0438\u044F \u043A\u043B\u0438\u0435\u043D\u0442\u0430" },
+ 		{ "lng_exd_partial_area_other", u"\u0414\u0440\u0443\u0433\u0438\u0435 \u0444\u0443\u043D\u043A\u0446\u0438\u0438" },
+ 		{ "lng_exd_unknown_risk_title", u"\u0420\u0438\u0441\u043A\u0438" },
+-		{ "lng_exd_unknown_risk_account", u"\u041F\u043B\u0430\u0433\u0438\u043D \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442 \u043E\u0442 \u0438\u043C\u0435\u043D\u0438 \u0432\u0430\u0448\u0435\u0433\u043E \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u0430: \u0447\u0438\u0442\u0430\u0435\u0442 \u0447\u0430\u0442\u044B \u0438 \u043E\u0442\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F. \u0412\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043C\u043E\u0436\u0435\u0442 \u043D\u0430\u0432\u0440\u0435\u0434\u0438\u0442\u044C \u0447\u0435\u0440\u0435\u0437 \u0430\u043A\u043A\u0430\u0443\u043D\u0442 \u0434\u0430\u0436\u0435 \u043F\u0440\u0438 \u0437\u0430\u0449\u0438\u0442\u0435 exDesktop." },
++		{ "lng_exd_unknown_risk_account", u"\u041F\u043B\u0430\u0433\u0438\u043D \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442 \u043E\u0442 \u0438\u043C\u0435\u043D\u0438 \u0432\u0430\u0448\u0435\u0433\u043E \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u0430: \u0447\u0438\u0442\u0430\u0435\u0442 \u0447\u0430\u0442\u044B \u0438 \u043E\u0442\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F. \u0412\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043C\u043E\u0436\u0435\u0442 \u043D\u0430\u0432\u0440\u0435\u0434\u0438\u0442\u044C \u0447\u0435\u0440\u0435\u0437 \u0430\u043A\u043A\u0430\u0443\u043D\u0442 \u0434\u0430\u0436\u0435 \u043F\u0440\u0438 \u0437\u0430\u0449\u0438\u0442\u0435 eblaGram." },
+ 		{ "lng_exd_unknown_risk_check", u"\u0421\u043A\u0430\u0447\u0438\u0432\u0430\u0439\u0442\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0442\u043E\u043B\u044C\u043A\u043E \u0438\u0437 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432. \u0415\u0441\u043B\u0438 \u0447\u0430\u0441\u0442\u044C \u043A\u043E\u0434\u0430 \u0437\u0430\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u043D\u0430 \u0438\u043B\u0438 \u043D\u0435\u0447\u0438\u0442\u0430\u0435\u043C\u0430, \u043D\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435 \u043F\u043B\u0430\u0433\u0438\u043D." },
+-		{ "lng_exd_unknown_protect_title", u"\u0417\u0430\u0449\u0438\u0442\u0430 exDesktop" },
++		{ "lng_exd_unknown_protect_title", u"\u0417\u0430\u0449\u0438\u0442\u0430 eblaGram" },
+ 		{ "lng_exd_unknown_protect_guard", u"PluginGuard \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0435\u0442 \u043A\u043E\u0434 \u0434\u043E \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0438" },
+ 		{ "lng_exd_unknown_protect_sandbox", u"\u0424\u0430\u0439\u043B\u044B \u0441\u0435\u0441\u0441\u0438\u0438, \u0434\u0440\u0443\u0433\u0438\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B, \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u044B \u0438 \u043A\u043E\u0448\u0435\u043B\u044C\u043A\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0443 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B" },
+ 		{ "lng_exd_unknown_protect_permissions", u"\u0414\u043E\u0441\u0442\u0443\u043F \u0432 \u0438\u043D\u0442\u0435\u0440\u043D\u0435\u0442 \u0438 \u043A \u043F\u0430\u043F\u043A\u0430\u043C \u0432\u043D\u0435 \u043F\u0430\u043F\u043A\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0437\u0430\u043F\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u043E" },
+@@ -1218,7 +1226,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_perm_details_code", u"\u0412\u044B\u0437\u043E\u0432:" },
+ 		{ "lng_exd_perm_request_system_short", u"\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u0430\u044F \u0444\u0443\u043D\u043A\u0446\u0438\u044F" },
+ 		{ "lng_exd_kpm_nav", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 KPM" },
+-		{ "lng_exd_catalog_nav", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 exDesktop" },
++		{ "lng_exd_catalog_nav", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 eblaGram" },
+ 		{ "lng_exd_home_show", u"\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C" },
+ 		{ "lng_exd_home_hide", u"\u0421\u043A\u0440\u044B\u0442\u044C" },
+ 		{ "lng_exd_home_unread", u"\u041D\u0435\u043F\u0440\u043E\u0447\u0438\u0442\u0430\u043D\u043D\u044B\u0435 \u0447\u0430\u0442\u044B" },
+@@ -1227,7 +1235,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_home_recommended", u"\u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0443\u0435\u043C" },
+ 		{ "lng_exd_home_rec_news", u"\u041D\u043E\u0432\u043E\u0441\u0442\u0438" },
+ 		{ "lng_exd_home_rec_news_about", u"\u041F\u043E\u0441\u0442\u044B \u0432\u0430\u0448\u0438\u0445 \u043A\u0430\u043D\u0430\u043B\u043E\u0432 \u0432 \u043E\u0434\u043D\u043E\u0439 \u043B\u0435\u043D\u0442\u0435." },
+-		{ "lng_exd_home_rec_catalog_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B, \u043E\u043F\u0442\u0438\u043C\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0435 \u0434\u043B\u044F exDesktop." },
++		{ "lng_exd_home_rec_catalog_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B, \u043E\u043F\u0442\u0438\u043C\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0435 \u0434\u043B\u044F eblaGram." },
+ 		{ "lng_exd_home_rec_ai_about", u"\u0412\u043E\u043F\u0440\u043E\u0441\u044B \u0438 \u0447\u0435\u0440\u043D\u043E\u0432\u0438\u043A\u0438 \u0442\u0435\u043A\u0441\u0442\u043E\u0432." },
+ 		{ "lng_exd_home_read_all", u"\u041F\u0440\u043E\u0447\u0438\u0442\u0430\u0442\u044C \u0432\u0441\u0435" },
+ 		{ "lng_exd_home_hotkeys", u"Ctrl+K \u043F\u043E\u0438\u0441\u043A  \u00B7  Ctrl+0 \u0418\u0437\u0431\u0440\u0430\u043D\u043D\u043E\u0435" },
+@@ -1235,8 +1243,8 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_md3_home_summary", u"\u0421\u0432\u043E\u0434\u043A\u0430 \u043D\u0430 \u0434\u043E\u043C\u0430\u0448\u043D\u0435\u043C \u044D\u043A\u0440\u0430\u043D\u0435" },
+ 		{ "lng_exd_catalog_publish", u"\u041E\u043F\u0443\u0431\u043B\u0438\u043A\u043E\u0432\u0430\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D" },
+ 		{ "lng_exd_catalog_port", u"\u0417\u0430\u044F\u0432\u043A\u0430 \u043D\u0430 \u043F\u043E\u0440\u0442" },
+-		{ "lng_exd_kpm_optimize_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B KPM \u0441\u0434\u0435\u043B\u0430\u043D\u044B \u0434\u043B\u044F Android \u0438 \u0442\u0440\u0435\u0431\u0443\u044E\u0442 \u0440\u0443\u0447\u043D\u043E\u0439 \u0438\u043B\u0438 \u0418\u0418-\u043E\u043F\u0442\u0438\u043C\u0438\u0437\u0430\u0446\u0438\u0438 \u0434\u043B\u044F \u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440\u0430. \u0423\u0436\u0435 \u043E\u043F\u0442\u0438\u043C\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0435\u0441\u0442\u044C \u0432 \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0435 exDesktop." },
+-		{ "lng_exd_catalog_title", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 exDesktop" },
++		{ "lng_exd_kpm_optimize_about", u"\u041F\u043B\u0430\u0433\u0438\u043D\u044B KPM \u0441\u0434\u0435\u043B\u0430\u043D\u044B \u0434\u043B\u044F Android \u0438 \u0442\u0440\u0435\u0431\u0443\u044E\u0442 \u0440\u0443\u0447\u043D\u043E\u0439 \u0438\u043B\u0438 \u0418\u0418-\u043E\u043F\u0442\u0438\u043C\u0438\u0437\u0430\u0446\u0438\u0438 \u0434\u043B\u044F \u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440\u0430. \u0423\u0436\u0435 \u043E\u043F\u0442\u0438\u043C\u0438\u0437\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0435\u0441\u0442\u044C \u0432 \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0435 eblaGram." },
++		{ "lng_exd_catalog_title", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 eblaGram" },
+ 		{ "lng_exd_catalog_moderated", u"\u041E\u043F\u0443\u0431\u043B\u0438\u043A\u043E\u0432\u0430\u043D \u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D \u0432 @exDesktopPlugins" },
+ 		{ "lng_exd_kpm_title", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 KPM" },
+ 		{ "lng_exd_kpm_search", u"\u041F\u043E\u0438\u0441\u043A \u043F\u043E \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0443" },
+@@ -1261,7 +1269,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_kpm_download_failed", u"\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D" },
+ 		{ "lng_exd_kpm_bad_signature", u"\u0424\u0430\u0439\u043B \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u043D\u0435 \u043F\u0440\u043E\u0448\u0451\u043B \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0443 \u043F\u043E\u0434\u043F\u0438\u0441\u0438" },
+ 		{ "lng_exd_kpm_notice_title", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 KPM" },
+-		{ "lng_exd_kpm_notice_text", u"\u041C\u043E\u0434\u0435\u0440\u0430\u0446\u0438\u0435\u0439 \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0430 \u0437\u0430\u043D\u0438\u043C\u0430\u0435\u0442\u0441\u044F \u043A\u043E\u043C\u0430\u043D\u0434\u0430 Kangel Plugin Manager. \u041F\u043B\u0430\u0433\u0438\u043D\u044B \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0435\u0442 \u044D\u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u0430, \u0430 \u043D\u0435 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0438 exDesktop." },
++		{ "lng_exd_kpm_notice_text", u"\u041C\u043E\u0434\u0435\u0440\u0430\u0446\u0438\u0435\u0439 \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0430 \u0437\u0430\u043D\u0438\u043C\u0430\u0435\u0442\u0441\u044F \u043A\u043E\u043C\u0430\u043D\u0434\u0430 Kangel Plugin Manager. \u041F\u043B\u0430\u0433\u0438\u043D\u044B \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0435\u0442 \u044D\u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u0430, \u0430 \u043D\u0435 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0438 eblaGram." },
+ 		{ "lng_exd_kpm_notice_ok", u"\u041F\u043E\u043D\u044F\u0442\u043D\u043E" },
+ 		{ "lng_exd_kpm_moderated", u"\u041C\u043E\u0434\u0435\u0440\u0430\u0446\u0438\u044F: \u043A\u043E\u043C\u0430\u043D\u0434\u0430 Kangel Plugin Manager" },
+ 		{ "lng_exd_perm_key_messages_read", u"\u0427\u0442\u0435\u043D\u0438\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439" },
+@@ -1344,7 +1352,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+ 		{ "lng_exd_md3_view_about", u"\u0421\u043C\u0435\u043D\u0430 \u0448\u0440\u0438\u0444\u0442\u0430 \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430." },
+ 		{ "lng_exd_md3_restart", u"\u0418\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u044F \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430." },
+ 		{ "lng_exd_md3_intro_title", u"\u041D\u043E\u0432\u043E\u0435 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435" },
+-		{ "lng_exd_md3_intro_text", u"exDesktop \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 Material Design 3. \u0418\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441 Telegram \u043C\u043E\u0436\u043D\u043E \u0432\u0435\u0440\u043D\u0443\u0442\u044C \u0437\u0434\u0435\u0441\u044C \u0438\u043B\u0438 \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u044F." },
++		{ "lng_exd_md3_intro_text", u"eblaGram \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 Material Design 3. \u0418\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441 Telegram \u043C\u043E\u0436\u043D\u043E \u0432\u0435\u0440\u043D\u0443\u0442\u044C \u0437\u0434\u0435\u0441\u044C \u0438\u043B\u0438 \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u044F." },
+ 		{ "lng_exd_md3_intro_keep", u"\u041E\u0441\u0442\u0430\u0432\u0438\u0442\u044C Material Design 3" },
+ 		{ "lng_exd_md3_intro_revert", u"\u0418\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441 Telegram" },
+ 		{ "lng_exd_md3_rounded_selection", u"\u0421\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u043E\u0435 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0447\u0430\u0442\u043E\u0432" },
+diff --git a/Telegram/SourceFiles/exd/exd_plugin_guard.cpp b/Telegram/SourceFiles/exd/exd_plugin_guard.cpp
+index 34efa302..6c803b29 100644
+--- a/Telegram/SourceFiles/exd/exd_plugin_guard.cpp
++++ b/Telegram/SourceFiles/exd/exd_plugin_guard.cpp
+@@ -479,8 +479,8 @@ void Score(Report &report, const VectorStats &stats, const QString &entropy) {
+ 
+ [[nodiscard]] QString SystemPrompt() {
+ 	const auto russian = Lang::Id().startsWith(u"ru"_q);
+-	return u"You are an expert security arbiter for exDesktop plugins. "
+-		"exDesktop is a Telegram Desktop client that runs Python plugins "
++	return u"You are an expert security arbiter for eblaGram plugins. "
++		"eblaGram is a Telegram Desktop client that runs Python plugins "
+ 		"compatible with exteraGram. You receive static findings, network "
+ 		"endpoints, vector similarity results and a slice of the plugin "
+ 		"code. Separate legitimate functionality from real threats.\n"
+diff --git a/Telegram/SourceFiles/exd/exd_plugins.cpp b/Telegram/SourceFiles/exd/exd_plugins.cpp
+index 7782b811..f17193fa 100644
+--- a/Telegram/SourceFiles/exd/exd_plugins.cpp
++++ b/Telegram/SourceFiles/exd/exd_plugins.cpp
+@@ -965,7 +965,7 @@ PyObject *NativeSbxPush(PyObject *self, PyObject *args) {
+ 	}
+ 	const auto value = QString::fromUtf8(owner);
+ 	if (value.isEmpty()) {
+-		PyErr_SetString(SandboxPermissionError, "exDesktop sandbox: invalid owner");
++		PyErr_SetString(SandboxPermissionError, "eblaGram sandbox: invalid owner");
+ 		return nullptr;
+ 	}
+ 	const auto token = SandboxToken();
+@@ -1026,7 +1026,7 @@ PyObject *NativeSbxThreadEntry(PyObject *self, PyObject *args) {
+ 
+ PyObject *SandboxGuardedCall(const char *event, PyObject *real, PyObject *args) {
+ 	if (!real) {
+-		PyErr_SetString(SandboxPermissionError, "exDesktop sandbox: not available");
++		PyErr_SetString(SandboxPermissionError, "eblaGram sandbox: not available");
+ 		return nullptr;
+ 	}
+ 	if (SandboxDepth == 0) {
+diff --git a/Telegram/SourceFiles/exd/exd_plugins_ui.cpp b/Telegram/SourceFiles/exd/exd_plugins_ui.cpp
+index 5d3a8bec..b3f31c1c 100644
+--- a/Telegram/SourceFiles/exd/exd_plugins_ui.cpp
++++ b/Telegram/SourceFiles/exd/exd_plugins_ui.cpp
+@@ -4204,7 +4204,7 @@ void ChooseAndInstall(not_null<Window::SessionController*> controller) {
+ 	FileDialog::GetOpenPath(
+ 		Core::App().getFileDialogParent(),
+ 		tr::lng_exd_plugins_install(tr::now),
+-		u"exDesktop Plugin (*.plugin *.elyx *.eaf);;Python (*.py)"_q,
++		u"eblaGram Plugin (*.plugin *.elyx *.eaf);;Python (*.py)"_q,
+ 		[=](FileDialog::OpenResult &&result) {
+ 			if (!result.paths.isEmpty()) {
+ 				ShowInstallBox(controller, result.paths.front(), false);
+@@ -6867,7 +6867,7 @@ void KpmInstallOne(
+ 	});
+ }
+ 
+-// exDesktop catalog: plugins published by @exDesktop_bot in its channel.
++// eblaGram catalog: plugins published by @exDesktop_bot in its channel.
+ 
+ constexpr auto kExdCatalogUrl
+ 	= "https://exdesktop-badges-bot.vercel.app/api/client?m=catalog";
+diff --git a/Telegram/SourceFiles/exd/exd_streamer.cpp b/Telegram/SourceFiles/exd/exd_streamer.cpp
+index 580e126b..927d1cb5 100644
+--- a/Telegram/SourceFiles/exd/exd_streamer.cpp
++++ b/Telegram/SourceFiles/exd/exd_streamer.cpp
+@@ -1167,7 +1167,7 @@ ChatHide ForPeer(not_null<PeerData*> peer) {
+ }
+ 
+ QString Name() {
+-	return u"exDesktop"_q;
++	return u"eblaGram"_q;
+ }
+ 
+ const QImage &Avatar() {
+diff --git a/Telegram/SourceFiles/exd/exd_ttl_saver.cpp b/Telegram/SourceFiles/exd/exd_ttl_saver.cpp
+index 93b92c39..9532b86f 100644
+--- a/Telegram/SourceFiles/exd/exd_ttl_saver.cpp
++++ b/Telegram/SourceFiles/exd/exd_ttl_saver.cpp
+@@ -28,7 +28,7 @@ struct PendingPhoto {
+ [[nodiscard]] QString Folder() {
+ 	const auto base = QStandardPaths::writableLocation(
+ 		QStandardPaths::DownloadLocation);
+-	const auto result = base + u"/exDesktop/View Once"_q;
++	const auto result = base + u"/eblaGram/View Once"_q;
+ 	QDir().mkpath(result);
+ 	return result;
+ }
 diff --git a/Telegram/SourceFiles/exd/exd_update.cpp b/Telegram/SourceFiles/exd/exd_update.cpp
 index 0bb86bbb..c051bdb1 100644
 --- a/Telegram/SourceFiles/exd/exd_update.cpp
@@ -3350,6 +4273,624 @@ index 0bb86bbb..c051bdb1 100644
  		: url);
  }
  
+diff --git a/Telegram/SourceFiles/exd/exd_update_box.cpp b/Telegram/SourceFiles/exd/exd_update_box.cpp
+index c63d5a63..e30b595f 100644
+--- a/Telegram/SourceFiles/exd/exd_update_box.cpp
++++ b/Telegram/SourceFiles/exd/exd_update_box.cpp
+@@ -280,7 +280,7 @@ void ShowUpdateBox(
+ 		texts->add(
+ 			object_ptr<Ui::FlatLabel>(
+ 				texts,
+-				rpl::single(u"exDesktop"_q),
++				rpl::single(u"eblaGram"_q),
+ 				st::exdSideTitle),
+ 			style::margins());
+ 		texts->add(
+diff --git a/Telegram/SourceFiles/exd/exd_welcome.cpp b/Telegram/SourceFiles/exd/exd_welcome.cpp
+index 7afec5f0..7699b739 100644
+--- a/Telegram/SourceFiles/exd/exd_welcome.cpp
++++ b/Telegram/SourceFiles/exd/exd_welcome.cpp
+@@ -79,8 +79,8 @@ void FillUnofficialInfo(not_null<Ui::VerticalLayout*> container) {
+ 	AddLinkButton(
+ 		container,
+ 		tr::lng_exd_welcome_site(),
+-		u"exdesktop.xyz"_q,
+-		u"https://exdesktop.xyz"_q,
++		u"eblaGram"_q,
++		u"https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram"_q,
+ 		&st::exdIconWebsite);
+ 	AddLinkButton(
+ 		container,
+@@ -283,8 +283,8 @@ void ShowWelcomeBox(not_null<Window::SessionController*> controller) {
+ 			AddLinkButton(
+ 				content,
+ 				tr::lng_exd_website(),
+-				u"exdesktop.xyz"_q,
+-				u"https://exdesktop.xyz"_q,
++				u"eblaGram"_q,
++				u"https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram"_q,
+ 				&st::exdIconWebsite);
+ 			box->addButton(tr::lng_exd_wizard_setup(), [=] {
+ 				crl::on_main(box, [=] {
+diff --git a/Telegram/SourceFiles/exd/exd_ws_proxy.cpp b/Telegram/SourceFiles/exd/exd_ws_proxy.cpp
+index ac71287c..99a8707d 100644
+--- a/Telegram/SourceFiles/exd/exd_ws_proxy.cpp
++++ b/Telegram/SourceFiles/exd/exd_ws_proxy.cpp
+@@ -1,4 +1,5 @@
+ #include "exd/exd_ws_proxy.h"
++#include "exd/ebla_proxy_policy.h"
+ 
+ #include "exd/exd_config.h"
+ #include "core/application.h"
+@@ -96,12 +97,6 @@ State &Instance() {
+ 	return start;
+ }
+ 
+-[[nodiscard]] bool IsOurs(const MTP::ProxyData &proxy) {
+-	return proxy.type == MTP::ProxyData::Type::Mtproto
+-		&& proxy.host == u"127.0.0.1"_q
+-		&& proxy.password.contains(Secret());
+-}
+-
+ void Launch();
+ 
+ void DisableOurs() {
+@@ -109,7 +104,7 @@ void DisableOurs() {
+ 		return;
+ 	}
+ 	const auto &settings = Core::App().settings().proxy();
+-	if (settings.isEnabled() && IsOurs(settings.selected())) {
++	if (settings.isEnabled() && IsBuiltIn(settings.selected())) {
+ 		Core::App().setCurrentProxy(
+ 			settings.selected(),
+ 			MTP::ProxyData::Settings::Disabled);
+@@ -153,7 +148,7 @@ void ScheduleRestart() {
+ 		return;
+ 	} else if (state.restarts >= kMaxRestarts) {
+ 		const auto &settings = Core::App().settings().proxy();
+-		if (settings.isEnabled() && IsOurs(settings.selected())) {
++		if (settings.isEnabled() && IsBuiltIn(settings.selected())) {
+ 			Core::App().setCurrentProxy(
+ 				settings.selected(),
+ 				MTP::ProxyData::Settings::Disabled);
+@@ -305,7 +300,7 @@ void Stop() {
+ 		process->deleteLater();
+ 	}
+ 	const auto &settings = Core::App().settings().proxy();
+-	if (settings.isEnabled() && IsOurs(settings.selected())) {
++	if (settings.isEnabled() && IsBuiltIn(settings.selected())) {
+ 		Core::App().setCurrentProxy(
+ 			settings.selected(),
+ 			MTP::ProxyData::Settings::Disabled);
+@@ -314,6 +309,12 @@ void Stop() {
+ 
+ } // namespace
+ 
++bool IsBuiltIn(const MTP::ProxyData &proxy) {
++	// Read only. Checking ordinary proxies must not generate a new secret.
++	return proxy.type == MTP::ProxyData::Type::Mtproto
++		&& MatchesLocalBridge(proxy.host, proxy.password, Exd::String(u"ws_proxy_secret"_q));
++}
++
+ bool Available() {
+ 	return QFile::exists(Interpreter()) && QFile::exists(Script());
+ }
+diff --git a/Telegram/SourceFiles/exd/exd_ws_proxy.h b/Telegram/SourceFiles/exd/exd_ws_proxy.h
+index 6eb0a5b5..4bd9c555 100644
+--- a/Telegram/SourceFiles/exd/exd_ws_proxy.h
++++ b/Telegram/SourceFiles/exd/exd_ws_proxy.h
+@@ -1,7 +1,13 @@
+ #pragma once
+ 
++namespace MTP {
++struct ProxyData;
++} // namespace MTP
++
+ namespace Exd::WsProxy {
+ 
++[[nodiscard]] bool IsBuiltIn(const MTP::ProxyData &proxy);
++
+ [[nodiscard]] bool Available();
+ [[nodiscard]] bool Enabled();
+ void Start();
+diff --git a/Telegram/SourceFiles/exd/python/exd_deobf.py b/Telegram/SourceFiles/exd/python/exd_deobf.py
+index df9452f7..751a3ba5 100644
+--- a/Telegram/SourceFiles/exd/python/exd_deobf.py
++++ b/Telegram/SourceFiles/exd/python/exd_deobf.py
+@@ -495,6 +495,6 @@ def unwrap(source):
+ def combined(source, result):
+     parts = [source]
+     for index, layer in enumerate(result.get("layers") or [], 1):
+-        parts.append("\n# exDesktop: decoded layer %d (depth %d, line %d)\n%s" % (
++        parts.append("\n# eblaGram: decoded layer %d (depth %d, line %d)\n%s" % (
+             index, layer["depth"], layer["line"], layer["source"]))
+     return "\n".join(parts)
+diff --git a/Telegram/SourceFiles/exd/python/exd_java.py b/Telegram/SourceFiles/exd/python/exd_java.py
+index 5c281dad..f9ebc4ae 100644
+--- a/Telegram/SourceFiles/exd/python/exd_java.py
++++ b/Telegram/SourceFiles/exd/python/exd_java.py
+@@ -536,8 +536,8 @@ class System(JavaObject):
+             "line.separator": "\n",
+             "file.separator": os.sep,
+             "user.language": language(),
+-            "java.vm.name": "exDesktop",
+-            "http.agent": "exDesktop",
++            "java.vm.name": "eblaGram",
++            "http.agent": "eblaGram",
+         }
+         return values.get(str(name), default)
+ 
+@@ -1524,14 +1524,14 @@ class Build(JavaObject):
+     _java_name = "android.os.Build"
+     VERSION = _BuildVersion
+     VERSION_CODES = _BuildCodes
+-    MODEL = "exDesktop"
+-    MANUFACTURER = "exDesktop"
+-    BRAND = "exDesktop"
++    MODEL = "eblaGram"
++    MANUFACTURER = "eblaGram"
++    BRAND = "eblaGram"
+     DEVICE = "desktop"
+-    PRODUCT = "exDesktop"
++    PRODUCT = "eblaGram"
+     HARDWARE = "desktop"
+     BOARD = "desktop"
+-    FINGERPRINT = "exDesktop/desktop"
++    FINGERPRINT = "eblaGram/desktop"
+     SUPPORTED_ABIS = ["x86_64"]
+ 
+ 
+diff --git a/Telegram/SourceFiles/exd/python/exd_porter.py b/Telegram/SourceFiles/exd/python/exd_porter.py
+index 0781cc9e..2431fda7 100644
+--- a/Telegram/SourceFiles/exd/python/exd_porter.py
++++ b/Telegram/SourceFiles/exd/python/exd_porter.py
+@@ -187,9 +187,9 @@ def export_markdown():
+         blocks.append("## " + name.capitalize() + NL + NL + text)
+     template = _read_doc("exd_port_skill.md") or "{rules}" + NL + NL + "{sections}"
+     head = NL.join([
+-        "# exDesktop plugins",
++        "# eblaGram plugins",
+         "",
+-        "exDesktop runs exteraGram plugins (Python, SDK %s) on Windows, Linux and macOS. The plugin API is the "
++        "eblaGram runs exteraGram plugins (Python, SDK %s) on Windows, Linux and macOS. The plugin API is the "
+         "same as on Android. Java, Android and Telegram classes are emulated, Android views are shown in client "
+         "windows, and the hooks listed below fire on desktop client events. This document is generated from the "
+         "client code and matches the current version." % version,
+@@ -217,7 +217,7 @@ _HINTS = (
+     (("sendRequest", "performRequest"), "requests",
+      "Hook on a network request: use add_hook(\"TL_<request>\") with pre_request_hook or post_request_hook."),
+     (("isPremium", "premiumFeaturesBlocked", "hasPremiumOnAccounts", "isPremiumFeatureAvailable"), None,
+-     "Premium checks: keep the hooks; exDesktop also has local Premium settings."),
++     "Premium checks: keep the hooks; eblaGram also has local Premium settings."),
+     (("onDraw", "onLayout", "onMeasure", "dispatchDraw", "onTouchEvent", "dispatchTouchEvent",
+       "onInterceptTouchEvent", "drawChild"), "hooks",
+      "Hooks on Android drawing, touch and layout: drop only these hooks. If such a hook only adds a button "
+@@ -391,7 +391,7 @@ def prepare(path, meta, capabilities):
+         "Required id of the ported plugin: %s" % target,
+         "Required __ported_from__: \"%s %s\"" % (original_id, version),
+         "Required __desktop_os__: \"%s\"" % current_os(),
+-        "The user runs exDesktop on %s. The plugin must work on %s first. Keep it portable to Windows, Linux "
++        "The user runs eblaGram on %s. The plugin must work on %s first. Keep it portable to Windows, Linux "
+         "and macOS: use os.path or pathlib, no hard-coded drive letters or separators, no modules that exist "
+         "on one system only." % (_OS_NAMES[current_os()], _OS_NAMES[current_os()]),
+     ]
+@@ -959,7 +959,7 @@ def parse_report(report):
+ 
+ def fix_prompt(errors):
+     return (
+-        "The ported plugin fails the exDesktop checks:\n- "
++        "The ported plugin fails the eblaGram checks:\n- "
+         + "\n- ".join(errors[:20])
+         + "\n\nFix every problem and return the complete corrected plugin in the same answer format."
+     )
+diff --git a/Telegram/SourceFiles/exd/python/exd_sandbox.py b/Telegram/SourceFiles/exd/python/exd_sandbox.py
+index 3e8ff045..8637ab05 100644
+--- a/Telegram/SourceFiles/exd/python/exd_sandbox.py
++++ b/Telegram/SourceFiles/exd/python/exd_sandbox.py
+@@ -306,7 +306,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+     sdk_root = absolute(os.path.dirname(os.path.abspath(__file__)))
+     runtime_root = parent(sdk_root)
+     executable = sys.executable or ""
+-    if executable and (win or _sw(_lower(os.path.basename(executable)), ("telegram", "exdesktop"))):
++    if executable and (win or _sw(_lower(os.path.basename(executable)), ("telegram", "exdesktop", "eblagram"))):
+         app_root = absolute(os.path.dirname(executable))
+     else:
+         app_root = parent(runtime_root)
+@@ -1011,11 +1011,11 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         if not name:
+             return None
+         if plugin_id == UNKNOWN:
+-            return "exDesktop sandbox: network access from an unknown context is blocked"
++            return "eblaGram sandbox: network access from an unknown context is blocked"
+         rules = _dget(net_rules, plugin_id, {})
+         if _dget(rules, "*") == "deny":
+             toast(plugin_id, "internet_off")
+-            return "exDesktop sandbox: Internet access is disabled for this plugin"
++            return "eblaGram sandbox: Internet access is disabled for this plugin"
+         name = _rstrip(name, ".")
+         local = is_local(name)
+         if is_loopback(name):
+@@ -1031,7 +1031,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         if rule == "deny":
+             toast(plugin_id, "denied_net", domain)
+             journal_block(plugin_id, "net:" + domain)
+-            return "exDesktop sandbox: connection to %s is denied" % domain
++            return "eblaGram sandbox: connection to %s is denied" % domain
+         if not local:
+             network = perm_state(plugin_id, "network")
+             if network == "deny" or (network is None and guard_level[0] > 0
+@@ -1039,7 +1039,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                                                         ("socket.sendto" if udp else "socket.connect")
+                                                         + "(\"" + name + "\")")):
+                 journal_block(plugin_id, "net:" + domain)
+-                return "exDesktop sandbox: Internet access is not allowed for this plugin"
++                return "eblaGram sandbox: Internet access is not allowed for this plugin"
+         journal_net(plugin_id, domain)
+         if not local and not udp and guard_level[0] > 0:
+             return None
+@@ -1062,7 +1062,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             return None
+         log("%s: network denied %s" % (plugin_id, key))
+         journal_block(plugin_id, "net:" + key)
+-        return "exDesktop sandbox: connection to %s is not allowed" % domain
++        return "eblaGram sandbox: connection to %s is not allowed" % domain
+ 
+     def url_host(url):
+         value = _strip(url)
+@@ -1216,12 +1216,12 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+     def deny_path(plugin_id, raw, write, importing, listing=False, base=None, chain=()):
+         text_path = path_of(raw)
+         if text_path is None:
+-            return "exDesktop sandbox: unsupported path object"
++            return "eblaGram sandbox: unsupported path object"
+         if text_path == "":
+             return None
+         path = absolute(text_path, base)
+         if path is None:
+-            return "exDesktop sandbox: invalid path"
++            return "eblaGram sandbox: invalid path"
+         verdict = classify(plugin_id, path, write, importing, listing, chain)
+         if verdict == "allow":
+             return None
+@@ -1230,14 +1230,14 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             journal_block(plugin_id, "path:" + path)
+             if not inside(path, settings_root) and not inside(path, plugins_root):
+                 toast(plugin_id, "hard")
+-            return ("exDesktop sandbox: access to protected files is blocked, "
++            return ("eblaGram sandbox: access to protected files is blocked, "
+                     "store plugin data in file_utils.get_plugin_dir()")
+         if extra_rule(plugin_id, "files_write" if write else "files_read") == "deny" \
+                 or not perm_check(plugin_id, "files", True, True, None,
+                                   "open(" + code_value(text_path) + ", \"" + ("w" if write else "r") + "\")"):
+             journal_block(plugin_id, "path:" + folder_key(path))
+             toast(plugin_id, "files_off")
+-            return "exDesktop sandbox: file access is disabled for this plugin"
++            return "eblaGram sandbox: file access is disabled for this plugin"
+         if path_allowed(plugin_id, path):
+             journal_file(plugin_id, folder_key(path))
+             return None
+@@ -1251,7 +1251,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             return None
+         log("%s: path denied %s" % (plugin_id, path))
+         journal_block(plugin_id, "path:" + folder)
+-        return "exDesktop sandbox: access to %s is not allowed" % folder
++        return "eblaGram sandbox: access to %s is not allowed" % folder
+ 
+     read_events = {"os.listdir", "os.scandir", "glob.glob"}
+     write_events = {"os.remove", "os.rmdir", "os.mkdir", "os.chmod", "os.chown", "os.utime", "os.truncate",
+@@ -1273,7 +1273,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+ 
+     def handle(event, args, frame):
+         if event == "socket.gethostname":
+-            return "exDesktop sandbox: host name is not available"
++            return "eblaGram sandbox: host name is not available"
+         owner, importing, chain = owner_at(frame)
+         if owner == "":
+             return None
+@@ -1282,7 +1282,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             return deny_path(owner, raw, write, importing, listing, base, chain)
+ 
+         if _type(args) is not _tuple:
+-            return "exDesktop sandbox: invalid audit arguments"
++            return "eblaGram sandbox: invalid audit arguments"
+         if event == "open":
+             raw = args[0] if args else None
+             mode = args[1] if _len(args) > 1 else "r"
+@@ -1327,7 +1327,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             database = args[0] if args else None
+             text_db = path_of(database)
+             if text_db is None:
+-                return "exDesktop sandbox: unsupported database path"
++                return "eblaGram sandbox: unsupported database path"
+             if text_db in ("", ":memory:"):
+                 return None
+             if _sw(text_db, "file:"):
+@@ -1348,7 +1348,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         if event == "import":
+             name = args[0] if args else ""
+             if _type(name) is not _str:
+-                return "import:exDesktop sandbox: invalid module name"
++                return "import:eblaGram sandbox: invalid module name"
+             top = _split(name, ".")[0]
+             if top in process_modules and gate(owner, "process", "import " + name):
+                 return None
+@@ -1358,7 +1358,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                 log("%s: import %s blocked" % (owner, name))
+                 if top in ("cffi", "_cffi_backend", "_ctypes"):
+                     toast(owner, "native")
+-                return "import:exDesktop sandbox: module %s is not available to plugins" % name
++                return "import:eblaGram sandbox: module %s is not available to plugins" % name
+             return None
+         if event == "compile":
+             filename = args[1] if _len(args) > 1 else None
+@@ -1368,9 +1368,9 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                 return None
+             path = absolute(filename)
+             if path is None:
+-                return "exDesktop sandbox: invalid code file name"
++                return "eblaGram sandbox: invalid code file name"
+             if owner == UNKNOWN:
+-                return "exDesktop sandbox: compile from an unknown context is blocked"
++                return "eblaGram sandbox: compile from an unknown context is blocked"
+             elyx_rest = [p for p in _split(path[_len(plugins_root):], sep) if p] if inside(path, plugins_root) else []
+             allowed = own_source(owner, path) or (_len(elyx_rest) > 1 and _lower(elyx_rest[0]) == "elyxplugins"
+                                                   and elyx_rest[1] == norm(owner))
+@@ -1381,23 +1381,23 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                 allowed = True
+             if not allowed:
+                 log("%s: compile as %s blocked" % (owner, path))
+-                return "exDesktop sandbox: code can be compiled only under the plugin's own name"
++                return "eblaGram sandbox: code can be compiled only under the plugin's own name"
+             return None
+         if event in ("exd.create_dynamic", "exd.create_builtin"):
+             spec = args[0] if args else None
+             if _type(spec) is not _Spec:
+-                return "import:exDesktop sandbox: invalid module spec"
++                return "import:eblaGram sandbox: invalid module spec"
+             data = _spec_dict(spec)
+             name = _dget(data, "name")
+             if _type(name) is not _str:
+-                return "import:exDesktop sandbox: invalid module name"
++                return "import:eblaGram sandbox: invalid module name"
+             top = _split(name, ".")[0]
+             if top in process_modules and gate(owner, "process", "import " + name):
+                 return None
+             if top in native_modules and gate(owner, "native", "import " + name):
+                 return None
+             if name in sealed or top in sealed:
+-                return "import:exDesktop sandbox: module %s is not available to plugins" % name
++                return "import:eblaGram sandbox: module %s is not available to plugins" % name
+             if event == "exd.create_dynamic":
+                 origin = _dget(data, "origin")
+                 path = absolute(origin) if _type(origin) is _str else None
+@@ -1412,12 +1412,12 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                 if not trusted:
+                     log("%s: native module %s blocked" % (owner, name))
+                     toast(owner, "native")
+-                    return "import:exDesktop sandbox: native modules outside exDesktop are not available to plugins"
++                    return "import:eblaGram sandbox: native modules outside eblaGram are not available to plugins"
+             return None
+         if event in ("exd.disk_usage", "exd.statvfs"):
+             return deny_here(args[0] if args else None, False, importing)
+         if event == "exd.getlogin":
+-            return "exDesktop sandbox: user name is not available"
++            return "eblaGram sandbox: user name is not available"
+         if event == "winreg.OpenKey" and _len(args) >= 3:
+             root_key = args[0]
+             access = args[2]
+@@ -1434,7 +1434,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             if readable:
+                 log("%s: registry read denied %s" % (owner, sub_key))
+                 journal_block(owner, "registry:" + sub_key)
+-                return "exDesktop sandbox: registry access is blocked"
++                return "eblaGram sandbox: registry access is blocked"
+         if event == "winreg.OpenKey/result":
+             if _dpop(reg_pending, _get_ident(), False) and args and _type(args[0]) is _int:
+                 if _len(reg_handles) < 4096:
+@@ -1453,29 +1453,29 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             log("%s: %s blocked" % (owner, event))
+             journal_block(owner, "native:" + event)
+             toast(owner, "native")
+-            return "exDesktop sandbox: native access is blocked"
++            return "eblaGram sandbox: native access is blocked"
+         if event in process_events:
+             if gate(owner, "process", call_code(event, args)):
+                 return None
+             log("%s: %s blocked" % (owner, event))
+             journal_block(owner, "process:" + event)
+             toast(owner, "process")
+-            return "exDesktop sandbox: starting programs is blocked"
++            return "eblaGram sandbox: starting programs is blocked"
+         if event in internals:
+             if event in ("marshal.loads", "marshal.load", "code.__new__")                     and _sw(frame.f_code.co_filename, ("<frozen importlib", "<frozen zipimport")):
+                 return None
+             log("%s: %s blocked" % (owner, event))
+-            return "exDesktop sandbox: %s is not available to plugins" % event
++            return "eblaGram sandbox: %s is not available to plugins" % event
+         if event == "urllib.Request":
+             url = text_of(args[0]) if args else None
+             if url is None:
+-                return "exDesktop sandbox: invalid URL"
++                return "eblaGram sandbox: invalid URL"
+             host_name = url_host(url)
+             return check_net(owner, host_name) if host_name else None
+         if event in net_name_events:
+             name = text_of(args[0]) if args else None
+             if name is None:
+-                return None if (args and args[0] is None) else "exDesktop sandbox: invalid host"
++                return None if (args and args[0] is None) else "eblaGram sandbox: invalid host"
+             return check_net(owner, name)
+         if event == "socket.getnameinfo":
+             return check_net(owner, address_host(args[0]) or "") if args else None
+@@ -1483,7 +1483,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             if _len(args) > 1:
+                 name = text_of(args[1])
+                 if name is None:
+-                    return "exDesktop sandbox: invalid host"
++                    return "eblaGram sandbox: invalid host"
+                 if is_loopback(_lower(name)):
+                     connection = args[0]
+                     tunnel = None
+@@ -1503,7 +1503,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         if event in connect_events:
+             if _len(args) > 1:
+                 name = text_of(args[1])
+-                return check_net(owner, name) if name is not None else "exDesktop sandbox: invalid host"
++                return check_net(owner, name) if name is not None else "eblaGram sandbox: invalid host"
+             return None
+         if event in ("socket.connect", "socket.sendto", "socket.sendmsg"):
+             address = args[1] if _len(args) > 1 else None
+@@ -1514,7 +1514,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+             if _type(address) is _tuple:
+                 name = address_host(address)
+                 if name is None:
+-                    return "exDesktop sandbox: invalid address"
++                    return "eblaGram sandbox: invalid address"
+                 udp = False
+                 try:
+                     udp = (_sock_type(args[0]) & 0xF) == _SOCK_DGRAM
+@@ -1522,16 +1522,16 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                     udp = False
+                 return check_net(owner, name, udp)
+             if text_of(address) is not None:
+-                return "exDesktop sandbox: local sockets are blocked"
+-            return "exDesktop sandbox: invalid address"
++                return "eblaGram sandbox: local sockets are blocked"
++            return "eblaGram sandbox: invalid address"
+         if event == "socket.bind":
+             address = args[1] if _len(args) > 1 else None
+             if _type(address) is _tuple:
+                 name = address_host(address)
+                 if name is not None and (is_loopback(_lower(name)) or name == ""):
+-                    return None if name else "exDesktop sandbox: listening on network is blocked"
++                    return None if name else "eblaGram sandbox: listening on network is blocked"
+             log("%s: bind blocked" % owner)
+-            return "exDesktop sandbox: listening on network is blocked"
++            return "eblaGram sandbox: listening on network is blocked"
+         return None
+ 
+     def decide(event, args, frame=None):
+@@ -1544,7 +1544,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                 owner = owner_at(frame)[0]
+             except _Err:
+                 owner = UNKNOWN
+-            return None if owner == "" else "exDesktop sandbox: blocked"
++            return None if owner == "" else "eblaGram sandbox: blocked"
+ 
+     def query(method, first, second, third, paths):
+         with mutex:
+@@ -1734,7 +1734,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         pass
+ 
+     def no_login():
+-        raise OSError("exDesktop sandbox: user name is not available")
++        raise OSError("eblaGram sandbox: user name is not available")
+ 
+     for module in (os, osmod):
+         if hasattr(module, "getlogin"):
+@@ -1776,7 +1776,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         from PIL import _imaging
+ 
+         def no_capture(*args, **kwargs):
+-            raise PermissionError("exDesktop sandbox: screen capture is not available to plugins")
++            raise PermissionError("eblaGram sandbox: screen capture is not available to plugins")
+ 
+         for name in dir(_imaging):
+             if name.startswith("grab"):
+@@ -2003,9 +2003,9 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         log("%s: blocked sending %s to %s" % (owner, category, target))
+         if category in ("session", "code", "phone"):
+             toast(owner, "leak_blocked", text("leak_" + category))
+-            return "exDesktop sandbox: sending protected data is blocked"
++            return "eblaGram sandbox: sending protected data is blocked"
+         if owner == UNKNOWN or not interactive:
+-            return "exDesktop sandbox: sending protected data is blocked"
++            return "eblaGram sandbox: sending protected data is blocked"
+         ask("leak", owner, key, (
+             (text("deny"), "deny", -1),
+             (text("net_once"), "once", -3),
+@@ -2015,7 +2015,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+         if stamp in leak_once or _dget(_dget(net_rules, owner, {}), "leak:" + key) == "allow":
+             _sdiscard(leak_once, stamp)
+             return None
+-        return "exDesktop sandbox: sending protected data is blocked"
++        return "eblaGram sandbox: sending protected data is blocked"
+ 
+     def peer_name(sock):
+         try:
+@@ -2112,11 +2112,11 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                 method = tl_name(name, args) if name in ("send_request", "send_raw_request") else ""
+                 code = (name + "(" + method + ")") if method else call_code(name, args[:2])
+                 if need is not None and not perm_check(owner, need, True, True, None, code):
+-                    raise _PermErr("exDesktop sandbox: permission %s is not granted" % need)
++                    raise _PermErr("eblaGram sandbox: permission %s is not granted" % need)
+                 if kind is not None and extra_rule(owner, kind) == "deny":
+                     journal_block(owner, kind)
+                     toast(owner, kind + "_off")
+-                    raise _PermErr("exDesktop sandbox: this action is disabled for the plugin")
++                    raise _PermErr("eblaGram sandbox: this action is disabled for the plugin")
+                 if path_index is not None and _len(args) > path_index and _type(args[path_index]) is _str:
+                     verdict = deny_path(owner, args[path_index], False, False)
+                     if verdict:
+@@ -2180,7 +2180,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
+                     is_socket = False
+                 if is_socket and name == "sendfile":
+                     journal_block(owner, "net:sendfile")
+-                    raise _PermErr("exDesktop sandbox: sendfile to sockets is blocked")
++                    raise _PermErr("eblaGram sandbox: sendfile to sockets is blocked")
+                 if is_socket:
+                     payload = args[data_index] if _len(args) > data_index else b""
+                     verdict = leak_check(owner, payload, "socket")
+diff --git a/Telegram/SourceFiles/exd/python/plugin_guard.py b/Telegram/SourceFiles/exd/python/plugin_guard.py
+index da78c1e3..55356444 100644
+--- a/Telegram/SourceFiles/exd/python/plugin_guard.py
++++ b/Telegram/SourceFiles/exd/python/plugin_guard.py
+@@ -1054,7 +1054,7 @@ def _collapse(source):
+     for start, col, end, end_col, label in sorted(spans, reverse=True):
+         head = lines[start - 1][:col]
+         tail = lines[end - 1][end_col:]
+-        lines[start - 1:end] = [head + '"<exDesktop: ' + label + '>"' + tail]
++        lines[start - 1:end] = [head + '"<eblaGram: ' + label + '>"' + tail]
+     return "\n".join(lines)
+ 
+ 
+@@ -1063,11 +1063,11 @@ def preview(path):
+     source, capabilities, decoded = deobfuscate(path)
+     notes = []
+     if decoded:
+-        notes.append("# exDesktop: the code was encrypted, %d decoded layers are shown below the original" % len(decoded["layers"]))
++        notes.append("# eblaGram: the code was encrypted, %d decoded layers are shown below the original" % len(decoded["layers"]))
+     elif source != original:
+-        notes.append("# exDesktop: the code is encrypted and was decoded only partly, the rest cannot be checked")
++        notes.append("# eblaGram: the code is encrypted and was decoded only partly, the rest cannot be checked")
+     elif capabilities.get("obfuscation"):
+-        notes.append("# exDesktop: the code is obfuscated and cannot be decoded")
++        notes.append("# eblaGram: the code is obfuscated and cannot be decoded")
+     text = _collapse(source)
+     if notes:
+         text = "\n".join(notes) + "\n\n" + text
+diff --git a/Telegram/SourceFiles/exd/python/requirements_installer.py b/Telegram/SourceFiles/exd/python/requirements_installer.py
+index 57bc8233..6c787ab3 100644
+--- a/Telegram/SourceFiles/exd/python/requirements_installer.py
++++ b/Telegram/SourceFiles/exd/python/requirements_installer.py
+@@ -100,7 +100,7 @@ def _install_one(spec: str, depth: int = 0):
+     if name in _failed:
+         raise RuntimeError(_failed[name])
+     url = f"https://pypi.org/pypi/{name}/json"
+-    request = urllib.request.Request(url, headers={"User-Agent": "exDesktop"})
++    request = urllib.request.Request(url, headers={"User-Agent": "eblaGram"})
+     with urllib.request.urlopen(request, timeout=20) as response:
+         info = json.load(response)
+     files = sorted(
+@@ -116,7 +116,7 @@ def _install_one(spec: str, depth: int = 0):
+         _failed[name] = f"{name} contains native code and is not allowed for plugins"
+         raise RuntimeError(_failed[name])
+     request = urllib.request.Request(
+-        wheel["url"], headers={"User-Agent": "exDesktop"})
++        wheel["url"], headers={"User-Agent": "eblaGram"})
+     with urllib.request.urlopen(request, timeout=60) as response:
+         data = response.read()
+     with zipfile.ZipFile(io.BytesIO(data)) as archive:
 diff --git a/Telegram/SourceFiles/history/history_item.cpp b/Telegram/SourceFiles/history/history_item.cpp
 index 2faa5361..67082d94 100644
 --- a/Telegram/SourceFiles/history/history_item.cpp
@@ -5376,9 +6917,34 @@ index c2743859..ab9bd848 100644
  	Languages _languages;
  	mtpRequestId _langPackRequestId = 0;
 diff --git a/Telegram/SourceFiles/lang/lang_instance.cpp b/Telegram/SourceFiles/lang/lang_instance.cpp
-index 3b7535ab..87246321 100644
+index 3b7535ab..428cd0aa 100644
 --- a/Telegram/SourceFiles/lang/lang_instance.cpp
 +++ b/Telegram/SourceFiles/lang/lang_instance.cpp
+@@ -214,20 +214,20 @@ QString PluralCodeForCustom(
+ 	if (index == tr::lng_intro_about.base) {
+ #ifdef Q_OS_WIN
+ 		return IsCyrillic(value)
+-			? QString::fromUtf16(u"exDesktop - \u043D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442 Telegram \u0434\u043B\u044F Windows.")
++			? QString::fromUtf16(u"eblaGram - \u043D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442 Telegram \u0434\u043B\u044F Windows.")
+ 			: GetOriginalValue(index);
+ #else
+ 		return IsCyrillic(value)
+-			? QString::fromUtf16(u"exDesktop - \u043D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442 Telegram \u0434\u043B\u044F Linux.")
++			? QString::fromUtf16(u"eblaGram - \u043D\u0435\u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u043A\u043B\u0438\u0435\u043D\u0442 Telegram \u0434\u043B\u044F Linux.")
+ 			: GetOriginalValue(index);
+ #endif
+ 	} else if (index == tr::lng_about_text1.base) {
+ 		return GetOriginalValue(index);
+ 	}
+-	value.replace(u"Telegram Desktop"_q, u"exDesktop"_q);
++	value.replace(u"Telegram Desktop"_q, u"eblaGram"_q);
+ 	if (index == tr::lng_open_from_tray.base
+ 		|| index == tr::lng_quit_from_tray.base) {
+-		value.replace(u"Telegram"_q, u"exDesktop"_q);
++		value.replace(u"Telegram"_q, u"eblaGram"_q);
+ 	}
+ 	return value;
+ }
 @@ -764,7 +764,26 @@ QString Instance::getNonDefaultValue(const QByteArray &key) const {
  		: QString();
  }
@@ -5426,10 +6992,14 @@ index be776a26..b57736ef 100644
  	if (LogsInMemory) {
  		Assert(LogsInMemory != DeletedLogsInMemory);
 diff --git a/Telegram/SourceFiles/main/main_account.cpp b/Telegram/SourceFiles/main/main_account.cpp
-index ec6b9a45..0ac774cd 100644
+index ec6b9a45..e89ea4a6 100644
 --- a/Telegram/SourceFiles/main/main_account.cpp
 +++ b/Telegram/SourceFiles/main/main_account.cpp
-@@ -9,6 +9,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+@@ -6,9 +6,11 @@ For license and copyright information please follow this link:
+ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ */
+ #include "main/main_account.h"
++#include "exd/exd_ws_proxy.h"
  
  #include "api/api_updates.h"
  #include "base/platform/base_platform_info.h"
@@ -5437,7 +7007,7 @@ index ec6b9a45..0ac774cd 100644
  #include "core/application.h"
  #include "data/data_changes.h"
  #include "data/data_session.h"
-@@ -25,6 +26,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+@@ -25,6 +27,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
  #include "storage/serialize_peer.h"
  #include "storage/storage_account.h"
  #include "storage/storage_domain.h" // Storage::StartResult.
@@ -5445,7 +7015,7 @@ index ec6b9a45..0ac774cd 100644
  #include "tgw/tgw_storage.h"
  #include "ui/ui_utility.h"
  #include "window/window_controller.h"
-@@ -34,6 +36,22 @@ namespace {
+@@ -34,6 +37,22 @@ namespace {
  
  constexpr auto kWideIdsTag = ~uint64(0);
  
@@ -5468,7 +7038,22 @@ index ec6b9a45..0ac774cd 100644
  [[nodiscard]] QString ComposeDataString(const QString &dataName, int index) {
  	auto result = dataName;
  	result.replace('#', QString());
-@@ -125,12 +143,21 @@ void Account::watchSessionChanges() {
+@@ -97,6 +116,14 @@ void Account::watchProxyChanges() {
+ 
+ 	Core::App().proxyChanges(
+ 	) | rpl::on_next([=](const ProxyChange &change) {
++		const auto direct = [](const MTP::ProxyData &proxy) {
++			return proxy.type == MTP::ProxyData::Type::None
++				|| Exd::WsProxy::IsBuiltIn(proxy);
++		};
++		if (_mtp && !_mtp->telegramNetwork()
++			&& direct(change.was) && direct(change.now)) {
++			return;
++		}
+ 		const auto key = [&](const MTP::ProxyData &proxy) {
+ 			return (proxy.type == MTP::ProxyData::Type::Mtproto
+ 				|| proxy.type == MTP::ProxyData::Type::Web)
+@@ -125,12 +152,21 @@ void Account::watchSessionChanges() {
  }
  
  uint64 Account::willHaveSessionUniqueId(MTP::Config *config) const {
@@ -5492,7 +7077,7 @@ index ec6b9a45..0ac774cd 100644
  }
  
  void Account::createSession(
-@@ -427,6 +454,10 @@ void Account::setMtpAuthorization(const QByteArray &serialized) {
+@@ -427,7 +463,14 @@ void Account::setMtpAuthorization(const QByteArray &serialized) {
  void Account::startMtp(std::unique_ptr<MTP::Config> config) {
  	Expects(!_mtp);
  
@@ -5501,9 +7086,13 @@ index ec6b9a45..0ac774cd 100644
 +	}
 +
  	auto fields = base::take(_mtpFields);
++	// Resolve this account before the first network request, including
++	// multi-DC custom servers where dcOptions().optionsLocked() is false.
++	fields.telegramNetwork = Owpengram::CurrentServerForAccount(this).isTelegram;
  	fields.config = std::move(config);
  	fields.deviceModel = Platform::DeviceModelPretty();
-@@ -435,6 +466,8 @@ void Account::startMtp(std::unique_ptr<MTP::Config> config) {
+ 	fields.systemVersion = Platform::SystemVersionPretty();
+@@ -435,6 +478,8 @@ void Account::startMtp(std::unique_ptr<MTP::Config> config) {
  		MTP::Instance::Mode::Normal,
  		std::move(fields));
  
@@ -5512,7 +7101,7 @@ index ec6b9a45..0ac774cd 100644
  	const auto writingKeys = _mtp->lifetime().make_state<bool>(false);
  	_mtp->writeKeysRequests(
  	) | rpl::filter([=] {
-@@ -535,6 +568,17 @@ void Account::logOut() {
+@@ -535,6 +580,17 @@ void Account::logOut() {
  	_loggingOut = true;
  	if (_mtp) {
  		_mtp->logout([=] { loggedOut(); });
@@ -5530,7 +7119,15 @@ index ec6b9a45..0ac774cd 100644
  	} else {
  		// We log out because we've forgotten passcode.
  		loggedOut();
-@@ -623,6 +667,12 @@ void Account::destroyStaleAuthorizationKeys() {
+@@ -575,6 +631,7 @@ void Account::destroyMtpKeys(MTP::AuthKeysList &&keys) {
+ 	auto destroyFields = MTP::Instance::Fields();
+ 
+ 	destroyFields.mainDcId = MTP::Instance::Fields::kNoneMainDc;
++	destroyFields.telegramNetwork = _mtp->telegramNetwork();
+ 	destroyFields.config = std::make_unique<MTP::Config>(_mtp->config());
+ 	destroyFields.keys = std::move(keys);
+ 	destroyFields.deviceModel = Platform::DeviceModelPretty();
+@@ -623,6 +680,12 @@ void Account::destroyStaleAuthorizationKeys() {
  	}
  }
  
@@ -6234,10 +7831,15 @@ index 00000000..8b713634
 +
 +} // namespace MTP::details
 diff --git a/Telegram/SourceFiles/mtproto/mtp_instance.cpp b/Telegram/SourceFiles/mtproto/mtp_instance.cpp
-index 5977eeb7..c4e2c166 100644
+index 5977eeb7..9bffe29d 100644
 --- a/Telegram/SourceFiles/mtproto/mtp_instance.cpp
 +++ b/Telegram/SourceFiles/mtproto/mtp_instance.cpp
-@@ -10,6 +10,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+@@ -7,9 +7,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ */
+ #include "mtproto/mtp_instance.h"
+ #include "exd/exd_crash_log.h"
++#include "exd/ebla_proxy_policy.h"
++#include "exd/exd_ws_proxy.h"
  
  #include "mtproto/details/mtproto_dcenter.h"
  #include "mtproto/details/mtproto_rsa_public_key.h"
@@ -6245,7 +7847,25 @@ index 5977eeb7..c4e2c166 100644
  #include "mtproto/special_config_request.h"
  #include "mtproto/session.h"
  #include "mtproto/mtproto_config.h"
-@@ -1062,6 +1063,21 @@ void Instance::Private::sendRequest(
+@@ -378,7 +381,7 @@ Instance::Private::Private(
+ 	_proxySettings.connectionTypeChanges(
+ 	) | rpl::on_next([=] {
+ 		if (_configLoader) {
+-			_configLoader->setProxyEnabled(_proxySettings.isEnabled());
++			_configLoader->setProxyEnabled(_instance->proxyEnabled());
+ 		}
+ 	}, _lifetime);
+ }
+@@ -532,7 +535,7 @@ void Instance::Private::requestConfig() {
+ 		[=](const Error &error, const Response &) {
+ 			return configLoadFail(error);
+ 		},
+-		_proxySettings.isEnabled());
++		_instance->proxyEnabled());
+ 	_configLoader->load();
+ }
+ 
+@@ -1062,6 +1065,21 @@ void Instance::Private::sendRequest(
  			unsigned((*request)[details::SerializedRequest::kMessageBodyPosition]));
  	}
  
@@ -6267,7 +7887,31 @@ index 5977eeb7..c4e2c166 100644
  	request->requestId = requestId;
  	storeRequest(requestId, request, std::move(callbacks));
  
-@@ -2313,6 +2329,7 @@ rpl::lifetime &Instance::lifetime() {
+@@ -2037,6 +2055,7 @@ void Instance::Private::prepareToDestroy() {
+ 
+ Instance::Instance(Mode mode, Fields &&fields)
+ : QObject()
++, _telegramNetwork(fields.telegramNetwork)
+ , _private(std::make_unique<Private>(this, mode, std::move(fields))) {
+ 	_private->start();
+ }
+@@ -2211,6 +2230,15 @@ Environment Instance::environment() const {
+ 	return _private->environment();
+ }
+ 
++bool Instance::proxyEnabled() const {
++	const auto &settings = Core::App().settings().proxy();
++	return Exd::WsProxy::UseSelectedProxy(
++		settings.isEnabled(),
++		_telegramNetwork,
++		!_telegramNetwork && settings.isEnabled()
++			&& Exd::WsProxy::IsBuiltIn(settings.selected()));
++}
++
+ bool Instance::isTestMode() const {
+ 	return _private->isTestMode();
+ }
+@@ -2313,6 +2341,7 @@ rpl::lifetime &Instance::lifetime() {
  
  Instance::~Instance() {
  	_private->prepareToDestroy();
@@ -6276,10 +7920,10 @@ index 5977eeb7..c4e2c166 100644
  
  } // namespace MTP
 diff --git a/Telegram/SourceFiles/mtproto/mtp_instance.h b/Telegram/SourceFiles/mtproto/mtp_instance.h
-index c18b567b..6936d13c 100644
+index c18b567b..b5317c95 100644
 --- a/Telegram/SourceFiles/mtproto/mtp_instance.h
 +++ b/Telegram/SourceFiles/mtproto/mtp_instance.h
-@@ -39,10 +39,10 @@ public:
+@@ -39,16 +39,17 @@ public:
  		Fields &operator=(Fields &&other);
  		~Fields();
  
@@ -6294,6 +7938,30 @@ index c18b567b..6936d13c 100644
  
  		std::unique_ptr<Config> config;
  		DcId mainDcId = kNotSetMainDc;
+ 		AuthKeysList keys;
+ 		QString deviceModel;
+ 		QString systemVersion;
++		bool telegramNetwork = true;
+ 	};
+ 
+ 	enum class Mode {
+@@ -80,6 +81,8 @@ public:
+ 	[[nodiscard]] DcOptions &dcOptions() const;
+ 	[[nodiscard]] Environment environment() const;
+ 	[[nodiscard]] bool isTestMode() const;
++	[[nodiscard]] bool telegramNetwork() const { return _telegramNetwork; }
++	[[nodiscard]] bool proxyEnabled() const;
+ 	[[nodiscard]] QString deviceModel() const;
+ 	[[nodiscard]] QString systemVersion() const;
+ 
+@@ -242,6 +245,7 @@ private:
+ 		mtpRequestId afterRequestId);
+ 
+ 	class Private;
++	const bool _telegramNetwork;
+ 	const std::unique_ptr<Private> _private;
+ 
+ };
 diff --git a/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp b/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp
 index 1d79ae9e..a32d4a0a 100644
 --- a/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp
@@ -6499,6 +8167,19 @@ index 00000000..49ae2176
 +}
 +
 +} // namespace MTP
+diff --git a/Telegram/SourceFiles/mtproto/session.cpp b/Telegram/SourceFiles/mtproto/session.cpp
+index c8cd0ada..de542a19 100644
+--- a/Telegram/SourceFiles/mtproto/session.cpp
++++ b/Telegram/SourceFiles/mtproto/session.cpp
+@@ -251,7 +251,7 @@ void Session::restart() {
+ void Session::refreshOptions() {
+ 	const auto &settings = Core::App().settings().proxy();
+ 	const auto &proxy = settings.selected();
+-	const auto isEnabled = settings.isEnabled();
++	const auto isEnabled = _instance->proxyEnabled();
+ 	const auto proxyType = (isEnabled ? proxy.type : ProxyData::Type::None);
+ 	const auto useTcp = (proxyType != ProxyData::Type::Http);
+ 	const auto useHttp = (proxyType != ProxyData::Type::Mtproto)
 diff --git a/Telegram/SourceFiles/mtproto/session_private.cpp b/Telegram/SourceFiles/mtproto/session_private.cpp
 index 9ea9f3e2..df05eecb 100644
 --- a/Telegram/SourceFiles/mtproto/session_private.cpp
@@ -8123,6 +9804,61 @@ index 286366a7..0fa54f58 100644
  		if (validateShortcutAt(path)) {
  			return true;
  		}
+diff --git a/Telegram/SourceFiles/settings/sections/settings_advanced.cpp b/Telegram/SourceFiles/settings/sections/settings_advanced.cpp
+index f2e4be8b..52a1c25c 100644
+--- a/Telegram/SourceFiles/settings/sections/settings_advanced.cpp
++++ b/Telegram/SourceFiles/settings/sections/settings_advanced.cpp
+@@ -110,7 +110,7 @@ void BuildDataStorageSection(SectionBuilder &builder) {
+ 
+ 	const auto connectionType = [=] {
+ 		const auto transport = account->mtp().dctransport();
+-		if (!Core::App().settings().proxy().isEnabled()) {
++		if (!account->mtp().proxyEnabled()) {
+ 			return transport.isEmpty()
+ 				? tr::lng_connection_auto_connecting(tr::now)
+ 				: tr::lng_connection_auto(tr::now, lt_transport, transport);
+@@ -1442,7 +1442,7 @@ void SetupConnectionType(
+ 		not_null<Ui::VerticalLayout*> container) {
+ 	const auto connectionType = [=] {
+ 		const auto transport = account->mtp().dctransport();
+-		if (!Core::App().settings().proxy().isEnabled()) {
++		if (!account->mtp().proxyEnabled()) {
+ 			return transport.isEmpty()
+ 				? tr::lng_connection_auto_connecting(tr::now)
+ 				: tr::lng_connection_auto(tr::now, lt_transport, transport);
+diff --git a/Telegram/SourceFiles/settings/sections/settings_exd.cpp b/Telegram/SourceFiles/settings/sections/settings_exd.cpp
+index 649e23b6..ba3a83cf 100644
+--- a/Telegram/SourceFiles/settings/sections/settings_exd.cpp
++++ b/Telegram/SourceFiles/settings/sections/settings_exd.cpp
+@@ -3400,7 +3400,7 @@ void PartOther3(SectionBuilder &builder) {
+ 					Core::App().getFileDialogParent(),
+ 					tr::lng_exd_export(tr::now),
+ 					u"JSON (*.json)"_q,
+-					u"exdesktop-settings.json"_q,
++					u"eblagram-settings.json"_q,
+ 					[=](QString &&path) {
+ 						auto file = QFile(path);
+ 						if (file.open(QIODevice::WriteOnly)) {
+@@ -3484,8 +3484,8 @@ void PartMain2(SectionBuilder &builder) {
+ 			builder,
+ 			u"website"_q,
+ 			tr::lng_exd_website(),
+-			u"exdesktop.xyz"_q,
+-			u"https://exdesktop.xyz"_q,
++			u"eblaGram"_q,
++			u"https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram"_q,
+ 			{ &st::exdIconWebsite });
+ 	});
+ }
+@@ -5667,7 +5667,7 @@ void ShowExdBadgeBox(
+ 				st::exdBadgeInfoTitle);
+ 			const auto subLabel = Ui::CreateChild<Ui::FlatLabel>(
+ 				top,
+-				rpl::single(u"exDesktop"_q),
++				rpl::single(u"eblaGram"_q),
+ 				st::exdBadgeStepText);
+ 			top->widthValue() | rpl::on_next([=](int width) {
+ 				const auto left = size + style::ConvertScale(18);
 diff --git a/Telegram/SourceFiles/settings/sections/settings_information.cpp b/Telegram/SourceFiles/settings/sections/settings_information.cpp
 index 1a3837c4..b042dc08 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_information.cpp
@@ -8404,9 +10140,18 @@ index 1a3837c4..b042dc08 100644
  
  void BuildInformationSection(SectionBuilder &builder) {
 diff --git a/Telegram/SourceFiles/settings/sections/settings_main.cpp b/Telegram/SourceFiles/settings/sections/settings_main.cpp
-index cc3f1d40..e50fd3a3 100644
+index cc3f1d40..07989a6a 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_main.cpp
 +++ b/Telegram/SourceFiles/settings/sections/settings_main.cpp
+@@ -400,7 +400,7 @@ void BuildSectionButtons(SectionBuilder &builder) {
+ 		.title = tr::lng_exd_title(),
+ 		.icon = { &st::exdIconLogo },
+ 		.onClick = [=] { showOther(ExdId()); },
+-		.keywords = { u"exdesktop"_q },
++		.keywords = { u"eblagram"_q },
+ 	});
+ 	if (Exd::Bool(u"ai_chat_main"_q)) {
+ 		const auto ai = builder.addButton({
 @@ -682,10 +682,12 @@ protected:
  };
  
@@ -8465,11 +10210,11 @@ index cc3f1d40..e50fd3a3 100644
 -		.onClick = [=] { OpenAskQuestionConfirm(controller); },
 -		.keywords = { u"contact"_q, u"feedback"_q },
 +		.id = u"main/owpengram-github"_q,
-+		.title = rpl::single(u"OwpenGram"_q),
++		.title = rpl::single(u"eblaGram"_q),
 +		.icon = { &st::menuIconGithub },
 +		.onClick = [] {
 +			UrlClickHandler::Open(
-+				u"https://github.com/owpengram/owpengram-server"_q);
++				u"https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram"_q);
 +		},
 +		.keywords = { u"github"_q, u"source"_q, u"project"_q },
  	});
@@ -9325,6 +11070,19 @@ index 61835996..d3b9cc9b 100644
  		setDialogTitle(title + added + suffix, thread);
  		return;
  	}
+diff --git a/Telegram/SourceFiles/window/window_connecting_widget.cpp b/Telegram/SourceFiles/window/window_connecting_widget.cpp
+index 5cab6428..85c4488f 100644
+--- a/Telegram/SourceFiles/window/window_connecting_widget.cpp
++++ b/Telegram/SourceFiles/window/window_connecting_widget.cpp
+@@ -323,7 +323,7 @@ void ConnectionState::refreshState() {
+ 		const auto ready = !Core::UpdaterDisabled()
+ 			&& (Checker().state() == Checker::State::Ready);
+ 		const auto state = _account->mtp().dcstate();
+-		const auto proxy = Core::App().settings().proxy().isEnabled();
++		const auto proxy = _account->mtp().proxyEnabled();
+ 		if (state == MTP::ConnectingState
+ 			|| state == MTP::DisconnectedState
+ 			|| (state < 0 && state > -600)) {
 diff --git a/Telegram/SourceFiles/window/window_controller.cpp b/Telegram/SourceFiles/window/window_controller.cpp
 index e937c26a..d170e6b8 100644
 --- a/Telegram/SourceFiles/window/window_controller.cpp
@@ -9514,6 +11272,32 @@ index a20a0f66..d2a2b02c 100644
 +mainMenuServerSkip: 2px;
  mainMenuToggleSize: 6px;
  mainMenuTogglePosition: point(30px, 30px);
+diff --git a/Telegram/SourceFiles/window/window_restore_shell.cpp b/Telegram/SourceFiles/window/window_restore_shell.cpp
+index 0f11f8dc..41e4c333 100644
+--- a/Telegram/SourceFiles/window/window_restore_shell.cpp
++++ b/Telegram/SourceFiles/window/window_restore_shell.cpp
+@@ -30,7 +30,7 @@ RestoreShell::RestoreShell(
+ 	const QString &title,
+ 	Core::WindowPosition position)
+ : _window(base::make_unique_q<Ui::RpWindow>()) {
+-	_window->setTitle(title.isEmpty() ? u"exDesktop"_q : title);
++	_window->setTitle(title.isEmpty() ? u"eblaGram"_q : title);
+ 	_window->setMinimumSize(
+ 		QSize(st::windowShellMinWidth, st::windowShellMinHeight));
+ 	setupBody();
+diff --git a/Telegram/SourceFiles/window/window_saved_windows.cpp b/Telegram/SourceFiles/window/window_saved_windows.cpp
+index 055a2383..425e466b 100644
+--- a/Telegram/SourceFiles/window/window_saved_windows.cpp
++++ b/Telegram/SourceFiles/window/window_saved_windows.cpp
+@@ -1095,7 +1095,7 @@ QString SavedWindows::shellTitle(
+ 		? st::wrap_rtl(session->user()->name())
+ 		: QString();
+ 	return name.isEmpty()
+-		? (user.isEmpty() ? u"exDesktop"_q : user)
++		? (user.isEmpty() ? u"eblaGram"_q : user)
+ 		: user.isEmpty()
+ 		? name
+ 		: (name + u" @ "_q + user);
 diff --git a/Telegram/cmake/generate_scheme.cmake b/Telegram/cmake/generate_scheme.cmake
 index 310e49d6..009437bb 100644
 --- a/Telegram/cmake/generate_scheme.cmake

@@ -1,4 +1,5 @@
 #include "scheme.h"
+#include "exd/ebla_proxy_policy.h"
 #include "mtproto/network_layer.h"
 #include "wallet/wallet_internal_gram_amount.h"
 #ifdef NDEBUG
@@ -23,6 +24,21 @@ bool accepts(const mtpBuffer &words, mtpTypeId expected) {
 }
 
 int main() {
+	using namespace Exd::WsProxy;
+	constexpr auto key = u"0123456789abcdef0123456789abcdef";
+	const auto local = u"127.0.0.1";
+	assert(MatchesLocalBridge(local, u"dd0123456789abcdef0123456789abcdef", key));
+	assert(MatchesLocalBridge(local, u"ee0123456789abcdef0123456789abcdef616263", key));
+	assert(!MatchesLocalBridge(local, u"dd1123456789abcdef0123456789abcdef", key));
+	assert(!MatchesLocalBridge(local, u"dd", u""));
+	assert(!MatchesLocalBridge(u"proxy.test", u"dd0123456789abcdef0123456789abcdef", key));
+	for (const auto telegram : { true, false, true }) {
+		assert(UseSelectedProxy(true, telegram, true) == telegram);
+		assert(UseSelectedProxy(true, telegram, false));
+		assert(!UseSelectedProxy(false, telegram, false));
+		assert(!UseSelectedProxy(false, telegram, true));
+	}
+	puts("TgWsProxy per-account policy OK");
 	for (const auto legacy : { false, true }) {
 		auto words = mtpBuffer();
 		words.push_back(legacy ? 0x15ba6c40 : mtpc_messages_dialogs);
