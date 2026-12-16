@@ -1,5 +1,5 @@
 diff --git a/Telegram/CMakeLists.txt b/Telegram/CMakeLists.txt
-index 2197b36a..5b266ba6 100644
+index 2197b36..5b266ba 100644
 --- a/Telegram/CMakeLists.txt
 +++ b/Telegram/CMakeLists.txt
 @@ -2781,6 +2781,24 @@ PRIVATE
@@ -38,7 +38,7 @@ index 2197b36a..5b266ba6 100644
  if (CMAKE_GENERATOR STREQUAL Xcode)
 diff --git a/Telegram/Resources/icons/menu/github.svg b/Telegram/Resources/icons/menu/github.svg
 new file mode 100644
-index 00000000..051db47e
+index 0000000..051db47
 --- /dev/null
 +++ b/Telegram/Resources/icons/menu/github.svg
 @@ -0,0 +1,7 @@
@@ -50,7 +50,7 @@ index 00000000..051db47e
 +    </g>
 +</svg>
 diff --git a/Telegram/Resources/langs/lang.strings b/Telegram/Resources/langs/lang.strings
-index 3f203b26..b2b0272b 100644
+index 3f203b2..5ff6785 100644
 --- a/Telegram/Resources/langs/lang.strings
 +++ b/Telegram/Resources/langs/lang.strings
 @@ -28,9 +28,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -485,14 +485,19 @@ index 3f203b26..b2b0272b 100644
  "lng_story_post_button" = "Post Story";
  "lng_story_add_button" = "Add Story";
  "lng_story_post_title" = "New Story";
-@@ -10965,3 +10965,61 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+@@ -10965,3 +10965,66 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
  "lng_dictation_original" = "Restore Original";
  
  // Keys finished
 +
-+"lng_internal_gram_title" = "Internal GRAM";
++"lng_internal_gram_title" = "GORAM";
++"lng_internal_gram_send" = "Send GORAM";
++"lng_internal_gram_notify" = "Tell in chat";
++"lng_internal_gram_sent" = "Transfer complete";
++"lng_internal_gram_receipt" = "Check your wallet for the transfer.";
++"lng_internal_gram_review" = "Review";
 +"lng_internal_gram_receive" = "Receive";
-+"lng_internal_gram_notice" = "Only on this server. Share your ID to receive GRAM. Comments are stored unencrypted.";
++"lng_internal_gram_notice" = "Only on this server. Share your ID to receive GORAM. Comments are stored unencrypted.";
 +"lng_internal_gram_refresh" = "Refresh";
 +"lng_internal_gram_amount" = "Enter a positive amount with up to 9 decimal places.";
 +"lng_internal_gram_unknown" = "Transfer status unknown. Check the history. Retry uses the same transfer ID.";
@@ -548,7 +553,7 @@ index 3f203b26..b2b0272b 100644
 +"lng_owpengram_tg_link_no_account" = "This link is for Telegram's official network. Please log in to a Telegram account in this app to open it.";
 +"lng_owpengram_owpg_other_server" = "This link belongs to a server you're not connected to:";
 diff --git a/Telegram/Resources/winrc/Telegram.rc b/Telegram/Resources/winrc/Telegram.rc
-index 24a84668..f0af7c15 100644
+index 24a8466..f0af7c1 100644
 --- a/Telegram/Resources/winrc/Telegram.rc
 +++ b/Telegram/Resources/winrc/Telegram.rc
 @@ -60,11 +60,11 @@ BEGIN
@@ -567,7 +572,7 @@ index 24a84668..f0af7c15 100644
          END
      END
 diff --git a/Telegram/SourceFiles/api/api_authorizations.cpp b/Telegram/SourceFiles/api/api_authorizations.cpp
-index 65c46873..ac13dfbc 100644
+index 65c4687..ac13dfb 100644
 --- a/Telegram/SourceFiles/api/api_authorizations.cpp
 +++ b/Telegram/SourceFiles/api/api_authorizations.cpp
 @@ -10,6 +10,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -598,7 +603,7 @@ index 65c46873..ac13dfbc 100644
  	const auto appVer = [&] {
  		const auto version = qs(data.vapp_version());
 diff --git a/Telegram/SourceFiles/api/api_updates.cpp b/Telegram/SourceFiles/api/api_updates.cpp
-index 78ad1b96..b59d2fce 100644
+index 78ad1b9..b59d2fc 100644
 --- a/Telegram/SourceFiles/api/api_updates.cpp
 +++ b/Telegram/SourceFiles/api/api_updates.cpp
 @@ -53,14 +53,15 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -689,7 +694,7 @@ index 78ad1b96..b59d2fce 100644
  	} break;
  
 diff --git a/Telegram/SourceFiles/boxes/about_box.cpp b/Telegram/SourceFiles/boxes/about_box.cpp
-index 401b1743..2f7a6438 100644
+index 401b174..2f7a643 100644
 --- a/Telegram/SourceFiles/boxes/about_box.cpp
 +++ b/Telegram/SourceFiles/boxes/about_box.cpp
 @@ -49,11 +49,11 @@ rpl::producer<TextWithEntities> Text2() {
@@ -719,7 +724,7 @@ index 401b1743..2f7a6438 100644
  		lt_chat_link,
 diff --git a/Telegram/SourceFiles/boxes/owpengram_add_server_box.cpp b/Telegram/SourceFiles/boxes/owpengram_add_server_box.cpp
 new file mode 100644
-index 00000000..e992a0fe
+index 0000000..e992a0f
 --- /dev/null
 +++ b/Telegram/SourceFiles/boxes/owpengram_add_server_box.cpp
 @@ -0,0 +1,599 @@
@@ -1324,7 +1329,7 @@ index 00000000..e992a0fe
 +}
 diff --git a/Telegram/SourceFiles/boxes/owpengram_add_server_box.h b/Telegram/SourceFiles/boxes/owpengram_add_server_box.h
 new file mode 100644
-index 00000000..53cdfa62
+index 0000000..53cdfa6
 --- /dev/null
 +++ b/Telegram/SourceFiles/boxes/owpengram_add_server_box.h
 @@ -0,0 +1,82 @@
@@ -1412,7 +1417,7 @@ index 00000000..53cdfa62
 +};
 diff --git a/Telegram/SourceFiles/boxes/owpengram_connecting_box.cpp b/Telegram/SourceFiles/boxes/owpengram_connecting_box.cpp
 new file mode 100644
-index 00000000..3c7e4385
+index 0000000..3c7e438
 --- /dev/null
 +++ b/Telegram/SourceFiles/boxes/owpengram_connecting_box.cpp
 @@ -0,0 +1,96 @@
@@ -1514,7 +1519,7 @@ index 00000000..3c7e4385
 +}
 diff --git a/Telegram/SourceFiles/boxes/owpengram_connecting_box.h b/Telegram/SourceFiles/boxes/owpengram_connecting_box.h
 new file mode 100644
-index 00000000..d0d81c27
+index 0000000..d0d81c2
 --- /dev/null
 +++ b/Telegram/SourceFiles/boxes/owpengram_connecting_box.h
 @@ -0,0 +1,47 @@
@@ -1567,7 +1572,7 @@ index 00000000..d0d81c27
 +};
 diff --git a/Telegram/SourceFiles/boxes/owpengram_server_details_box.cpp b/Telegram/SourceFiles/boxes/owpengram_server_details_box.cpp
 new file mode 100644
-index 00000000..c27b9587
+index 0000000..c27b958
 --- /dev/null
 +++ b/Telegram/SourceFiles/boxes/owpengram_server_details_box.cpp
 @@ -0,0 +1,466 @@
@@ -2039,7 +2044,7 @@ index 00000000..c27b9587
 +}
 diff --git a/Telegram/SourceFiles/boxes/owpengram_server_details_box.h b/Telegram/SourceFiles/boxes/owpengram_server_details_box.h
 new file mode 100644
-index 00000000..4f3d2039
+index 0000000..4f3d203
 --- /dev/null
 +++ b/Telegram/SourceFiles/boxes/owpengram_server_details_box.h
 @@ -0,0 +1,40 @@
@@ -2084,7 +2089,7 @@ index 00000000..4f3d2039
 +
 +};
 diff --git a/Telegram/SourceFiles/boxes/premium_limits_box.cpp b/Telegram/SourceFiles/boxes/premium_limits_box.cpp
-index 64e089be..ed195c47 100644
+index 64e089b..ed195c4 100644
 --- a/Telegram/SourceFiles/boxes/premium_limits_box.cpp
 +++ b/Telegram/SourceFiles/boxes/premium_limits_box.cpp
 @@ -31,6 +31,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -2133,7 +2138,7 @@ index 64e089be..ed195c47 100644
  	const auto tooLarge = (fileSizeBytes > premiumLimit * 512ULL * 1024);
  	const auto showLimit = tooLarge ? premiumGb : defaultGb;
 diff --git a/Telegram/SourceFiles/boxes/send_files_box.cpp b/Telegram/SourceFiles/boxes/send_files_box.cpp
-index edf71869..7cd6860f 100644
+index edf7186..7cd6860 100644
 --- a/Telegram/SourceFiles/boxes/send_files_box.cpp
 +++ b/Telegram/SourceFiles/boxes/send_files_box.cpp
 @@ -2672,7 +2672,17 @@ void SendFilesBox::applySendImagesAsPhotosOverride(
@@ -2156,7 +2161,7 @@ index edf71869..7cd6860f 100644
  	}
  	applySendImagesAsPhotosOverride(list);
 diff --git a/Telegram/SourceFiles/calls/calls_call.cpp b/Telegram/SourceFiles/calls/calls_call.cpp
-index b1b6a49a..ee1b2fe9 100644
+index b1b6a49..ee1b2fe 100644
 --- a/Telegram/SourceFiles/calls/calls_call.cpp
 +++ b/Telegram/SourceFiles/calls/calls_call.cpp
 @@ -946,9 +946,11 @@ bool Call::handleUpdate(const MTPPhoneCall &call) {
@@ -2175,7 +2180,7 @@ index b1b6a49a..ee1b2fe9 100644
  			_discardedDuration = duration->v;
  		}
 diff --git a/Telegram/SourceFiles/chat_helpers/emoji_list_widget.cpp b/Telegram/SourceFiles/chat_helpers/emoji_list_widget.cpp
-index f76444f2..ce703c44 100644
+index f76444f..ce703c4 100644
 --- a/Telegram/SourceFiles/chat_helpers/emoji_list_widget.cpp
 +++ b/Telegram/SourceFiles/chat_helpers/emoji_list_widget.cpp
 @@ -37,6 +37,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -2213,7 +2218,7 @@ index f76444f2..ce703c44 100644
  }
 diff --git a/Telegram/SourceFiles/codegen/scheme/read_233.py b/Telegram/SourceFiles/codegen/scheme/read_233.py
 new file mode 100644
-index 00000000..48389aa8
+index 0000000..48389aa
 --- /dev/null
 +++ b/Telegram/SourceFiles/codegen/scheme/read_233.py
 @@ -0,0 +1,64 @@
@@ -2282,7 +2287,7 @@ index 00000000..48389aa8
 +if __name__ == '__main__':
 +    adapt(Path(sys.argv[1]))
 diff --git a/Telegram/SourceFiles/core/application.cpp b/Telegram/SourceFiles/core/application.cpp
-index ac159ae2..176ab6fa 100644
+index ac159ae..176ab6f 100644
 --- a/Telegram/SourceFiles/core/application.cpp
 +++ b/Telegram/SourceFiles/core/application.cpp
 @@ -23,7 +23,6 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -2786,7 +2791,7 @@ index ac159ae2..176ab6fa 100644
  		.displayAppDescription = AppName.utf16(),
  	});
 diff --git a/Telegram/SourceFiles/core/application.h b/Telegram/SourceFiles/core/application.h
-index 7ff81217..ca312e0a 100644
+index 7ff8121..ca312e0 100644
 --- a/Telegram/SourceFiles/core/application.h
 +++ b/Telegram/SourceFiles/core/application.h
 @@ -304,6 +304,7 @@ public:
@@ -2799,7 +2804,7 @@ index 7ff81217..ca312e0a 100644
  
 diff --git a/Telegram/SourceFiles/core/branding.h b/Telegram/SourceFiles/core/branding.h
 new file mode 100644
-index 00000000..26b9e234
+index 0000000..26b9e23
 --- /dev/null
 +++ b/Telegram/SourceFiles/core/branding.h
 @@ -0,0 +1,50 @@
@@ -2854,7 +2859,7 @@ index 00000000..26b9e234
 +
 +} // namespace Branding
 diff --git a/Telegram/SourceFiles/core/click_handler_types.cpp b/Telegram/SourceFiles/core/click_handler_types.cpp
-index ac3dda93..b635d1ec 100644
+index ac3dda9..b635d1e 100644
 --- a/Telegram/SourceFiles/core/click_handler_types.cpp
 +++ b/Telegram/SourceFiles/core/click_handler_types.cpp
 @@ -516,6 +516,7 @@ void HiddenUrlClickHandler::Open(QString url, QVariant context) {
@@ -2874,7 +2879,7 @@ index ac3dda93..b635d1ec 100644
  		|| !_bot
  		|| !game) {
 diff --git a/Telegram/SourceFiles/core/core_settings.cpp b/Telegram/SourceFiles/core/core_settings.cpp
-index 888c76bc..4580cfcc 100644
+index 888c76b..4580cfc 100644
 --- a/Telegram/SourceFiles/core/core_settings.cpp
 +++ b/Telegram/SourceFiles/core/core_settings.cpp
 @@ -15,6 +15,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3058,7 +3063,7 @@ index 888c76bc..4580cfcc 100644
  		QVector<QPair<QString, ushort>> data) {
  	if (!_recentEmojiPreload.empty() || data.isEmpty()) {
 diff --git a/Telegram/SourceFiles/core/core_settings.h b/Telegram/SourceFiles/core/core_settings.h
-index da3a87f3..e371d543 100644
+index da3a87f..e371d54 100644
 --- a/Telegram/SourceFiles/core/core_settings.h
 +++ b/Telegram/SourceFiles/core/core_settings.h
 @@ -783,6 +783,13 @@ public:
@@ -3098,7 +3103,7 @@ index da3a87f3..e371d543 100644
  	rpl::variable<WindowTitleContent> _windowTitleContent;
  	WindowPosition _windowPosition; // per-window
 diff --git a/Telegram/SourceFiles/core/crash_report_window.cpp b/Telegram/SourceFiles/core/crash_report_window.cpp
-index 5e02730a..6357e200 100644
+index 5e02730..6357e20 100644
 --- a/Telegram/SourceFiles/core/crash_report_window.cpp
 +++ b/Telegram/SourceFiles/core/crash_report_window.cpp
 @@ -40,7 +40,7 @@ PreLaunchWindow::PreLaunchWindow(QString title) {
@@ -3112,7 +3117,7 @@ index 5e02730a..6357e200 100644
  	p.setColor(QPalette::Window, QColor(255, 255, 255));
 diff --git a/Telegram/SourceFiles/core/email_signup_phone.cpp b/Telegram/SourceFiles/core/email_signup_phone.cpp
 new file mode 100644
-index 00000000..301afe5e
+index 0000000..301afe5
 --- /dev/null
 +++ b/Telegram/SourceFiles/core/email_signup_phone.cpp
 @@ -0,0 +1,116 @@
@@ -3234,7 +3239,7 @@ index 00000000..301afe5e
 +} // namespace Core
 diff --git a/Telegram/SourceFiles/core/email_signup_phone.h b/Telegram/SourceFiles/core/email_signup_phone.h
 new file mode 100644
-index 00000000..7989c150
+index 0000000..7989c15
 --- /dev/null
 +++ b/Telegram/SourceFiles/core/email_signup_phone.h
 @@ -0,0 +1,32 @@
@@ -3271,7 +3276,7 @@ index 00000000..7989c150
 +
 +} // namespace Core
 diff --git a/Telegram/SourceFiles/core/launcher.cpp b/Telegram/SourceFiles/core/launcher.cpp
-index 5a1fe001..456dd2ca 100644
+index 5a1fe00..456dd2c 100644
 --- a/Telegram/SourceFiles/core/launcher.cpp
 +++ b/Telegram/SourceFiles/core/launcher.cpp
 @@ -341,7 +341,7 @@ void Launcher::init() {
@@ -3284,7 +3289,7 @@ index 5a1fe001..456dd2ca 100644
  #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
  	// fallback session management is useless for tdesktop since it doesn't have
 diff --git a/Telegram/SourceFiles/core/local_url_handlers.cpp b/Telegram/SourceFiles/core/local_url_handlers.cpp
-index e6eb897c..33d212a5 100644
+index e6eb897..33d212a 100644
 --- a/Telegram/SourceFiles/core/local_url_handlers.cpp
 +++ b/Telegram/SourceFiles/core/local_url_handlers.cpp
 @@ -82,6 +82,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3386,7 +3391,7 @@ index e6eb897c..33d212a5 100644
  	if (telegramMeMatch) {
  		const auto query = telegramMeMatch->capturedView(5);
 diff --git a/Telegram/SourceFiles/core/local_url_handlers.h b/Telegram/SourceFiles/core/local_url_handlers.h
-index 1af185e7..1e15575a 100644
+index 1af185e..1e15575 100644
 --- a/Telegram/SourceFiles/core/local_url_handlers.h
 +++ b/Telegram/SourceFiles/core/local_url_handlers.h
 @@ -23,6 +23,10 @@ namespace Window {
@@ -3418,7 +3423,7 @@ index 1af185e7..1e15575a 100644
  
  [[nodiscard]] bool IsMiniAppUrl(const QString &url);
 diff --git a/Telegram/SourceFiles/core/proxy_rotation_manager.cpp b/Telegram/SourceFiles/core/proxy_rotation_manager.cpp
-index 01a90cba..930390a9 100644
+index 01a90cb..930390a 100644
 --- a/Telegram/SourceFiles/core/proxy_rotation_manager.cpp
 +++ b/Telegram/SourceFiles/core/proxy_rotation_manager.cpp
 @@ -58,7 +58,8 @@ std::vector<not_null<Main::Account*>> ProxyRotationManager::productionAccounts()
@@ -3432,7 +3437,7 @@ index 01a90cba..930390a9 100644
  		}
  		result.push_back(account);
 diff --git a/Telegram/SourceFiles/core/ui_integration.cpp b/Telegram/SourceFiles/core/ui_integration.cpp
-index 0e93b2c2..3be76ee1 100644
+index 0e93b2c..3be76ee 100644
 --- a/Telegram/SourceFiles/core/ui_integration.cpp
 +++ b/Telegram/SourceFiles/core/ui_integration.cpp
 @@ -599,7 +599,8 @@ bool UiIntegration::handleUrlClick(
@@ -3446,7 +3451,7 @@ index 0e93b2c2..3be76ee1 100644
  			context,
  			Kind::InApp);
 diff --git a/Telegram/SourceFiles/core/version.h b/Telegram/SourceFiles/core/version.h
-index 00cd9460..2619360b 100644
+index 00cd946..2619360 100644
 --- a/Telegram/SourceFiles/core/version.h
 +++ b/Telegram/SourceFiles/core/version.h
 @@ -18,10 +18,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3464,7 +3469,7 @@ index 00cd9460..2619360b 100644
  constexpr auto AppVersionStr = "7.5.1";
  constexpr auto AppBetaVersion = false;
 diff --git a/Telegram/SourceFiles/data/components/promo_suggestions.cpp b/Telegram/SourceFiles/data/components/promo_suggestions.cpp
-index 0e16fc76..d4ee3346 100644
+index 0e16fc7..d4ee334 100644
 --- a/Telegram/SourceFiles/data/components/promo_suggestions.cpp
 +++ b/Telegram/SourceFiles/data/components/promo_suggestions.cpp
 @@ -19,6 +19,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3485,7 +3490,7 @@ index 0e16fc76..d4ee3346 100644
  		}
  		const auto &proxy = Core::App().settings().proxy().selected();
 diff --git a/Telegram/SourceFiles/data/data_message_reactions.cpp b/Telegram/SourceFiles/data/data_message_reactions.cpp
-index 6b774e7e..40d6cc8b 100644
+index 6b774e7..40d6cc8 100644
 --- a/Telegram/SourceFiles/data/data_message_reactions.cpp
 +++ b/Telegram/SourceFiles/data/data_message_reactions.cpp
 @@ -17,6 +17,14 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3527,7 +3532,7 @@ index 6b774e7e..40d6cc8b 100644
  			.selectAnimation = select,
  			.centerIcon = center,
 diff --git a/Telegram/SourceFiles/data/data_peer.cpp b/Telegram/SourceFiles/data/data_peer.cpp
-index 9561df56..a1a7a6aa 100644
+index 9561df5..a1a7a6a 100644
 --- a/Telegram/SourceFiles/data/data_peer.cpp
 +++ b/Telegram/SourceFiles/data/data_peer.cpp
 @@ -42,21 +42,21 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3574,7 +3579,7 @@ index 9561df56..a1a7a6aa 100644
  	return nullptr;
  }
 diff --git a/Telegram/SourceFiles/data/data_session.cpp b/Telegram/SourceFiles/data/data_session.cpp
-index 43f64806..bf8f38c9 100644
+index 43f6480..bf8f38c 100644
 --- a/Telegram/SourceFiles/data/data_session.cpp
 +++ b/Telegram/SourceFiles/data/data_session.cpp
 @@ -31,6 +31,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -3617,7 +3622,7 @@ index 43f64806..bf8f38c9 100644
  			MTP_string("42777"),
 diff --git a/Telegram/SourceFiles/exd/ebla_proxy_policy.h b/Telegram/SourceFiles/exd/ebla_proxy_policy.h
 new file mode 100644
-index 00000000..34f0a990
+index 0000000..34f0a99
 --- /dev/null
 +++ b/Telegram/SourceFiles/exd/ebla_proxy_policy.h
 @@ -0,0 +1,28 @@
@@ -3650,7 +3655,7 @@ index 00000000..34f0a990
 +
 +} // namespace Exd::WsProxy
 diff --git a/Telegram/SourceFiles/exd/exd_app_icon.cpp b/Telegram/SourceFiles/exd/exd_app_icon.cpp
-index e0eb9174..10dbde07 100644
+index e0eb917..10dbde0 100644
 --- a/Telegram/SourceFiles/exd/exd_app_icon.cpp
 +++ b/Telegram/SourceFiles/exd/exd_app_icon.cpp
 @@ -54,7 +54,7 @@ namespace {
@@ -3672,7 +3677,7 @@ index e0eb9174..10dbde07 100644
  		if (info.absoluteFilePath() != QFileInfo(keep).absoluteFilePath()) {
  			QFile::remove(info.absoluteFilePath());
 diff --git a/Telegram/SourceFiles/exd/exd_badges.cpp b/Telegram/SourceFiles/exd/exd_badges.cpp
-index f08b9520..29893877 100644
+index f08b952..2989387 100644
 --- a/Telegram/SourceFiles/exd/exd_badges.cpp
 +++ b/Telegram/SourceFiles/exd/exd_badges.cpp
 @@ -256,7 +256,7 @@ bool ApplyHashes(const QByteArray &bytes) {
@@ -3703,7 +3708,7 @@ index f08b9520..29893877 100644
  		QNetworkRequest::CacheLoadControlAttribute,
  		QNetworkRequest::AlwaysNetwork);
 diff --git a/Telegram/SourceFiles/exd/exd_changelog.cpp b/Telegram/SourceFiles/exd/exd_changelog.cpp
-index e8f58d6d..39a69573 100644
+index e8f58d6..39a6957 100644
 --- a/Telegram/SourceFiles/exd/exd_changelog.cpp
 +++ b/Telegram/SourceFiles/exd/exd_changelog.cpp
 @@ -124,10 +124,10 @@ void Load(Fn<void()> done) {
@@ -3738,7 +3743,7 @@ index e8f58d6d..39a69573 100644
  		if (!result.empty()
  			&& result.text.size() + part.text.size() + 2 > kLimit) {
 diff --git a/Telegram/SourceFiles/exd/exd_crash_log.cpp b/Telegram/SourceFiles/exd/exd_crash_log.cpp
-index e1024065..96e9ac75 100644
+index e102406..96e9ac7 100644
 --- a/Telegram/SourceFiles/exd/exd_crash_log.cpp
 +++ b/Telegram/SourceFiles/exd/exd_crash_log.cpp
 @@ -156,7 +156,7 @@ void AppendHeader(const char *reason) {
@@ -3760,7 +3765,7 @@ index e1024065..96e9ac75 100644
  		"Version: %s (base %s), %s, build %s\n"
  		"Time: %04d-%02d-%02d %02d:%02d:%02d\n"
 diff --git a/Telegram/SourceFiles/exd/exd_cross_send.cpp b/Telegram/SourceFiles/exd/exd_cross_send.cpp
-index 752daece..9e6a4e31 100644
+index 752daec..9e6a4e3 100644
 --- a/Telegram/SourceFiles/exd/exd_cross_send.cpp
 +++ b/Telegram/SourceFiles/exd/exd_cross_send.cpp
 @@ -57,7 +57,7 @@ struct State {
@@ -3773,7 +3778,7 @@ index 752daece..9e6a4e31 100644
  	QDir().mkpath(result);
  	return result;
 diff --git a/Telegram/SourceFiles/exd/exd_full_player.cpp b/Telegram/SourceFiles/exd/exd_full_player.cpp
-index 3ced137a..d3895fb3 100644
+index 3ced137..d3895fb 100644
 --- a/Telegram/SourceFiles/exd/exd_full_player.cpp
 +++ b/Telegram/SourceFiles/exd/exd_full_player.cpp
 @@ -462,7 +462,7 @@ void View::tryLyrics(
@@ -3786,7 +3791,7 @@ index 3ced137a..d3895fb3 100644
  	const auto reply = _network->get(request);
  	connect(reply, &QNetworkReply::finished, this, [=] {
 diff --git a/Telegram/SourceFiles/exd/exd_home.cpp b/Telegram/SourceFiles/exd/exd_home.cpp
-index 6dc7d92c..ce8d54c2 100644
+index 6dc7d92..ce8d54c 100644
 --- a/Telegram/SourceFiles/exd/exd_home.cpp
 +++ b/Telegram/SourceFiles/exd/exd_home.cpp
 @@ -522,7 +522,7 @@ void HomeScreen::paintEvent(QPaintEvent *e) {
@@ -3799,17 +3804,22 @@ index 6dc7d92c..ce8d54c2 100644
  
  void HomeScreen::mouseMoveEvent(QMouseEvent *e) {
 diff --git a/Telegram/SourceFiles/exd/exd_lang.cpp b/Telegram/SourceFiles/exd/exd_lang.cpp
-index 69a1b2ec..4cc8bd08 100644
+index 69a1b2e..317bb11 100644
 --- a/Telegram/SourceFiles/exd/exd_lang.cpp
 +++ b/Telegram/SourceFiles/exd/exd_lang.cpp
-@@ -8,7 +8,15 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -8,7 +8,20 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		const char16_t *value;
  	};
  	static const Entry entries[] = {
 -		{ "lng_exd_title", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 exDesktop" },
-+		{ "lng_internal_gram_title", u"Внутренний GRAM" },
++		{ "lng_internal_gram_title", u"GORAM" },
++		{ "lng_internal_gram_send", u"Отправить GORAM" },
++		{ "lng_internal_gram_notify", u"Сообщить в чат" },
++		{ "lng_internal_gram_sent", u"Перевод выполнен" },
++		{ "lng_internal_gram_receipt", u"Проверьте поступление в кошельке." },
++		{ "lng_internal_gram_review", u"Проверить" },
 +		{ "lng_internal_gram_receive", u"Получить" },
-+		{ "lng_internal_gram_notice", u"Только на этом сервере. Чтобы получить GRAM, сообщите свой ID. Комментарии хранятся без шифрования." },
++		{ "lng_internal_gram_notice", u"Только на этом сервере. Чтобы получить GORAM, сообщите свой ID. Комментарии хранятся без шифрования." },
 +		{ "lng_internal_gram_refresh", u"Обновить" },
 +		{ "lng_internal_gram_amount", u"Введите положительную сумму. После запятой допустимо до 9 цифр." },
 +		{ "lng_internal_gram_unknown", u"Результат перевода неизвестен. Проверьте историю. Повтор использует тот же ID перевода." },
@@ -3819,7 +3829,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_categories", u"\u041A\u0430\u0442\u0435\u0433\u043E\u0440\u0438\u0438" },
  		{ "lng_exd_links", u"\u0421\u0441\u044B\u043B\u043A\u0438" },
  		{ "lng_exd_general", u"\u041E\u0441\u043D\u043E\u0432\u043D\u044B\u0435" },
-@@ -22,7 +30,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -22,7 +35,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_crowdin", u"\u041F\u0435\u0440\u0435\u0432\u043E\u0434" },
  		{ "lng_exd_badge_developer", u"{name} - \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A exDesktop." },
  		{ "lng_exd_badge_resource", u"{name} - \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0440\u0435\u0441\u0443\u0440\u0441 exDesktop." },
@@ -3828,7 +3838,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_port_developer", u"\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A" },
  		{ "lng_exd_translate_messages", u"\u041F\u0435\u0440\u0435\u0432\u043E\u0434 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439" },
  		{ "lng_exd_translate_button", u"\u041A\u043D\u043E\u043F\u043A\u0430 \u00AB\u041F\u0435\u0440\u0435\u0432\u0435\u0441\u0442\u0438\u00BB" },
-@@ -146,13 +154,13 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -146,13 +159,13 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_export", u"\u042D\u043A\u0441\u043F\u043E\u0440\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
  		{ "lng_exd_import", u"\u0418\u043C\u043F\u043E\u0440\u0442 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
  		{ "lng_exd_reset", u"\u0421\u0431\u0440\u043E\u0441 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
@@ -3845,7 +3855,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_welcome_supported", u"\u041A\u043B\u0438\u0435\u043D\u0442 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u0438 \u043E\u0431\u043D\u043E\u0432\u043B\u044F\u0435\u0442\u0441\u044F." },
  		{ "lng_exd_welcome_features", u"\u0412 \u043A\u043B\u0438\u0435\u043D\u0442\u0435 \u043C\u043D\u043E\u0433\u043E \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0445 \u0444\u0443\u043D\u043A\u0446\u0438\u0439, \u0440\u0430\u0431\u043E\u0442\u0430 \u043D\u0430\u0434 \u043D\u043E\u0432\u044B\u043C\u0438 \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0435\u0442\u0441\u044F." },
  		{ "lng_exd_welcome_help", u"\u041F\u0440\u043E\u0435\u043A\u0442\u0443 \u043D\u0443\u0436\u043D\u044B \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0438." },
-@@ -169,7 +177,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -169,7 +182,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_plugins_open_settings", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0430" },
  		{ "lng_exd_plugins_delete", u"\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D" },
  		{ "lng_exd_plugins_delete_sure", u"\u041F\u043B\u0430\u0433\u0438\u043D \u0438 \u0435\u0433\u043E \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0431\u0443\u0434\u0443\u0442 \u0443\u0434\u0430\u043B\u0435\u043D\u044B." },
@@ -3854,7 +3864,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_plugins_install_title", u"\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u0430" },
  		{ "lng_exd_plugins_trusted_source", u"\u041F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A" },
  		{ "lng_exd_plugins_unknown_source", u"\u041D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A" },
-@@ -224,7 +232,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -224,7 +237,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_badge_kind_second", u"\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439 \u0431\u0435\u0439\u0434\u0436" },
  		{ "lng_exd_search_link_copied", u"\u0421\u0441\u044B\u043B\u043A\u0430 \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u0430" },
  		{ "lng_exd_auto_pause", u"\u0410\u0432\u0442\u043E\u043F\u0430\u0443\u0437\u0430" },
@@ -3863,7 +3873,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_premium_emoji", u"\u041B\u043E\u043A\u0430\u043B\u044C\u043D\u044B\u0439 \u043F\u0440\u0435\u043C\u0438\u0443\u043C \u044D\u043C\u043E\u0434\u0437\u0438" },
  		{ "lng_exd_premium_emoji_about", u"\u041F\u0440\u0435\u043C\u0438\u0443\u043C-\u044D\u043C\u043E\u0434\u0437\u0438 \u0431\u0435\u0437 Premium, \u0432\u0438\u0434\u043D\u044B \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F\u043C \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u044B\u0445 \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u0432." },
  		{ "lng_exd_today", u"\u0421\u0435\u0433\u043E\u0434\u043D\u044F" },
-@@ -308,7 +316,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -308,7 +321,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_plugins_runtime_python", u"\u0421\u0440\u0435\u0434\u0430 Python 3.11" },
  		{ "lng_exd_plugins_runtime_running", u"\u0420\u0430\u0431\u043E\u0442\u0430\u0435\u0442" },
  		{ "lng_exd_plugins_runtime_stopped", u"\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D" },
@@ -3872,7 +3882,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_plugins_unknown_allow", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u044C" },
  		{ "lng_exd_plugins_unknown_warning", u"\u0412\u044B \u0441\u043E\u0433\u043B\u0430\u0448\u0430\u0435\u0442\u0435\u0441\u044C \u0443\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0438\u0437 \u043D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432. \u041A\u0430\u0436\u0434\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442:\n\n**\u041F\u043E\u043B\u043D\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F \u043A \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u0443**\n\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u044F \u043E\u0442 \u0432\u0430\u0448\u0435\u0433\u043E \u0438\u043C\u0435\u043D\u0438: \u0447\u0442\u0435\u043D\u0438\u0435, \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0430 \u0438 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439.\n\n**\u0424\u0430\u0439\u043B\u044B \u0438 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F**\n\u0427\u0442\u0435\u043D\u0438\u0435 \u043A\u044D\u0448\u0430 \u0447\u0430\u0442\u043E\u0432, \u043C\u0435\u0434\u0438\u0430, \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0438 \u0434\u0430\u043D\u043D\u044B\u0445 \u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u0438.\n\n**\u041A\u043E\u0434 \u0431\u0435\u0437 \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0438\u0439**\n\u0417\u0430\u043F\u0443\u0441\u043A \u043B\u044E\u0431\u043E\u0433\u043E \u043A\u043E\u0434\u0430 \u0438 \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0430 \u043B\u044E\u0431\u044B\u0445 \u0434\u0430\u043D\u043D\u044B\u0445 \u043D\u0430 \u043B\u044E\u0431\u044B\u0435 \u0441\u0435\u0440\u0432\u0435\u0440\u044B.\n\n\u0412\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043C\u043E\u0436\u0435\u0442 \u0437\u0430\u0445\u0432\u0430\u0442\u0438\u0442\u044C \u0432\u0430\u0448 \u0430\u043A\u043A\u0430\u0443\u043D\u0442." },
  		{ "lng_exd_nav_title", u"\u041D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u044F" },
-@@ -349,7 +357,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -349,7 +362,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_ai_temperature_about", u"\u0422\u0435\u043C\u043F\u0435\u0440\u0430\u0442\u0443\u0440\u0430 \u0437\u0430\u0434\u0430\u0451\u0442 \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u043E\u0441\u0442\u044C \u043E\u0442\u0432\u0435\u0442\u0430: \u0447\u0435\u043C \u0432\u044B\u0448\u0435, \u0442\u0435\u043C \u043A\u0440\u0435\u0430\u0442\u0438\u0432\u043D\u0435\u0435, \u0447\u0435\u043C \u043D\u0438\u0436\u0435, \u0442\u0435\u043C \u0442\u043E\u0447\u043D\u0435\u0435." },
  		{ "lng_exd_wide_feed", u"\u041B\u0435\u043D\u0442\u0430" },
  		{ "lng_exd_wide_channels", u"\u041A\u0430\u043D\u0430\u043B\u044B" },
@@ -3881,7 +3891,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_streamer_preview_private", u"\u0417\u0430\u043A\u043E\u043D\u0447\u0443 \u044D\u0442\u0443 \u0444\u0443\u043D\u043A\u0446\u0438\u044E \u0437\u0430\u0432\u0442\u0440\u0430" },
  		{ "lng_exd_streamer_preview_channel", u"\u0420\u0430\u0431\u043E\u0442\u0430 \u043D\u0430\u0434 \u0440\u0435\u043B\u0438\u0437\u043E\u043C \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043D\u0430. \u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F \u0432\u0441\u0435\u0433\u0434\u0430 \u043D\u0430 \u043D\u0430\u0448\u0435\u043C GitHub!" },
  		{ "lng_exd_streamer_private_title", u"\u041B\u0438\u0447\u043D\u044B\u0435 \u0447\u0430\u0442\u044B" },
-@@ -369,7 +377,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -369,7 +382,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_streamer_always_show", u"\u0412\u0441\u0435\u0433\u0434\u0430 \u043F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C" },
  		{ "lng_exd_streamer_always_hide", u"\u0412\u0441\u0435\u0433\u0434\u0430 \u0441\u043A\u0440\u044B\u0432\u0430\u0442\u044C" },
  		{ "lng_exd_streamer_row_about", u"\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435, \u0447\u0442\u043E\u0431\u044B \u0432\u044B\u0431\u0440\u0430\u0442\u044C, \u0447\u0442\u043E \u0441\u043A\u0440\u044B\u0432\u0430\u0442\u044C. \u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0430\u0442\u0435\u043B\u044C \u0432\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u0438 \u0432\u044B\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u0440\u0435\u0436\u0438\u043C." },
@@ -3890,7 +3900,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_streamer_full_mode", u"\u0421\u043A\u0440\u044B\u0432\u0430\u0442\u044C \u0432\u0441\u0451" },
  		{ "lng_exd_streamer_capture", u"\u0417\u0430\u0445\u0432\u0430\u0442 \u044D\u043A\u0440\u0430\u043D\u0430" },
  		{ "lng_exd_streamer_capture_shown", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0451\u043D" },
-@@ -456,12 +464,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -456,12 +469,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_app_icon_square", u"\u0424\u043E\u0440\u043C\u0430 \u0441\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u043E\u0433\u043E \u043A\u0432\u0430\u0434\u0440\u0430\u0442\u0430" },
  		{ "lng_exd_full_members", u"\u0423\u0447\u0430\u0441\u0442\u043D\u0438\u043A\u0438 \u0432 \u0433\u0440\u0443\u043F\u043F\u0430\u0445 \u0441\u043E \u0441\u043A\u0440\u044B\u0442\u044B\u043C \u0441\u043F\u0438\u0441\u043A\u043E\u043C" },
  		{ "lng_exd_full_members_about", u"\u0412 \u043F\u0440\u043E\u0444\u0438\u043B\u0435 \u0433\u0440\u0443\u043F\u043F\u044B \u0441\u043E \u0441\u043A\u0440\u044B\u0442\u044B\u043C \u0441\u043F\u0438\u0441\u043A\u043E\u043C \u0443\u0447\u0430\u0441\u0442\u043D\u0438\u043A\u043E\u0432 \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u044E\u0442\u0441\u044F \u0430\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u044B \u0438 \u0430\u0432\u0442\u043E\u0440\u044B \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439." },
@@ -3905,7 +3915,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_round_video_send", u"\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043A\u0440\u0443\u0436\u043A\u043E\u043C" },
  		{ "lng_exd_badge_invite_support", u"\u0425\u043E\u0442\u0438\u0442\u0435 \u0442\u043E\u0436\u0435 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0430\u0442\u044C \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0443?" },
  		{ "lng_exd_badge_invite_get", u"\u0422\u043E\u0436\u0435 \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0441\u0432\u043E\u0439 \u0431\u0435\u0439\u0434\u0436? \u041F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0442\u0435 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0443!" },
-@@ -480,13 +488,13 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -480,13 +493,13 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_cat_updates_about", u"\u0410\u0432\u0442\u043E\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u0430\u044F \u043A\u043E\u043F\u0438\u044F" },
  		{ "lng_exd_cat_support", u"\u041F\u043E\u0434\u0434\u0435\u0440\u0436\u043A\u0430" },
  		{ "lng_exd_cat_support_about", u"\u0411\u0435\u0439\u0434\u0436, \u0434\u043E\u043D\u0430\u0442, \u0441\u0441\u044B\u043B\u043A\u0438" },
@@ -3921,7 +3931,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_wizard_finish", u"\u0417\u0430\u0432\u0435\u0440\u0448\u0438\u0442\u044C" },
  		{ "lng_exd_notify_title", u"\u0423\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u044F" },
  		{ "lng_exd_notify_native", u"\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u044B\u0435 \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u044F" },
-@@ -498,7 +506,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -498,7 +511,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_notify_sound", u"\u0417\u0432\u0443\u043A \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0439" },
  		{ "lng_exd_notify_sound_default", u"\u0421\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u044B\u0439" },
  		{ "lng_exd_notify_sound_reset", u"\u0412\u0435\u0440\u043D\u0443\u0442\u044C \u0441\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u044B\u0439 \u0437\u0432\u0443\u043A" },
@@ -3930,7 +3940,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_open_profile_id", u"\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043F\u0440\u043E\u0444\u0438\u043B\u044C \u043F\u043E ID" },
  		{ "lng_exd_profile_id_not_found", u"\u041F\u0440\u043E\u0444\u0438\u043B\u044C \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D" },
  		{ "lng_exd_player_lyrics_loading", u"\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430 \u0442\u0435\u043A\u0441\u0442\u0430 \u043F\u0435\u0441\u043D\u0438" },
-@@ -547,7 +555,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -547,7 +560,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_user_unavailable_write", u"\u0410\u043A\u043A\u0430\u0443\u043D\u0442 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u0435\u043D." },
  		{ "lng_exd_plugin_code_open", u"\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0432 \u0440\u0435\u0434\u0430\u043A\u0442\u043E\u0440\u0435" },
  		{ "lng_exd_plugin_danger_title", u"\u041E\u043F\u0430\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D" },
@@ -3939,7 +3949,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_plugin_unknown_blocked", u"\u042D\u0442\u043E\u0442 \u043F\u043B\u0430\u0433\u0438\u043D \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D \u0432 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430\u0445. \u0423\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432 \u0438\u0437 \u043D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432 \u0432\u044B\u043A\u043B\u044E\u0447\u0435\u043D\u0430 \u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445 \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432." },
  		{ "lng_exd_plugin_checking_source", u"\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u0430" },
  		{ "lng_exd_unknown_warning", u"\u0421\u043A\u0430\u0447\u0438\u0432\u0430\u0439\u0442\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B \u0442\u043E\u043B\u044C\u043A\u043E \u0438\u0437 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0445 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u043E\u0432. \u0412\u0441\u0435\u0433\u0434\u0430 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0439\u0442\u0435 \u043A\u043E\u0434 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u043F\u0435\u0440\u0435\u0434 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u043E\u0439, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440 \u043E\u0442\u043F\u0440\u0430\u0432\u044C\u0442\u0435 \u0435\u0433\u043E \u0444\u0430\u0439\u043B \u043B\u044E\u0431\u043E\u0439 \u043D\u0435\u0439\u0440\u043E\u0441\u0435\u0442\u0438 \u043D\u0430 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0443. \u0415\u0441\u043B\u0438 \u0447\u0430\u0441\u0442\u044C \u043A\u043E\u0434\u0430 \u0437\u0430\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u043D\u0430 \u0438\u043B\u0438 \u043D\u0435\u0447\u0438\u0442\u0430\u0435\u043C\u0430, \u043D\u0435 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435 \u0442\u0430\u043A\u043E\u0439 \u043F\u043B\u0430\u0433\u0438\u043D.\n\n\u041F\u043B\u0430\u0433\u0438\u043D \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442 \u043F\u043E\u043B\u043D\u044B\u0439 \u0434\u043E\u0441\u0442\u0443\u043F \u043A \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u0443 \u0438 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0443. \u0412\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0439 \u043F\u043B\u0430\u0433\u0438\u043D \u043C\u043E\u0436\u0435\u0442 \u0443\u043A\u0440\u0430\u0441\u0442\u044C \u0432\u0430\u0448\u0438 \u0434\u0430\u043D\u043D\u044B\u0435, \u0441\u0435\u0441\u0441\u0438\u0438 \u0438 cookie \u0438\u043B\u0438 \u0437\u0430\u0445\u0432\u0430\u0442\u0438\u0442\u044C \u0430\u043A\u043A\u0430\u0443\u043D\u0442." },
-@@ -601,7 +609,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -601,7 +614,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_badge_trusted", u"{name} - \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u0439 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432 exDesktop." },
  		{ "lng_exd_plugins_sdk", u"SDK \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432" },
  		{ "lng_exd_plugins_sdk_version", u"exteraGram SDK" },
@@ -3948,7 +3958,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_hide_phone_mode", u"\u0421\u043F\u043E\u0441\u043E\u0431 \u0441\u043A\u0440\u044B\u0442\u0438\u044F \u043D\u043E\u043C\u0435\u0440\u0430" },
  		{ "lng_exd_hide_phone_blur", u"\u0420\u0430\u0437\u043C\u044B\u0442\u0438\u0435" },
  		{ "lng_exd_hide_phone_unknown", u"Unknown Number" },
-@@ -671,7 +679,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -671,7 +684,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_premium_gemini_set", u"\u0417\u0430\u0434\u0430\u043D" },
  		{ "lng_exd_premium_about", u"\u0422\u0435\u0433\u0438 \u0432 \u00AB\u0418\u0437\u0431\u0440\u0430\u043D\u043D\u043E\u043C\u00BB, \u0446\u0432\u0435\u0442\u0430 \u043F\u0430\u043F\u043E\u043A \u0438 AI Tools \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F \u0441\u0435\u0440\u0432\u0435\u0440\u043E\u043C \u0438 \u0442\u0440\u0435\u0431\u0443\u044E\u0442 \u043D\u0430\u0441\u0442\u043E\u044F\u0449\u0435\u0439 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438 Premium. \u0420\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u043A\u0430 \u0447\u0435\u0440\u0435\u0437 Telegram \u0431\u0435\u0437 Premium \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0430 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u0438\u043C\u0438 \u043F\u0440\u043E\u0431\u043D\u044B\u043C\u0438 \u043F\u043E\u043F\u044B\u0442\u043A\u0430\u043C\u0438." },
  		{ "lng_exd_premium_wizard_text", u"\u0424\u0443\u043D\u043A\u0446\u0438\u0438 Premium, \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B\u0435 \u0431\u0435\u0437 \u043F\u043E\u0434\u043F\u0438\u0441\u043A\u0438." },
@@ -3957,7 +3967,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_ayu_save_bots", u"\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u0442\u044C \u0432 \u0447\u0430\u0442\u0430\u0445 \u0441 \u0431\u043E\u0442\u0430\u043C\u0438" },
  		{ "lng_exd_deleted_mark", u"\u041E\u0442\u043C\u0435\u0442\u043A\u0430 \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0445" },
  		{ "lng_exd_deleted_mark_none", u"\u0411\u0435\u0437 \u043E\u0442\u043C\u0435\u0442\u043A\u0438" },
-@@ -685,8 +693,8 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -685,8 +698,8 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_keep_locally", u"\u041E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0443 \u0441\u0435\u0431\u044F" },
  		{ "lng_exd_streamer_hotkey_manual", u"\u0418\u043B\u0438 \u0432\u0440\u0443\u0447\u043D\u0443\u044E, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440 Ctrl+PrtSc" },
  		{ "lng_exd_default_client", u"\u041A\u043B\u0438\u0435\u043D\u0442 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E \u0434\u043B\u044F \u0441\u0441\u044B\u043B\u043E\u043A" },
@@ -3968,7 +3978,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_support_other", u"\u00AB\u0414\u0440\u0443\u0433\u043E\u0435\u00BB" },
  		{ "lng_exd_donate_card", u"\u041A\u0430\u0440\u0442\u0430 \u0420\u0424" },
  		{ "lng_exd_beta", u"\u0431\u0435\u0442\u0430" },
-@@ -804,7 +812,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -804,7 +817,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_guard_rule_malware", u"\u041D\u0430\u0439\u0434\u0435\u043D\u043E \u0432\u0440\u0435\u0434\u043E\u043D\u043E\u0441\u043D\u044B\u0445 \u0444\u0440\u0430\u0433\u043C\u0435\u043D\u0442\u043E\u0432: {amount}" },
  		{ "lng_exd_ai_typing", u"\u043F\u0435\u0447\u0430\u0442\u0430\u0435\u0442..." },
  		{ "lng_exd_ai_hide", u"\u0421\u043A\u0440\u044B\u0442\u044C (\u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u0432 \u00AB\u041F\u043B\u0430\u0433\u0438\u043D\u044B\u00BB)" },
@@ -3977,7 +3987,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_cat_ai_about", u"\u0427\u0430\u0442 \u0441 \u0418\u0418, \u043F\u0440\u043E\u0432\u0430\u0439\u0434\u0435\u0440\u044B \u0438 \u043C\u043E\u0434\u0435\u043B\u0438" },
  		{ "lng_exd_ai_show_main", u"\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u0432 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u0445 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445" },
  		{ "lng_exd_ai_main_button", u"\u041A\u043D\u043E\u043F\u043A\u0430 \u0432 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u0445 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u0445" },
-@@ -871,7 +879,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -871,7 +884,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_sync_clear", u"\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u043A\u043E\u043F\u0438\u044E \u0432 \u043E\u0431\u043B\u0430\u043A\u0435" },
  		{ "lng_exd_sync_auto", u"\u0410\u0432\u0442\u043E\u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0430\u0446\u0438\u044F" },
  		{ "lng_exd_sync_keys", u"\u0412\u043A\u043B\u044E\u0447\u0430\u0442\u044C \u043A\u043B\u044E\u0447\u0438 API" },
@@ -3986,7 +3996,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_sync_uploaded", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D\u044B \u0432 \u043E\u0431\u043B\u0430\u043A\u043E" },
  		{ "lng_exd_sync_restored", u"\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B. \u0427\u0430\u0441\u0442\u044C \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0439 \u043F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430." },
  		{ "lng_exd_sync_cleared", u"\u041A\u043E\u043F\u0438\u044F \u0432 \u043E\u0431\u043B\u0430\u043A\u0435 \u0443\u0434\u0430\u043B\u0435\u043D\u0430" },
-@@ -880,12 +888,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -880,12 +893,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_sync_restore_sure", u"\u0422\u0435\u043A\u0443\u0449\u0438\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0431\u0443\u0434\u0443\u0442 \u0437\u0430\u043C\u0435\u043D\u0435\u043D\u044B \u043A\u043E\u043F\u0438\u0435\u0439 \u0438\u0437 \u043E\u0431\u043B\u0430\u043A\u0430." },
  		{ "lng_exd_sync_clear_sure", u"\u041A\u043E\u043F\u0438\u044F \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0432 \u043E\u0431\u043B\u0430\u043A\u0435 \u0431\u0443\u0434\u0435\u0442 \u0443\u0434\u0430\u043B\u0435\u043D\u0430." },
  		{ "lng_exd_presets", u"\u041F\u0440\u0435\u0441\u0435\u0442\u044B \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A" },
@@ -4001,7 +4011,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_presets_delete", u"\u0423\u0434\u0430\u043B\u0438\u0442\u044C" },
  		{ "lng_exd_presets_applied", u"\u041F\u0440\u0435\u0441\u0435\u0442 \u00AB{name}\u00BB \u043F\u0440\u0438\u043C\u0435\u043D\u0451\u043D" },
  		{ "lng_exd_presets_saved", u"\u041F\u0440\u0435\u0441\u0435\u0442 \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D" },
-@@ -1012,7 +1020,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1012,7 +1025,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_clear_deleted_chat", u"\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u044C \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F" },
  		{ "lng_exd_clear_deleted_chat_sure", u"\u0421\u043E\u0445\u0440\u0430\u043D\u0451\u043D\u043D\u044B\u0435 \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F \u044D\u0442\u043E\u0433\u043E \u0447\u0430\u0442\u0430 \u0431\u0443\u0434\u0443\u0442 \u0441\u0442\u0451\u0440\u0442\u044B \u0438\u0437 \u0434\u0430\u043D\u043D\u044B\u0445 \u043A\u043B\u0438\u0435\u043D\u0442\u0430." },
  		{ "lng_exd_save_ttl", u"\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u0442\u044C \u043E\u0434\u043D\u043E\u0440\u0430\u0437\u043E\u0432\u044B\u0435 \u043C\u0435\u0434\u0438\u0430" },
@@ -4010,7 +4020,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_link_hint_hidden", u"\u0421\u0441\u044B\u043B\u043A\u0430 \u0432\u0435\u0434\u0451\u0442 \u043D\u0430 \u0434\u0440\u0443\u0433\u043E\u0439 \u0430\u0434\u0440\u0435\u0441, \u0447\u0435\u043C \u0443\u043A\u0430\u0437\u0430\u043D\u043E \u0432 \u0442\u0435\u043A\u0441\u0442\u0435" },
  		{ "lng_exd_link_hint_open", u"\u041F\u0435\u0440\u0435\u0439\u0442\u0438" },
  		{ "lng_exd_link_hint_title", u"\u041F\u043E\u0434\u043E\u0437\u0440\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0441\u0441\u044B\u043B\u043A\u0430" },
-@@ -1049,7 +1057,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1049,7 +1062,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_badge_box_howto_title", u"\u041A\u0430\u043A \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0431\u0435\u0439\u0434\u0436" },
  		{ "lng_exd_badge_box_change", u"\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0431\u0435\u0439\u0434\u0436" },
  		{ "lng_exd_ayu_features_about", u"\u0420\u0435\u0436\u0438\u043C \u043F\u0440\u0438\u0437\u0440\u0430\u043A\u0430, \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u0435 \u0443\u0434\u0430\u043B\u0451\u043D\u043D\u044B\u0445 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439 \u0438 \u0438\u0441\u0442\u043E\u0440\u0438\u044F \u043F\u0440\u0430\u0432\u043E\u043A." },
@@ -4019,7 +4029,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_jump_streamer_on", u"\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0440\u0435\u0436\u0438\u043C \u0441\u0442\u0440\u0438\u043C\u0435\u0440\u0430" },
  		{ "lng_exd_jump_streamer_off", u"\u0412\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0440\u0435\u0436\u0438\u043C \u0441\u0442\u0440\u0438\u043C\u0435\u0440\u0430" },
  		{ "lng_exd_jump_ghost_on", u"\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0440\u0435\u0436\u0438\u043C \u043F\u0440\u0438\u0437\u0440\u0430\u043A\u0430" },
-@@ -1068,12 +1076,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1068,12 +1081,12 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_badge_holders#few", u"\u0442\u0430\u043A\u043E\u0439 \u0435\u0441\u0442\u044C \u0443 {count} \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439" },
  		{ "lng_exd_badge_holders#many", u"\u0442\u0430\u043A\u043E\u0439 \u0435\u0441\u0442\u044C \u0443 {count} \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439" },
  		{ "lng_exd_badge_holders#other", u"\u0442\u0430\u043A\u043E\u0439 \u0435\u0441\u0442\u044C \u0443 {count} \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439" },
@@ -4035,7 +4045,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_plugin_permissions", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u044F" },
  		{ "lng_exd_plugin_perm_allowed", u"\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u043E" },
  		{ "lng_exd_plugin_perm_denied", u"\u0417\u0430\u043F\u0440\u0435\u0449\u0435\u043D\u043E" },
-@@ -1118,7 +1126,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1118,7 +1131,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_port_mode", u"\u0420\u0435\u0436\u0438\u043C" },
  		{ "lng_exd_port_mode_agent", u"\u0421 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u043E\u0439 \u0438 \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435\u043C" },
  		{ "lng_exd_port_mode_single", u"\u041E\u0434\u0438\u043D \u0437\u0430\u043F\u0440\u043E\u0441" },
@@ -4044,7 +4054,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_port_provider_gemini", u"Gemini (Google)" },
  		{ "lng_exd_port_error_limit", u"\u0417\u0430\u043F\u0440\u043E\u0441 \u043F\u0440\u0435\u0432\u044B\u0448\u0430\u0435\u0442 \u043B\u0438\u043C\u0438\u0442 \u0442\u0430\u0440\u0438\u0444\u0430 \u0441\u0435\u0440\u0432\u0438\u0441\u0430. \u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u0435 \u0442\u0430\u0440\u0438\u0444\u044B Groq \u0438 OpenRouter \u0434\u043E\u043F\u0443\u0441\u043A\u0430\u044E\u0442 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0442\u044B\u0441\u044F\u0447 \u0442\u043E\u043A\u0435\u043D\u043E\u0432 \u043D\u0430 \u0437\u0430\u043F\u0440\u043E\u0441, \u044D\u0442\u043E\u0433\u043E \u043C\u0430\u043B\u043E \u0434\u043B\u044F \u0431\u043E\u043B\u044C\u0448\u0438\u043D\u0441\u0442\u0432\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u043E\u0432. \u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0443\u044E\u0442\u0441\u044F Gemini \u0441 \u0431\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u043C \u043A\u043B\u044E\u0447\u043E\u043C Google AI Studio \u0438\u043B\u0438 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u0430\u044F \u043C\u043E\u0434\u0435\u043B\u044C." },
  		{ "lng_exd_port_nothing", u"\u0424\u0443\u043D\u043A\u0446\u0438\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442 \u0442\u043E\u043B\u044C\u043A\u043E \u0432 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0435 Android. \u0421 \u0442\u0435\u043A\u0443\u0449\u0438\u043C SDK \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u0438\u0442\u044C \u043D\u0435\u0447\u0435\u0433\u043E." },
-@@ -1162,9 +1170,9 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1162,9 +1175,9 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_partial_area_data", u"\u0414\u0430\u043D\u043D\u044B\u0435 \u0438 \u043E\u0433\u0440\u0430\u043D\u0438\u0447\u0435\u043D\u0438\u044F \u043A\u043B\u0438\u0435\u043D\u0442\u0430" },
  		{ "lng_exd_partial_area_other", u"\u0414\u0440\u0443\u0433\u0438\u0435 \u0444\u0443\u043D\u043A\u0446\u0438\u0438" },
  		{ "lng_exd_unknown_risk_title", u"\u0420\u0438\u0441\u043A\u0438" },
@@ -4056,7 +4066,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_unknown_protect_guard", u"PluginGuard \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0435\u0442 \u043A\u043E\u0434 \u0434\u043E \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0438" },
  		{ "lng_exd_unknown_protect_sandbox", u"\u0424\u0430\u0439\u043B\u044B \u0441\u0435\u0441\u0441\u0438\u0438, \u0434\u0440\u0443\u0433\u0438\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u044B, \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u044B \u0438 \u043A\u043E\u0448\u0435\u043B\u044C\u043A\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0443 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B" },
  		{ "lng_exd_unknown_protect_permissions", u"\u0414\u043E\u0441\u0442\u0443\u043F \u0432 \u0438\u043D\u0442\u0435\u0440\u043D\u0435\u0442 \u0438 \u043A \u043F\u0430\u043F\u043A\u0430\u043C \u0432\u043D\u0435 \u043F\u0430\u043F\u043A\u0438 \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u0437\u0430\u043F\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u043E" },
-@@ -1218,7 +1226,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1218,7 +1231,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_perm_details_code", u"\u0412\u044B\u0437\u043E\u0432:" },
  		{ "lng_exd_perm_request_system_short", u"\u0421\u0438\u0441\u0442\u0435\u043C\u043D\u0430\u044F \u0444\u0443\u043D\u043A\u0446\u0438\u044F" },
  		{ "lng_exd_kpm_nav", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 KPM" },
@@ -4065,7 +4075,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_home_show", u"\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C" },
  		{ "lng_exd_home_hide", u"\u0421\u043A\u0440\u044B\u0442\u044C" },
  		{ "lng_exd_home_unread", u"\u041D\u0435\u043F\u0440\u043E\u0447\u0438\u0442\u0430\u043D\u043D\u044B\u0435 \u0447\u0430\u0442\u044B" },
-@@ -1227,7 +1235,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1227,7 +1240,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_home_recommended", u"\u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0443\u0435\u043C" },
  		{ "lng_exd_home_rec_news", u"\u041D\u043E\u0432\u043E\u0441\u0442\u0438" },
  		{ "lng_exd_home_rec_news_about", u"\u041F\u043E\u0441\u0442\u044B \u0432\u0430\u0448\u0438\u0445 \u043A\u0430\u043D\u0430\u043B\u043E\u0432 \u0432 \u043E\u0434\u043D\u043E\u0439 \u043B\u0435\u043D\u0442\u0435." },
@@ -4074,7 +4084,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_home_rec_ai_about", u"\u0412\u043E\u043F\u0440\u043E\u0441\u044B \u0438 \u0447\u0435\u0440\u043D\u043E\u0432\u0438\u043A\u0438 \u0442\u0435\u043A\u0441\u0442\u043E\u0432." },
  		{ "lng_exd_home_read_all", u"\u041F\u0440\u043E\u0447\u0438\u0442\u0430\u0442\u044C \u0432\u0441\u0435" },
  		{ "lng_exd_home_hotkeys", u"Ctrl+K \u043F\u043E\u0438\u0441\u043A  \u00B7  Ctrl+0 \u0418\u0437\u0431\u0440\u0430\u043D\u043D\u043E\u0435" },
-@@ -1235,8 +1243,8 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1235,8 +1248,8 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_md3_home_summary", u"\u0421\u0432\u043E\u0434\u043A\u0430 \u043D\u0430 \u0434\u043E\u043C\u0430\u0448\u043D\u0435\u043C \u044D\u043A\u0440\u0430\u043D\u0435" },
  		{ "lng_exd_catalog_publish", u"\u041E\u043F\u0443\u0431\u043B\u0438\u043A\u043E\u0432\u0430\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D" },
  		{ "lng_exd_catalog_port", u"\u0417\u0430\u044F\u0432\u043A\u0430 \u043D\u0430 \u043F\u043E\u0440\u0442" },
@@ -4085,7 +4095,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_catalog_moderated", u"\u041E\u043F\u0443\u0431\u043B\u0438\u043A\u043E\u0432\u0430\u043D \u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D \u0432 @exDesktopPlugins" },
  		{ "lng_exd_kpm_title", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 KPM" },
  		{ "lng_exd_kpm_search", u"\u041F\u043E\u0438\u0441\u043A \u043F\u043E \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0443" },
-@@ -1261,7 +1269,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1261,7 +1274,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_kpm_download_failed", u"\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u043F\u043B\u0430\u0433\u0438\u043D" },
  		{ "lng_exd_kpm_bad_signature", u"\u0424\u0430\u0439\u043B \u043F\u043B\u0430\u0433\u0438\u043D\u0430 \u043D\u0435 \u043F\u0440\u043E\u0448\u0451\u043B \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0443 \u043F\u043E\u0434\u043F\u0438\u0441\u0438" },
  		{ "lng_exd_kpm_notice_title", u"\u041A\u0430\u0442\u0430\u043B\u043E\u0433 KPM" },
@@ -4094,7 +4104,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_kpm_notice_ok", u"\u041F\u043E\u043D\u044F\u0442\u043D\u043E" },
  		{ "lng_exd_kpm_moderated", u"\u041C\u043E\u0434\u0435\u0440\u0430\u0446\u0438\u044F: \u043A\u043E\u043C\u0430\u043D\u0434\u0430 Kangel Plugin Manager" },
  		{ "lng_exd_perm_key_messages_read", u"\u0427\u0442\u0435\u043D\u0438\u0435 \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0439" },
-@@ -1344,7 +1352,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
+@@ -1344,7 +1357,7 @@ void ApplyRussian(Fn<void(const QByteArray&, const QByteArray&)> apply) {
  		{ "lng_exd_md3_view_about", u"\u0421\u043C\u0435\u043D\u0430 \u0448\u0440\u0438\u0444\u0442\u0430 \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430." },
  		{ "lng_exd_md3_restart", u"\u0418\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u044F \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430." },
  		{ "lng_exd_md3_intro_title", u"\u041D\u043E\u0432\u043E\u0435 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435" },
@@ -4104,7 +4114,7 @@ index 69a1b2ec..4cc8bd08 100644
  		{ "lng_exd_md3_intro_revert", u"\u0418\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441 Telegram" },
  		{ "lng_exd_md3_rounded_selection", u"\u0421\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u043E\u0435 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0447\u0430\u0442\u043E\u0432" },
 diff --git a/Telegram/SourceFiles/exd/exd_plugin_guard.cpp b/Telegram/SourceFiles/exd/exd_plugin_guard.cpp
-index 34efa302..6c803b29 100644
+index 34efa30..6c803b2 100644
 --- a/Telegram/SourceFiles/exd/exd_plugin_guard.cpp
 +++ b/Telegram/SourceFiles/exd/exd_plugin_guard.cpp
 @@ -479,8 +479,8 @@ void Score(Report &report, const VectorStats &stats, const QString &entropy) {
@@ -4119,7 +4129,7 @@ index 34efa302..6c803b29 100644
  		"endpoints, vector similarity results and a slice of the plugin "
  		"code. Separate legitimate functionality from real threats.\n"
 diff --git a/Telegram/SourceFiles/exd/exd_plugins.cpp b/Telegram/SourceFiles/exd/exd_plugins.cpp
-index 7782b811..f17193fa 100644
+index 7782b81..f17193f 100644
 --- a/Telegram/SourceFiles/exd/exd_plugins.cpp
 +++ b/Telegram/SourceFiles/exd/exd_plugins.cpp
 @@ -965,7 +965,7 @@ PyObject *NativeSbxPush(PyObject *self, PyObject *args) {
@@ -4141,7 +4151,7 @@ index 7782b811..f17193fa 100644
  	}
  	if (SandboxDepth == 0) {
 diff --git a/Telegram/SourceFiles/exd/exd_plugins_ui.cpp b/Telegram/SourceFiles/exd/exd_plugins_ui.cpp
-index 5d3a8bec..b3f31c1c 100644
+index 5d3a8be..b3f31c1 100644
 --- a/Telegram/SourceFiles/exd/exd_plugins_ui.cpp
 +++ b/Telegram/SourceFiles/exd/exd_plugins_ui.cpp
 @@ -4204,7 +4204,7 @@ void ChooseAndInstall(not_null<Window::SessionController*> controller) {
@@ -4163,7 +4173,7 @@ index 5d3a8bec..b3f31c1c 100644
  constexpr auto kExdCatalogUrl
  	= "https://exdesktop-badges-bot.vercel.app/api/client?m=catalog";
 diff --git a/Telegram/SourceFiles/exd/exd_streamer.cpp b/Telegram/SourceFiles/exd/exd_streamer.cpp
-index 580e126b..927d1cb5 100644
+index 580e126..927d1cb 100644
 --- a/Telegram/SourceFiles/exd/exd_streamer.cpp
 +++ b/Telegram/SourceFiles/exd/exd_streamer.cpp
 @@ -1167,7 +1167,7 @@ ChatHide ForPeer(not_null<PeerData*> peer) {
@@ -4176,7 +4186,7 @@ index 580e126b..927d1cb5 100644
  
  const QImage &Avatar() {
 diff --git a/Telegram/SourceFiles/exd/exd_ttl_saver.cpp b/Telegram/SourceFiles/exd/exd_ttl_saver.cpp
-index 93b92c39..9532b86f 100644
+index 93b92c3..9532b86 100644
 --- a/Telegram/SourceFiles/exd/exd_ttl_saver.cpp
 +++ b/Telegram/SourceFiles/exd/exd_ttl_saver.cpp
 @@ -28,7 +28,7 @@ struct PendingPhoto {
@@ -4189,7 +4199,7 @@ index 93b92c39..9532b86f 100644
  	return result;
  }
 diff --git a/Telegram/SourceFiles/exd/exd_update.cpp b/Telegram/SourceFiles/exd/exd_update.cpp
-index 0bb86bbb..c051bdb1 100644
+index 0bb86bb..c051bdb 100644
 --- a/Telegram/SourceFiles/exd/exd_update.cpp
 +++ b/Telegram/SourceFiles/exd/exd_update.cpp
 @@ -143,7 +143,7 @@ void Download(bool install) {
@@ -4274,7 +4284,7 @@ index 0bb86bbb..c051bdb1 100644
  }
  
 diff --git a/Telegram/SourceFiles/exd/exd_update_box.cpp b/Telegram/SourceFiles/exd/exd_update_box.cpp
-index c63d5a63..e30b595f 100644
+index c63d5a6..e30b595 100644
 --- a/Telegram/SourceFiles/exd/exd_update_box.cpp
 +++ b/Telegram/SourceFiles/exd/exd_update_box.cpp
 @@ -280,7 +280,7 @@ void ShowUpdateBox(
@@ -4287,7 +4297,7 @@ index c63d5a63..e30b595f 100644
  			style::margins());
  		texts->add(
 diff --git a/Telegram/SourceFiles/exd/exd_welcome.cpp b/Telegram/SourceFiles/exd/exd_welcome.cpp
-index 7afec5f0..7699b739 100644
+index 7afec5f..7699b73 100644
 --- a/Telegram/SourceFiles/exd/exd_welcome.cpp
 +++ b/Telegram/SourceFiles/exd/exd_welcome.cpp
 @@ -79,8 +79,8 @@ void FillUnofficialInfo(not_null<Ui::VerticalLayout*> container) {
@@ -4313,7 +4323,7 @@ index 7afec5f0..7699b739 100644
  			box->addButton(tr::lng_exd_wizard_setup(), [=] {
  				crl::on_main(box, [=] {
 diff --git a/Telegram/SourceFiles/exd/exd_ws_proxy.cpp b/Telegram/SourceFiles/exd/exd_ws_proxy.cpp
-index ac71287c..99a8707d 100644
+index ac71287..99a8707 100644
 --- a/Telegram/SourceFiles/exd/exd_ws_proxy.cpp
 +++ b/Telegram/SourceFiles/exd/exd_ws_proxy.cpp
 @@ -1,4 +1,5 @@
@@ -4376,7 +4386,7 @@ index ac71287c..99a8707d 100644
  	return QFile::exists(Interpreter()) && QFile::exists(Script());
  }
 diff --git a/Telegram/SourceFiles/exd/exd_ws_proxy.h b/Telegram/SourceFiles/exd/exd_ws_proxy.h
-index 6eb0a5b5..4bd9c555 100644
+index 6eb0a5b..4bd9c55 100644
 --- a/Telegram/SourceFiles/exd/exd_ws_proxy.h
 +++ b/Telegram/SourceFiles/exd/exd_ws_proxy.h
 @@ -1,7 +1,13 @@
@@ -4394,7 +4404,7 @@ index 6eb0a5b5..4bd9c555 100644
  [[nodiscard]] bool Enabled();
  void Start();
 diff --git a/Telegram/SourceFiles/exd/python/exd_deobf.py b/Telegram/SourceFiles/exd/python/exd_deobf.py
-index df9452f7..751a3ba5 100644
+index df9452f..751a3ba 100644
 --- a/Telegram/SourceFiles/exd/python/exd_deobf.py
 +++ b/Telegram/SourceFiles/exd/python/exd_deobf.py
 @@ -495,6 +495,6 @@ def unwrap(source):
@@ -4406,7 +4416,7 @@ index df9452f7..751a3ba5 100644
              index, layer["depth"], layer["line"], layer["source"]))
      return "\n".join(parts)
 diff --git a/Telegram/SourceFiles/exd/python/exd_java.py b/Telegram/SourceFiles/exd/python/exd_java.py
-index 5c281dad..f9ebc4ae 100644
+index 5c281da..f9ebc4a 100644
 --- a/Telegram/SourceFiles/exd/python/exd_java.py
 +++ b/Telegram/SourceFiles/exd/python/exd_java.py
 @@ -536,8 +536,8 @@ class System(JavaObject):
@@ -4441,7 +4451,7 @@ index 5c281dad..f9ebc4ae 100644
  
  
 diff --git a/Telegram/SourceFiles/exd/python/exd_porter.py b/Telegram/SourceFiles/exd/python/exd_porter.py
-index 0781cc9e..2431fda7 100644
+index 0781cc9..2431fda 100644
 --- a/Telegram/SourceFiles/exd/python/exd_porter.py
 +++ b/Telegram/SourceFiles/exd/python/exd_porter.py
 @@ -187,9 +187,9 @@ def export_markdown():
@@ -4484,7 +4494,7 @@ index 0781cc9e..2431fda7 100644
          + "\n\nFix every problem and return the complete corrected plugin in the same answer format."
      )
 diff --git a/Telegram/SourceFiles/exd/python/exd_sandbox.py b/Telegram/SourceFiles/exd/python/exd_sandbox.py
-index 3e8ff045..8637ab05 100644
+index 3e8ff04..8637ab0 100644
 --- a/Telegram/SourceFiles/exd/python/exd_sandbox.py
 +++ b/Telegram/SourceFiles/exd/python/exd_sandbox.py
 @@ -306,7 +306,7 @@ def install(host, plugins_dir, settings_dir, files_dir, deps_dir, interactive=Tr
@@ -4842,7 +4852,7 @@ index 3e8ff045..8637ab05 100644
                      payload = args[data_index] if _len(args) > data_index else b""
                      verdict = leak_check(owner, payload, "socket")
 diff --git a/Telegram/SourceFiles/exd/python/plugin_guard.py b/Telegram/SourceFiles/exd/python/plugin_guard.py
-index da78c1e3..55356444 100644
+index da78c1e..5535644 100644
 --- a/Telegram/SourceFiles/exd/python/plugin_guard.py
 +++ b/Telegram/SourceFiles/exd/python/plugin_guard.py
 @@ -1054,7 +1054,7 @@ def _collapse(source):
@@ -4870,7 +4880,7 @@ index da78c1e3..55356444 100644
      if notes:
          text = "\n".join(notes) + "\n\n" + text
 diff --git a/Telegram/SourceFiles/exd/python/requirements_installer.py b/Telegram/SourceFiles/exd/python/requirements_installer.py
-index 57bc8233..6c787ab3 100644
+index 57bc823..6c787ab 100644
 --- a/Telegram/SourceFiles/exd/python/requirements_installer.py
 +++ b/Telegram/SourceFiles/exd/python/requirements_installer.py
 @@ -100,7 +100,7 @@ def _install_one(spec: str, depth: int = 0):
@@ -4892,7 +4902,7 @@ index 57bc8233..6c787ab3 100644
          data = response.read()
      with zipfile.ZipFile(io.BytesIO(data)) as archive:
 diff --git a/Telegram/SourceFiles/history/history_item.cpp b/Telegram/SourceFiles/history/history_item.cpp
-index 2faa5361..67082d94 100644
+index 2faa536..67082d9 100644
 --- a/Telegram/SourceFiles/history/history_item.cpp
 +++ b/Telegram/SourceFiles/history/history_item.cpp
 @@ -2732,8 +2732,27 @@ void HistoryItem::applyEdition(const MTPDmessageService &message) {
@@ -4951,7 +4961,7 @@ index 2faa5361..67082d94 100644
  
  bool HistoryItem::changeReactions(const MTPMessageReactions *reactions) {
 diff --git a/Telegram/SourceFiles/history/view/media/history_view_theme_document.cpp b/Telegram/SourceFiles/history/view/media/history_view_theme_document.cpp
-index 34ecdcc8..87ca871d 100644
+index 34ecdcc..87ca871 100644
 --- a/Telegram/SourceFiles/history/view/media/history_view_theme_document.cpp
 +++ b/Telegram/SourceFiles/history/view/media/history_view_theme_document.cpp
 @@ -845,8 +845,14 @@ rpl::producer<QString> GiftServiceBox::button() {
@@ -4971,8 +4981,56 @@ index 34ecdcc8..87ca871d 100644
  }
  
  ClickHandlerPtr GiftServiceBox::createButtonLink() {
+diff --git a/Telegram/SourceFiles/inline_bots/bot_attach_web_view.cpp b/Telegram/SourceFiles/inline_bots/bot_attach_web_view.cpp
+index a4cf663..f55c2c5 100644
+--- a/Telegram/SourceFiles/inline_bots/bot_attach_web_view.cpp
++++ b/Telegram/SourceFiles/inline_bots/bot_attach_web_view.cpp
+@@ -89,6 +89,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ #include "ui/ui_utility.h"
+ #include "ui/vertical_list.h"
+ #include "wallet/wallet_panel.h"
++#include "wallet/wallet_internal_gram.h"
++#include "mtproto/mtp_instance.h"
+ #include "wallet/wallet_session.h"
+ #include "wallet/wallet_ton_connect_link.h"
+ #include "wallet/wallet_user_addresses.h"
+@@ -3187,7 +3189,9 @@ std::unique_ptr<Ui::DropdownMenu> MakeAttachBotsMenu(
+ 				|| session->data().userLoaded(userId) != user) {
+ 				return false;
+ 			}
+-			return Wallet::CanOfferSendMoney(user);
++			return session->mtp().telegramNetwork()
++				? Wallet::CanOfferSendMoney(user)
++				: Wallet::CanSendGoram(user);
+ 		};
+ 		struct MoneyState {
+ 			Ui::Menu::ItemBase *action = nullptr;
+@@ -3206,7 +3210,11 @@ std::unique_ptr<Ui::DropdownMenu> MakeAttachBotsMenu(
+ 			if (wanted) {
+ 				const auto sendMoney = crl::guard(session, [=] {
+ 					if (canOffer()) {
+-						Wallet::OpenSendMoney(controller, user);
++						if (session->mtp().telegramNetwork()) {
++							Wallet::OpenSendMoney(controller, user);
++						} else {
++							Wallet::OpenGoram(controller, user);
++						}
+ 					}
+ 				});
+ 				const auto callback = crl::guard(controller, sendMoney);
+@@ -3215,7 +3223,9 @@ std::unique_ptr<Ui::DropdownMenu> MakeAttachBotsMenu(
+ 					base::make_unique_q<Ui::Menu::Action>(
+ 						menu,
+ 						menu->st(),
+-						tr::lng_wallet_menu(tr::now),
++						session->mtp().telegramNetwork()
++							? tr::lng_wallet_menu(tr::now)
++							: tr::lng_internal_gram_send(tr::now),
+ 						callback,
+ 						&st::walletMenuIcon,
+ 						&st::walletMenuIcon));
 diff --git a/Telegram/SourceFiles/intro/intro.style b/Telegram/SourceFiles/intro/intro.style
-index 21e5ea8e..22b6fd61 100644
+index 21e5ea8..22b6fd6 100644
 --- a/Telegram/SourceFiles/intro/intro.style
 +++ b/Telegram/SourceFiles/intro/intro.style
 @@ -191,6 +191,153 @@ introQrStepsTop: 232px;
@@ -5130,7 +5188,7 @@ index 21e5ea8e..22b6fd61 100644
  exdIntroFieldRadius: 16px;
  exdIntroCountry: InputField(introCountry) {
 diff --git a/Telegram/SourceFiles/intro/intro_code.cpp b/Telegram/SourceFiles/intro/intro_code.cpp
-index c8fa1036..d052af1e 100644
+index c8fa103..d052af1 100644
 --- a/Telegram/SourceFiles/intro/intro_code.cpp
 +++ b/Telegram/SourceFiles/intro/intro_code.cpp
 @@ -50,9 +50,25 @@ CodeWidget::CodeWidget(
@@ -5171,7 +5229,7 @@ index c8fa1036..d052af1e 100644
  		? tr::lng_intro_email_confirm_subtitle(
  			lt_email,
 diff --git a/Telegram/SourceFiles/intro/intro_code.h b/Telegram/SourceFiles/intro/intro_code.h
-index 7b3b96cc..9124042b 100644
+index 7b3b96c..9124042 100644
 --- a/Telegram/SourceFiles/intro/intro_code.h
 +++ b/Telegram/SourceFiles/intro/intro_code.h
 @@ -83,6 +83,11 @@ private:
@@ -5188,7 +5246,7 @@ index 7b3b96cc..9124042b 100644
  	CallStatus _callStatus = CallStatus();
 diff --git a/Telegram/SourceFiles/intro/intro_email_signup.cpp b/Telegram/SourceFiles/intro/intro_email_signup.cpp
 new file mode 100644
-index 00000000..c130e956
+index 0000000..c130e95
 --- /dev/null
 +++ b/Telegram/SourceFiles/intro/intro_email_signup.cpp
 @@ -0,0 +1,207 @@
@@ -5401,7 +5459,7 @@ index 00000000..c130e956
 +} // namespace Intro
 diff --git a/Telegram/SourceFiles/intro/intro_email_signup.h b/Telegram/SourceFiles/intro/intro_email_signup.h
 new file mode 100644
-index 00000000..be0e6b53
+index 0000000..be0e6b5
 --- /dev/null
 +++ b/Telegram/SourceFiles/intro/intro_email_signup.h
 @@ -0,0 +1,61 @@
@@ -5467,7 +5525,7 @@ index 00000000..be0e6b53
 +} // namespace details
 +} // namespace Intro
 diff --git a/Telegram/SourceFiles/intro/intro_phone.cpp b/Telegram/SourceFiles/intro/intro_phone.cpp
-index b3c39745..77eabd12 100644
+index b3c3974..77eabd1 100644
 --- a/Telegram/SourceFiles/intro/intro_phone.cpp
 +++ b/Telegram/SourceFiles/intro/intro_phone.cpp
 @@ -14,12 +14,14 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -5578,7 +5636,7 @@ index b3c39745..77eabd12 100644
  
  } // namespace details
 diff --git a/Telegram/SourceFiles/intro/intro_phone.h b/Telegram/SourceFiles/intro/intro_phone.h
-index e6137f49..267fd663 100644
+index e6137f4..267fd66 100644
 --- a/Telegram/SourceFiles/intro/intro_phone.h
 +++ b/Telegram/SourceFiles/intro/intro_phone.h
 @@ -47,6 +47,7 @@ protected:
@@ -5598,7 +5656,7 @@ index e6137f49..267fd663 100644
  	base::Timer _checkRequestTimer;
  
 diff --git a/Telegram/SourceFiles/intro/intro_qr.cpp b/Telegram/SourceFiles/intro/intro_qr.cpp
-index e06f9df6..b69f56b2 100644
+index e06f9df..b69f56b 100644
 --- a/Telegram/SourceFiles/intro/intro_qr.cpp
 +++ b/Telegram/SourceFiles/intro/intro_qr.cpp
 @@ -13,6 +13,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -5702,7 +5760,7 @@ index e06f9df6..b69f56b2 100644
  
  QImage TelegramLogoImage() {
 diff --git a/Telegram/SourceFiles/intro/intro_qr.h b/Telegram/SourceFiles/intro/intro_qr.h
-index c5ba3fca..d1f9c16a 100644
+index c5ba3fc..d1f9c16 100644
 --- a/Telegram/SourceFiles/intro/intro_qr.h
 +++ b/Telegram/SourceFiles/intro/intro_qr.h
 @@ -45,6 +45,8 @@ private:
@@ -5730,7 +5788,7 @@ index c5ba3fca..d1f9c16a 100644
  [[nodiscard]] QImage TelegramLogoImage();
 diff --git a/Telegram/SourceFiles/intro/intro_server_select.cpp b/Telegram/SourceFiles/intro/intro_server_select.cpp
 new file mode 100644
-index 00000000..b76e097a
+index 0000000..b76e097
 --- /dev/null
 +++ b/Telegram/SourceFiles/intro/intro_server_select.cpp
 @@ -0,0 +1,641 @@
@@ -6377,7 +6435,7 @@ index 00000000..b76e097a
 +} // namespace Intro
 diff --git a/Telegram/SourceFiles/intro/intro_server_select.h b/Telegram/SourceFiles/intro/intro_server_select.h
 new file mode 100644
-index 00000000..36cafc01
+index 0000000..36cafc0
 --- /dev/null
 +++ b/Telegram/SourceFiles/intro/intro_server_select.h
 @@ -0,0 +1,64 @@
@@ -6446,7 +6504,7 @@ index 00000000..36cafc01
 +} // namespace details
 +} // namespace Intro
 diff --git a/Telegram/SourceFiles/intro/intro_signup.cpp b/Telegram/SourceFiles/intro/intro_signup.cpp
-index d1b655ed..c1114d40 100644
+index d1b655e..c1114d4 100644
 --- a/Telegram/SourceFiles/intro/intro_signup.cpp
 +++ b/Telegram/SourceFiles/intro/intro_signup.cpp
 @@ -165,22 +165,9 @@ void SignupWidget::submit() {
@@ -6476,7 +6534,7 @@ index d1b655ed..c1114d40 100644
  
  	const auto send = [&] {
 diff --git a/Telegram/SourceFiles/intro/intro_start.cpp b/Telegram/SourceFiles/intro/intro_start.cpp
-index a469c962..83bdc2a6 100644
+index a469c96..83bdc2a 100644
 --- a/Telegram/SourceFiles/intro/intro_start.cpp
 +++ b/Telegram/SourceFiles/intro/intro_start.cpp
 @@ -8,13 +8,18 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -6520,7 +6578,7 @@ index a469c962..83bdc2a6 100644
  } // namespace details
  } // namespace Intro
 diff --git a/Telegram/SourceFiles/intro/intro_start.h b/Telegram/SourceFiles/intro/intro_start.h
-index 7a3fa1ef..470f7668 100644
+index 7a3fa1e..470f766 100644
 --- a/Telegram/SourceFiles/intro/intro_start.h
 +++ b/Telegram/SourceFiles/intro/intro_start.h
 @@ -30,6 +30,7 @@ public:
@@ -6532,7 +6590,7 @@ index 7a3fa1ef..470f7668 100644
  private:
  	rpl::event_stream<> _nextButtonFocusRequests;
 diff --git a/Telegram/SourceFiles/intro/intro_step.cpp b/Telegram/SourceFiles/intro/intro_step.cpp
-index d4081ecb..932b451f 100644
+index d4081ec..932b451 100644
 --- a/Telegram/SourceFiles/intro/intro_step.cpp
 +++ b/Telegram/SourceFiles/intro/intro_step.cpp
 @@ -42,6 +42,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -6685,7 +6743,7 @@ index d4081ecb..932b451f 100644
  	_errorCentered = centered;
  	_error.destroy();
 diff --git a/Telegram/SourceFiles/intro/intro_step.h b/Telegram/SourceFiles/intro/intro_step.h
-index 76df5a06..16c25d6a 100644
+index 76df5a0..16c25d6 100644
 --- a/Telegram/SourceFiles/intro/intro_step.h
 +++ b/Telegram/SourceFiles/intro/intro_step.h
 @@ -99,8 +99,12 @@ public:
@@ -6703,7 +6761,7 @@ index 76df5a06..16c25d6a 100644
  	void setErrorCentered(bool centered);
  	void showError(rpl::producer<QString> text);
 diff --git a/Telegram/SourceFiles/intro/intro_widget.cpp b/Telegram/SourceFiles/intro/intro_widget.cpp
-index b876c56e..5f4f5742 100644
+index b876c56..5f4f574 100644
 --- a/Telegram/SourceFiles/intro/intro_widget.cpp
 +++ b/Telegram/SourceFiles/intro/intro_widget.cpp
 @@ -22,6 +22,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -6767,7 +6825,7 @@ index b876c56e..5f4f5742 100644
  					when)));
  			} else if (type == u"2FA_RECENT_CONFIRM"_q) {
 diff --git a/Telegram/SourceFiles/intro/intro_widget.h b/Telegram/SourceFiles/intro/intro_widget.h
-index ea014c8c..e9d3af00 100644
+index ea014c8..e9d3af0 100644
 --- a/Telegram/SourceFiles/intro/intro_widget.h
 +++ b/Telegram/SourceFiles/intro/intro_widget.h
 @@ -34,6 +34,14 @@ class SlideAnimation;
@@ -6818,7 +6876,7 @@ index ea014c8c..e9d3af00 100644
  	: public Ui::RpWidget
  	, private Media::Player::FloatDelegate
 diff --git a/Telegram/SourceFiles/lang/lang_cloud_manager.cpp b/Telegram/SourceFiles/lang/lang_cloud_manager.cpp
-index 39679934..673cd67f 100644
+index 3967993..673cd67 100644
 --- a/Telegram/SourceFiles/lang/lang_cloud_manager.cpp
 +++ b/Telegram/SourceFiles/lang/lang_cloud_manager.cpp
 @@ -15,6 +15,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -6887,7 +6945,7 @@ index 39679934..673cd67f 100644
  	}
  
 diff --git a/Telegram/SourceFiles/lang/lang_cloud_manager.h b/Telegram/SourceFiles/lang/lang_cloud_manager.h
-index c2743859..ab9bd848 100644
+index c274385..ab9bd84 100644
 --- a/Telegram/SourceFiles/lang/lang_cloud_manager.h
 +++ b/Telegram/SourceFiles/lang/lang_cloud_manager.h
 @@ -57,7 +57,12 @@ private:
@@ -6917,7 +6975,7 @@ index c2743859..ab9bd848 100644
  	Languages _languages;
  	mtpRequestId _langPackRequestId = 0;
 diff --git a/Telegram/SourceFiles/lang/lang_instance.cpp b/Telegram/SourceFiles/lang/lang_instance.cpp
-index 3b7535ab..428cd0aa 100644
+index 3b7535a..428cd0a 100644
 --- a/Telegram/SourceFiles/lang/lang_instance.cpp
 +++ b/Telegram/SourceFiles/lang/lang_instance.cpp
 @@ -214,20 +214,20 @@ QString PluralCodeForCustom(
@@ -6973,7 +7031,7 @@ index 3b7535ab..428cd0aa 100644
  	ParseKeyValue(key, value, [&](ushort key, QString &&value) {
  		_nonDefaultSet[key] = 1;
 diff --git a/Telegram/SourceFiles/logs.cpp b/Telegram/SourceFiles/logs.cpp
-index be776a26..b57736ef 100644
+index be776a2..b57736e 100644
 --- a/Telegram/SourceFiles/logs.cpp
 +++ b/Telegram/SourceFiles/logs.cpp
 @@ -452,13 +452,7 @@ void start() {
@@ -6992,7 +7050,7 @@ index be776a26..b57736ef 100644
  	if (LogsInMemory) {
  		Assert(LogsInMemory != DeletedLogsInMemory);
 diff --git a/Telegram/SourceFiles/main/main_account.cpp b/Telegram/SourceFiles/main/main_account.cpp
-index ec6b9a45..e89ea4a6 100644
+index ec6b9a4..e89ea4a 100644
 --- a/Telegram/SourceFiles/main/main_account.cpp
 +++ b/Telegram/SourceFiles/main/main_account.cpp
 @@ -6,9 +6,11 @@ For license and copyright information please follow this link:
@@ -7141,7 +7199,7 @@ index ec6b9a45..e89ea4a6 100644
  	_handleLoginCode = std::move(callback);
  }
 diff --git a/Telegram/SourceFiles/main/main_account.h b/Telegram/SourceFiles/main/main_account.h
-index d7cf9d8b..fb1ba1b5 100644
+index d7cf9d8..fb1ba1b 100644
 --- a/Telegram/SourceFiles/main/main_account.h
 +++ b/Telegram/SourceFiles/main/main_account.h
 @@ -110,6 +110,7 @@ public:
@@ -7153,7 +7211,7 @@ index d7cf9d8b..fb1ba1b5 100644
  	void setHandleLoginCode(Fn<void(QString)> callback);
  	void handleLoginCode(const QString &code) const;
 diff --git a/Telegram/SourceFiles/main/main_domain.cpp b/Telegram/SourceFiles/main/main_domain.cpp
-index 8243e7de..a0c5945b 100644
+index 8243e7d..a0c5945 100644
 --- a/Telegram/SourceFiles/main/main_domain.cpp
 +++ b/Telegram/SourceFiles/main/main_domain.cpp
 @@ -20,9 +20,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -7294,7 +7352,7 @@ index 8243e7de..a0c5945b 100644
  				|| d.account->session().isTestMode());
  	});
 diff --git a/Telegram/SourceFiles/main/main_domain.h b/Telegram/SourceFiles/main/main_domain.h
-index 477281a4..17bc9cce 100644
+index 477281a..17bc9cc 100644
 --- a/Telegram/SourceFiles/main/main_domain.h
 +++ b/Telegram/SourceFiles/main/main_domain.h
 @@ -38,6 +38,7 @@ public:
@@ -7317,7 +7375,7 @@ index 477281a4..17bc9cce 100644
  	// Expects(started());
  	[[nodiscard]] Account &active() const;
 diff --git a/Telegram/SourceFiles/main/main_session.cpp b/Telegram/SourceFiles/main/main_session.cpp
-index 424b586a..62ad63e1 100644
+index 424b586..62ad63e 100644
 --- a/Telegram/SourceFiles/main/main_session.cpp
 +++ b/Telegram/SourceFiles/main/main_session.cpp
 @@ -14,8 +14,15 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -7401,7 +7459,7 @@ index 424b586a..62ad63e1 100644
  
  UserId Session::userId() const {
 diff --git a/Telegram/SourceFiles/mtproto/config_loader.cpp b/Telegram/SourceFiles/mtproto/config_loader.cpp
-index 5d07404b..2979e0c9 100644
+index 5d07404..2979e0c 100644
 --- a/Telegram/SourceFiles/mtproto/config_loader.cpp
 +++ b/Telegram/SourceFiles/mtproto/config_loader.cpp
 @@ -116,6 +116,16 @@ void ConfigLoader::enumerate() {
@@ -7422,7 +7480,7 @@ index 5d07404b..2979e0c9 100644
  		_specialLoader.reset();
  		return;
 diff --git a/Telegram/SourceFiles/mtproto/dedicated_file_loader.h b/Telegram/SourceFiles/mtproto/dedicated_file_loader.h
-index 6a8f25ea..f4601e2a 100644
+index 6a8f25e..f4601e2 100644
 --- a/Telegram/SourceFiles/mtproto/dedicated_file_loader.h
 +++ b/Telegram/SourceFiles/mtproto/dedicated_file_loader.h
 @@ -49,7 +49,9 @@ public:
@@ -7437,7 +7495,7 @@ index 6a8f25ea..f4601e2a 100644
  	struct Progress {
  		int64 already = 0;
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.cpp b/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.cpp
-index 7938c7ac..34354d45 100644
+index 7938c7a..34354d4 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.cpp
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.cpp
 @@ -58,10 +58,11 @@ bool BoundKeyCreator::readyToBind() const {
@@ -7455,7 +7513,7 @@ index 7938c7ac..34354d45 100644
  
  DcKeyBindState BoundKeyCreator::handleBindResponse(
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.h b/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.h
-index a1ca4cb8..41c11f40 100644
+index a1ca4cb..41c11f4 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.h
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_bound_key_creator.h
 @@ -36,7 +36,8 @@ public:
@@ -7469,7 +7527,7 @@ index a1ca4cb8..41c11f40 100644
  		const mtpBuffer &response);
  	[[nodiscard]] AuthKeyPtr bindPersistentKey() const;
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.cpp b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.cpp
-index 93abb265..2ddb71c9 100644
+index 93abb26..2ddb71c 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.cpp
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.cpp
 @@ -81,12 +81,12 @@ DcKeyBinder::DcKeyBinder(AuthKeyPtr &&persistentKey)
@@ -7488,7 +7546,7 @@ index 93abb265..2ddb71c9 100644
  		MTP_long(_persistentKey->keyId()),
  		MTP_long(nonce),
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.h b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.h
-index 882e0f88..de2df0b2 100644
+index 882e0f8..de2df0b 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.h
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_binder.h
 @@ -28,9 +28,12 @@ class DcKeyBinder final {
@@ -7506,7 +7564,7 @@ index 882e0f88..de2df0b2 100644
  	[[nodiscard]] AuthKeyPtr persistentKey() const;
  
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.cpp b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.cpp
-index 9db88394..d7973cfc 100644
+index 9db8839..d7973cf 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.cpp
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.cpp
 @@ -663,7 +663,9 @@ void DcKeyCreator::dhParamsAnswered(
@@ -7529,7 +7587,7 @@ index 9db88394..d7973cfc 100644
  		result.persistentKey = std::make_shared<AuthKey>(
  			AuthKey::Type::Generated,
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.h b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.h
-index 744a18ac..9b74ce1c 100644
+index 744a18a..9b74ce1 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.h
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_dc_key_creator.h
 @@ -34,6 +34,7 @@ struct DcKeyResult {
@@ -7549,7 +7607,7 @@ index 744a18ac..9b74ce1c 100644
  	Attempt _persistent;
  
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_rsa_public_key.cpp b/Telegram/SourceFiles/mtproto/details/mtproto_rsa_public_key.cpp
-index 312c8b1d..47f52241 100644
+index 312c8b1..47f5224 100644
 --- a/Telegram/SourceFiles/mtproto/details/mtproto_rsa_public_key.cpp
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_rsa_public_key.cpp
 @@ -49,7 +49,14 @@ RSA *CreateRaw(bytes::const_span key) {
@@ -7570,7 +7628,7 @@ index 312c8b1d..47f52241 100644
  } // namespace
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_server_time.cpp b/Telegram/SourceFiles/mtproto/details/mtproto_server_time.cpp
 new file mode 100644
-index 00000000..7ac594fd
+index 0000000..7ac594f
 --- /dev/null
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_server_time.cpp
 @@ -0,0 +1,197 @@
@@ -7773,7 +7831,7 @@ index 00000000..7ac594fd
 +} // namespace MTP::details
 diff --git a/Telegram/SourceFiles/mtproto/details/mtproto_server_time.h b/Telegram/SourceFiles/mtproto/details/mtproto_server_time.h
 new file mode 100644
-index 00000000..8b713634
+index 0000000..8b71363
 --- /dev/null
 +++ b/Telegram/SourceFiles/mtproto/details/mtproto_server_time.h
 @@ -0,0 +1,53 @@
@@ -7831,7 +7889,7 @@ index 00000000..8b713634
 +
 +} // namespace MTP::details
 diff --git a/Telegram/SourceFiles/mtproto/mtp_instance.cpp b/Telegram/SourceFiles/mtproto/mtp_instance.cpp
-index 5977eeb7..9bffe29d 100644
+index 5977eeb..9bffe29 100644
 --- a/Telegram/SourceFiles/mtproto/mtp_instance.cpp
 +++ b/Telegram/SourceFiles/mtproto/mtp_instance.cpp
 @@ -7,9 +7,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -7920,7 +7978,7 @@ index 5977eeb7..9bffe29d 100644
  
  } // namespace MTP
 diff --git a/Telegram/SourceFiles/mtproto/mtp_instance.h b/Telegram/SourceFiles/mtproto/mtp_instance.h
-index c18b567b..b5317c95 100644
+index c18b567..b5317c9 100644
 --- a/Telegram/SourceFiles/mtproto/mtp_instance.h
 +++ b/Telegram/SourceFiles/mtproto/mtp_instance.h
 @@ -39,16 +39,17 @@ public:
@@ -7963,7 +8021,7 @@ index c18b567b..b5317c95 100644
  
  };
 diff --git a/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp b/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp
-index 1d79ae9e..a32d4a0a 100644
+index 1d79ae9..a32d4a0 100644
 --- a/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp
 +++ b/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp
 @@ -28,6 +28,57 @@ struct BuiltInDc {
@@ -8130,7 +8188,7 @@ index 1d79ae9e..a32d4a0a 100644
  		DcId dcId,
  		Flags flags,
 diff --git a/Telegram/SourceFiles/mtproto/mtproto_dc_options.h b/Telegram/SourceFiles/mtproto/mtproto_dc_options.h
-index 4e0b979c..0fdd33bb 100644
+index 4e0b979..0fdd33b 100644
 --- a/Telegram/SourceFiles/mtproto/mtproto_dc_options.h
 +++ b/Telegram/SourceFiles/mtproto/mtproto_dc_options.h
 @@ -10,6 +10,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -8154,7 +8212,7 @@ index 4e0b979c..0fdd33bb 100644
  	[[nodiscard]] std::vector<DcId> configEnumDcIds() const;
 diff --git a/Telegram/SourceFiles/mtproto/network_layer.h b/Telegram/SourceFiles/mtproto/network_layer.h
 new file mode 100644
-index 00000000..49ae2176
+index 0000000..49ae217
 --- /dev/null
 +++ b/Telegram/SourceFiles/mtproto/network_layer.h
 @@ -0,0 +1,9 @@
@@ -8168,7 +8226,7 @@ index 00000000..49ae2176
 +
 +} // namespace MTP
 diff --git a/Telegram/SourceFiles/mtproto/session.cpp b/Telegram/SourceFiles/mtproto/session.cpp
-index c8cd0ada..de542a19 100644
+index c8cd0ad..de542a1 100644
 --- a/Telegram/SourceFiles/mtproto/session.cpp
 +++ b/Telegram/SourceFiles/mtproto/session.cpp
 @@ -251,7 +251,7 @@ void Session::restart() {
@@ -8181,7 +8239,7 @@ index c8cd0ada..de542a19 100644
  	const auto useTcp = (proxyType != ProxyData::Type::Http);
  	const auto useHttp = (proxyType != ProxyData::Type::Mtproto)
 diff --git a/Telegram/SourceFiles/mtproto/session_private.cpp b/Telegram/SourceFiles/mtproto/session_private.cpp
-index 9ea9f3e2..df05eecb 100644
+index 9ea9f3e..df05eec 100644
 --- a/Telegram/SourceFiles/mtproto/session_private.cpp
 +++ b/Telegram/SourceFiles/mtproto/session_private.cpp
 @@ -7,6 +7,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -8332,7 +8390,7 @@ index 9ea9f3e2..df05eecb 100644
  		if (_realDcType != DcType::Cdn) {
 diff --git a/Telegram/SourceFiles/owpengram/owpengram_servers.cpp b/Telegram/SourceFiles/owpengram/owpengram_servers.cpp
 new file mode 100644
-index 00000000..a69ec573
+index 0000000..a69ec57
 --- /dev/null
 +++ b/Telegram/SourceFiles/owpengram/owpengram_servers.cpp
 @@ -0,0 +1,1148 @@
@@ -9486,7 +9544,7 @@ index 00000000..a69ec573
 +} // namespace Owpengram
 diff --git a/Telegram/SourceFiles/owpengram/owpengram_servers.h b/Telegram/SourceFiles/owpengram/owpengram_servers.h
 new file mode 100644
-index 00000000..3ef3105b
+index 0000000..3ef3105
 --- /dev/null
 +++ b/Telegram/SourceFiles/owpengram/owpengram_servers.h
 @@ -0,0 +1,203 @@
@@ -9694,7 +9752,7 @@ index 00000000..3ef3105b
 +
 +} // namespace Owpengram
 diff --git a/Telegram/SourceFiles/payments/payments_form.cpp b/Telegram/SourceFiles/payments/payments_form.cpp
-index 1990d709..2e0bc039 100644
+index 1990d70..2e0bc03 100644
 --- a/Telegram/SourceFiles/payments/payments_form.cpp
 +++ b/Telegram/SourceFiles/payments/payments_form.cpp
 @@ -21,14 +21,15 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -9727,7 +9785,7 @@ index 1990d709..2e0bc039 100644
  	_stripe = std::make_unique<Stripe::APIClient>(std::move(configuration));
  	auto card = Stripe::CardParams{
 diff --git a/Telegram/SourceFiles/platform/win/specific_win.cpp b/Telegram/SourceFiles/platform/win/specific_win.cpp
-index 4ba90c93..78a761bc 100644
+index 4ba90c9..78a761b 100644
 --- a/Telegram/SourceFiles/platform/win/specific_win.cpp
 +++ b/Telegram/SourceFiles/platform/win/specific_win.cpp
 @@ -190,7 +190,7 @@ bool ManageAppLink(
@@ -9753,7 +9811,7 @@ index 4ba90c93..78a761bc 100644
  		QFile userDesktopFile(userDesktopLnk), commonDesktopFile(commonDesktopLnk);
  		if (QFile::exists(userDesktopLnk) && QFile::exists(commonDesktopLnk) && userDesktopLnk != commonDesktopLnk) {
 diff --git a/Telegram/SourceFiles/platform/win/windows_app_user_model_id.cpp b/Telegram/SourceFiles/platform/win/windows_app_user_model_id.cpp
-index 286366a7..0fa54f58 100644
+index 286366a..0fa54f5 100644
 --- a/Telegram/SourceFiles/platform/win/windows_app_user_model_id.cpp
 +++ b/Telegram/SourceFiles/platform/win/windows_app_user_model_id.cpp
 @@ -26,9 +26,9 @@ const PROPERTYKEY pkey_AppUserModel_StartPinOption = { { 0x9F4C2855, 0x9F79, 0x4
@@ -9805,7 +9863,7 @@ index 286366a7..0fa54f58 100644
  			return true;
  		}
 diff --git a/Telegram/SourceFiles/settings/sections/settings_advanced.cpp b/Telegram/SourceFiles/settings/sections/settings_advanced.cpp
-index f2e4be8b..52a1c25c 100644
+index f2e4be8..52a1c25 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_advanced.cpp
 +++ b/Telegram/SourceFiles/settings/sections/settings_advanced.cpp
 @@ -110,7 +110,7 @@ void BuildDataStorageSection(SectionBuilder &builder) {
@@ -9827,7 +9885,7 @@ index f2e4be8b..52a1c25c 100644
  				? tr::lng_connection_auto_connecting(tr::now)
  				: tr::lng_connection_auto(tr::now, lt_transport, transport);
 diff --git a/Telegram/SourceFiles/settings/sections/settings_exd.cpp b/Telegram/SourceFiles/settings/sections/settings_exd.cpp
-index 649e23b6..ba3a83cf 100644
+index 649e23b..ba3a83c 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_exd.cpp
 +++ b/Telegram/SourceFiles/settings/sections/settings_exd.cpp
 @@ -3400,7 +3400,7 @@ void PartOther3(SectionBuilder &builder) {
@@ -9860,7 +9918,7 @@ index 649e23b6..ba3a83cf 100644
  			top->widthValue() | rpl::on_next([=](int width) {
  				const auto left = size + style::ConvertScale(18);
 diff --git a/Telegram/SourceFiles/settings/sections/settings_information.cpp b/Telegram/SourceFiles/settings/sections/settings_information.cpp
-index 1a3837c4..b042dc08 100644
+index 1a3837c..b042dc0 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_information.cpp
 +++ b/Telegram/SourceFiles/settings/sections/settings_information.cpp
 @@ -16,13 +16,37 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -10140,7 +10198,7 @@ index 1a3837c4..b042dc08 100644
  
  void BuildInformationSection(SectionBuilder &builder) {
 diff --git a/Telegram/SourceFiles/settings/sections/settings_main.cpp b/Telegram/SourceFiles/settings/sections/settings_main.cpp
-index cc3f1d40..07989a6a 100644
+index cc3f1d4..07989a6 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_main.cpp
 +++ b/Telegram/SourceFiles/settings/sections/settings_main.cpp
 @@ -400,7 +400,7 @@ void BuildSectionButtons(SectionBuilder &builder) {
@@ -10230,7 +10288,7 @@ index cc3f1d40..07989a6a 100644
  			Core::App().setActivePrimaryWindow(&controller()->window());
  			Core::App().domain().addActivated(MTP::Environment{});
 diff --git a/Telegram/SourceFiles/settings/sections/settings_privacy_security.cpp b/Telegram/SourceFiles/settings/sections/settings_privacy_security.cpp
-index 1c24045b..5285f2de 100644
+index 1c24045..5285f2d 100644
 --- a/Telegram/SourceFiles/settings/sections/settings_privacy_security.cpp
 +++ b/Telegram/SourceFiles/settings/sections/settings_privacy_security.cpp
 @@ -46,6 +46,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -10260,7 +10318,7 @@ index 1c24045b..5285f2de 100644
  			.keywords = { u"email"_q, u"login"_q },
  			.shown = std::move(loginEmailShown),
 diff --git a/Telegram/SourceFiles/storage/storage_account.cpp b/Telegram/SourceFiles/storage/storage_account.cpp
-index 47a9e12f..248cc641 100644
+index 47a9e12..248cc64 100644
 --- a/Telegram/SourceFiles/storage/storage_account.cpp
 +++ b/Telegram/SourceFiles/storage/storage_account.cpp
 @@ -44,6 +44,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -10377,7 +10435,7 @@ index 47a9e12f..248cc641 100644
  void EnumerateDrafts(
  		const Data::HistoryDrafts &map,
 diff --git a/Telegram/SourceFiles/storage/storage_account.h b/Telegram/SourceFiles/storage/storage_account.h
-index 384c0fd6..e2ad0990 100644
+index 384c0fd..e2ad099 100644
 --- a/Telegram/SourceFiles/storage/storage_account.h
 +++ b/Telegram/SourceFiles/storage/storage_account.h
 @@ -16,6 +16,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -10422,7 +10480,7 @@ index 384c0fd6..e2ad0990 100644
  	void registerDraftSource(
  		not_null<History*> history,
 diff --git a/Telegram/SourceFiles/storage/storage_domain.cpp b/Telegram/SourceFiles/storage/storage_domain.cpp
-index 503acaac..5e8a83b9 100644
+index 503acaa..5e8a83b 100644
 --- a/Telegram/SourceFiles/storage/storage_domain.cpp
 +++ b/Telegram/SourceFiles/storage/storage_domain.cpp
 @@ -15,6 +15,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -10490,7 +10548,7 @@ index 503acaac..5e8a83b9 100644
  		}
  	}
 diff --git a/Telegram/SourceFiles/ui/menu_icons.style b/Telegram/SourceFiles/ui/menu_icons.style
-index 7f395c77..f17e603e 100644
+index 7f395c7..f17e603 100644
 --- a/Telegram/SourceFiles/ui/menu_icons.style
 +++ b/Telegram/SourceFiles/ui/menu_icons.style
 @@ -130,6 +130,7 @@ menuIconNotifications: icon {{ "menu/info_notifications", menuIconColor }};
@@ -10503,13 +10561,16 @@ index 7f395c77..f17e603e 100644
  menuIconDevices: icon {{ "menu/devices", menuIconColor }};
 diff --git a/Telegram/SourceFiles/wallet/wallet_internal_gram.cpp b/Telegram/SourceFiles/wallet/wallet_internal_gram.cpp
 new file mode 100644
-index 00000000..c0486530
+index 0000000..6dc1906
 --- /dev/null
 +++ b/Telegram/SourceFiles/wallet/wallet_internal_gram.cpp
-@@ -0,0 +1,460 @@
+@@ -0,0 +1,531 @@
 +#include "wallet/wallet_internal_gram.h"
 +
 +#include "apiwrap.h"
++#include "api/api_common.h"
++#include "history/history.h"
++#include "mtproto/mtp_instance.h"
 +#include "core/application.h"
 +#include "data/data_session.h"
 +#include "data/data_user.h"
@@ -10547,17 +10608,18 @@ index 00000000..c0486530
 +using namespace InternalGram;
 +
 +[[nodiscard]] QString Address(qint64 id) {
-+	return u"gram:"_q + QString::number(id);
++	return u"goram:"_q + QString::number(id);
 +}
 +
 +[[nodiscard]] QString Amount(qint64 value) {
-+	return FormatAmount(value) + u" GRAM"_q;
++	return FormatAmount(value) + u" GORAM"_q;
 +}
 +
 +struct Payment {
 +	qint64 recipient = 0;
 +	QByteArray payload;
 +	quint64 randomId = 0;
++	qint64 amount = 0;
 +};
 +
 +// Adapted from metawka/exDesktop, Telegram/SourceFiles/exd/exd_menu.cpp,
@@ -10657,7 +10719,7 @@ index 00000000..c0486530
 +
 +class GramPanel final {
 +public:
-+	GramPanel(not_null<Ui::GenericBox*> box, not_null<Main::Session*> session, qint64 balance);
++	GramPanel(not_null<Ui::GenericBox*> box, not_null<Main::Session*> session, qint64 balance, UserData *target);
 +
 +private:
 +	void load(const QString &offset);
@@ -10668,6 +10730,8 @@ index 00000000..c0486530
 +	void receive();
 +
 +	const not_null<Main::Session*> _session;
++	UserData *const _target;
++	QString _receipt;
 +	MTP::Sender _api;
 +	CardBackground _background;
 +	Ui::RpWidget *_card = nullptr;
@@ -10693,11 +10757,13 @@ index 00000000..c0486530
 +GramPanel::GramPanel(
 +		not_null<Ui::GenericBox*> box,
 +		not_null<Main::Session*> session,
-+		qint64 balance)
++		qint64 balance,
++		UserData *target)
 +: _session(session)
++, _target(target)
 +, _api(&session->mtp())
 +, _available(balance) {
-+	box->setTitle(tr::lng_wallet_menu());
++	box->setTitle(_target ? tr::lng_internal_gram_send() : tr::lng_internal_gram_title());
 +	box->setWidth(st::walletPanelSize.width());
 +	_card = box->addRow(object_ptr<Ui::FixedHeightWidget>(box, st::walletCardHeight), st::walletCardMargin, style::al_justify);
 +	_card->paintRequest() | rpl::on_next([this] {
@@ -10746,15 +10812,28 @@ index 00000000..c0486530
 +		return fields->add(object_ptr<Ui::InputField>(
 +			fields, st::defaultInputField, std::move(hint)), {0, st::walletButtonsSkip, 0, 0});
 +	};
-+	_recipient = field(rpl::single(tr::lng_wallet_details_recipient(tr::now) + u" · gram:123456"_q));
-+	_recipient->setMaxLength(32);
-+	_amount = field(rpl::single(u"GRAM"_q));
++	_recipient = field(rpl::single(tr::lng_wallet_details_recipient(tr::now) + u" · goram:123456"_q));
++	if (_target) {
++		_recipient->setText(Address(peerToUser(_target->id).bare) + u" · "_q + _target->name());
++	} else {
++		_recipient->setMaxLength(32);
++	}
++	_amount = field(rpl::single(u"GORAM"_q));
 +	_amount->setMaxLength(24);
 +	_comment = field(tr::lng_wallet_send_comment_optional());
 +	fields->add(object_ptr<Ui::FlatLabel>(fields, tr::lng_internal_gram_notice(), st::walletRowDateLabel));
 +	_status = fields->add(object_ptr<Ui::FlatLabel>(fields, st::walletRowTitleLabel));
-+	_form->toggle(false, anim::type::instant);
-+	_receive->setClickedCallback([this] {
++	_form->toggle(_target != nullptr, anim::type::instant);
++	if (_target) {
++		box->setFocusCallback([this] {
++			if (_amount->isEnabled()) _amount->setFocus();
++		});
++	}
++	_receive->setClickedCallback([this, box] {
++		if (_target && !_payment) {
++			box->closeBox();
++			return;
++		}
 +		if (!_form->toggled()) {
 +			receive();
 +		} else if (!_sending && !_uncertain) {
@@ -10764,7 +10843,19 @@ index 00000000..c0486530
 +			updateButtons();
 +		}
 +	});
-+	_send->setClickedCallback([this] {
++	_send->setClickedCallback([this, box] {
++		if (!_receipt.isEmpty()) {
++			if (Core::App().passcodeLocked() || !_target || !CanSendGoram(_target)) return;
++			// This is an ordinary optional chat message, never a ledger operation.
++			auto action = Api::SendAction(_session->data().history(_target));
++			action.clearDraft = false;
++			auto message = Api::MessageToSend(action);
++			message.textWithTags.text = std::exchange(_receipt, QString());
++			const auto session = _session;
++			box->closeBox();
++			session->api().sendMessage(std::move(message));
++			return;
++		}
 +		if (!_form->toggled()) {
 +			_form->toggle(true, anim::type::normal);
 +			_recipient->setFocus();
@@ -10805,16 +10896,18 @@ index 00000000..c0486530
 +}
 +
 +void GramPanel::updateButtons() {
-+	const auto frozen = _payment.has_value();
-+	_recipient->setEnabled(!frozen);
++	const auto frozen = _payment.has_value() || !_receipt.isEmpty();
++	_recipient->setEnabled(!_target && !frozen);
 +	_amount->setEnabled(!frozen);
 +	_comment->setEnabled(!frozen);
 +	_receive->setDisabled(_sending || _uncertain);
-+	_receive->setText(_form->toggled() ? tr::lng_cancel() : tr::lng_internal_gram_receive());
++	_receive->setText(!_receipt.isEmpty() ? tr::lng_close() : _form->toggled() ? tr::lng_cancel() : tr::lng_internal_gram_receive());
 +	_send->setDisabled(_loading || _sending);
-+	_send->setText(_sending ? tr::lng_wallet_row_sending()
++	_send->setText(!_receipt.isEmpty() ? tr::lng_internal_gram_notify()
++		: _sending ? tr::lng_wallet_row_sending()
 +		: _uncertain ? tr::lng_bot_download_retry()
 +		: frozen ? tr::lng_wallet_connect_request_confirm()
++		: _form->toggled() ? tr::lng_internal_gram_review()
 +		: tr::lng_send_button());
 +	_reload->setDisabled(_loading || _sending);
 +	_more->setVisible(!_next.isEmpty());
@@ -10877,10 +10970,12 @@ index 00000000..c0486530
 +}
 +
 +void GramPanel::review() {
-+	const auto id = Recipient(_recipient->getLastText());
++	const auto id = _target
++		? qint64(peerToUser(_target->id).bare)
++		: Recipient(_recipient->getLastText());
 +	const auto amount = ParseAmount(_amount->getLastText());
 +	const auto payload = Payload(amount, _comment->getLastText());
-+	if (!id || quint64(id) == _session->userId().bare) {
++	if ((_target && !CanSendGoram(_target)) || !id || quint64(id) == _session->userId().bare) {
 +		_status->setText(tr::lng_wallet_send_invalid_address(tr::now));
 +	} else if (!amount) {
 +		_status->setText(tr::lng_internal_gram_amount(tr::now));
@@ -10893,7 +10988,7 @@ index 00000000..c0486530
 +		while (!randomId) {
 +			randomId = QRandomGenerator::system()->generate64();
 +		}
-+		_payment = Payment{ id, *payload, randomId };
++		_payment = Payment{ id, *payload, randomId, amount };
 +		_status->setText(Amount(amount) + u"  →  "_q + Address(id));
 +		updateButtons();
 +	}
@@ -10901,6 +10996,11 @@ index 00000000..c0486530
 +
 +void GramPanel::submit() {
 +	if (!_payment || _sending || _loading || Core::App().passcodeLocked()) {
++		return;
++	}
++	if (_target && (!CanSendGoram(_target)
++		|| peerToUser(_target->id).bare != quint64(_payment->recipient))) {
++		_status->setText(tr::lng_wallet_send_invalid_address(tr::now));
 +		return;
 +	}
 +	_sending = true;
@@ -10917,12 +11017,19 @@ index 00000000..c0486530
 +	)).handleAllErrors().done([this](const MTPUpdates &) {
 +		// The internal ledger acknowledges with empty Updates after COMMIT.
 +		_sending = _uncertain = false;
++		if (_target) {
++			const auto value = Amount(_payment->amount);
++			_receipt = value + u" · "_q + tr::lng_internal_gram_receipt(tr::now);
++			_status->setText(tr::lng_internal_gram_sent(tr::now)
++				+ u" · "_q + value + u" → "_q + Address(_payment->recipient));
++		} else {
++			_recipient->setText(QString());
++			_amount->setText(QString());
++			_comment->setText(QString());
++			_form->toggle(false, anim::type::normal);
++			_status->setText(QString());
++		}
 +		_payment.reset();
-+		_recipient->setText(QString());
-+		_amount->setText(QString());
-+		_comment->setText(QString());
-+		_form->toggle(false, anim::type::normal);
-+		_status->setText(QString());
 +		load({});
 +	}).fail([this](const MTP::Error &error) {
 +		_sending = false;
@@ -10939,26 +11046,28 @@ index 00000000..c0486530
 +	}).send();
 +}
 +
-+} // namespace
-+
-+void OpenFromMenu(not_null<Window::SessionController*> controller) {
++void OpenPanel(not_null<Window::SessionController*> controller, UserData *target) {
 +	const auto session = &controller->session();
 +	const auto weak = base::make_weak(controller);
 +	session->api().request(MTPwallet_GetState()).done([=](const MTPWalletState &state) {
-+		if (!weak || Core::App().passcodeLocked()) return;
++		if (!weak || &controller->session() != session || Core::App().passcodeLocked()) return;
 +		if (state.type() != mtpc_walletState
-+			|| qs(state.c_walletState().vaddress()) != Address(session->userId().bare)
++			|| !OwnAddress(qs(state.c_walletState().vaddress()), session->userId().bare)
 +			|| !state.c_walletState().vpublic_key().v.isEmpty()) {
-+			ShowWallet(session);
++			if (target) {
++				controller->showToast(tr::lng_wallet_state_error(tr::now));
++			} else {
++				ShowWallet(session);
++			}
 +			return;
 +		}
 +		const auto amount = state.c_walletState().vbalance().v;
 +		controller->show(Box([=](not_null<Ui::GenericBox*> box) {
-+			box->lifetime().make_state<GramPanel>(box, session, amount);
++			box->lifetime().make_state<GramPanel>(box, session, amount, target);
 +		}));
 +	}).fail([=](const MTP::Error &error) {
-+		if (!weak || Core::App().passcodeLocked()) return;
-+		if (error.type() == u"METHOD_INVALID"_q) {
++		if (!weak || &controller->session() != session || Core::App().passcodeLocked()) return;
++		if (!target && error.type() == u"METHOD_INVALID"_q) {
 +			ShowWallet(session);
 +		} else {
 +			controller->showToast(tr::lng_wallet_state_error(tr::now));
@@ -10966,14 +11075,36 @@ index 00000000..c0486530
 +	}).send();
 +}
 +
++} // namespace
++
++bool CanSendGoram(not_null<UserData*> user) {
++	return !user->session().mtp().telegramNetwork()
++		&& !user->isSelf() && !user->isBot() && !user->isInaccessible()
++		&& !user->isNotificationsUser() && !user->isRepliesChat()
++		&& !user->isVerifyCodes() && !user->isSavedHiddenAuthor()
++		&& !user->isFreezeAppealChat();
++}
++
++void OpenGoram(not_null<Window::SessionController*> controller, not_null<UserData*> user) {
++	if (&controller->session() == &user->session() && CanSendGoram(user)) {
++		OpenPanel(controller, user);
++	}
++}
++
++void OpenFromMenu(not_null<Window::SessionController*> controller) {
++	OpenPanel(controller, nullptr);
++}
++
 +} // namespace Wallet
 diff --git a/Telegram/SourceFiles/wallet/wallet_internal_gram.h b/Telegram/SourceFiles/wallet/wallet_internal_gram.h
 new file mode 100644
-index 00000000..bea16d92
+index 0000000..f2f4572
 --- /dev/null
 +++ b/Telegram/SourceFiles/wallet/wallet_internal_gram.h
-@@ -0,0 +1,11 @@
+@@ -0,0 +1,15 @@
 +#pragma once
++
++class UserData;
 +
 +namespace Window {
 +class SessionController;
@@ -10981,15 +11112,17 @@ index 00000000..bea16d92
 +
 +namespace Wallet {
 +
++[[nodiscard]] bool CanSendGoram(not_null<UserData*> user);
++void OpenGoram(not_null<Window::SessionController*> controller, not_null<UserData*> user);
 +void OpenFromMenu(not_null<Window::SessionController*> controller);
 +
 +} // namespace Wallet
 diff --git a/Telegram/SourceFiles/wallet/wallet_internal_gram_amount.h b/Telegram/SourceFiles/wallet/wallet_internal_gram_amount.h
 new file mode 100644
-index 00000000..521ca309
+index 0000000..818b3c4
 --- /dev/null
 +++ b/Telegram/SourceFiles/wallet/wallet_internal_gram_amount.h
-@@ -0,0 +1,67 @@
+@@ -0,0 +1,75 @@
 +#pragma once
 +
 +#include <QtCore/QByteArray>
@@ -11040,10 +11173,18 @@ index 00000000..521ca309
 +
 +[[nodiscard]] inline qint64 Recipient(QString text) {
 +	text = text.trimmed();
-+	if (text.startsWith(u"gram:")) {
++	if (text.startsWith(u"goram:")) {
++		text.remove(0, 6);
++	} else if (text.startsWith(u"gram:")) {
 +		text.remove(0, 5);
 +	}
 +	return Digits(text) ? text.toLongLong() : 0;
++}
++
++[[nodiscard]] inline bool OwnAddress(const QString &address, quint64 id) {
++	const auto suffix = QString::number(id);
++	return id && (address == QStringLiteral("gram:") + suffix
++		|| address == QStringLiteral("goram:") + suffix);
 +}
 +
 +[[nodiscard]] inline std::optional<QByteArray> Payload(
@@ -11058,7 +11199,7 @@ index 00000000..521ca309
 +
 +} // namespace Wallet::InternalGram
 diff --git a/Telegram/SourceFiles/window/main_window.cpp b/Telegram/SourceFiles/window/main_window.cpp
-index 61835996..d3b9cc9b 100644
+index 6183599..d3b9cc9 100644
 --- a/Telegram/SourceFiles/window/main_window.cpp
 +++ b/Telegram/SourceFiles/window/main_window.cpp
 @@ -1003,7 +1003,7 @@ void MainWindow::updateTitle() {
@@ -11071,7 +11212,7 @@ index 61835996..d3b9cc9b 100644
  		return;
  	}
 diff --git a/Telegram/SourceFiles/window/window_connecting_widget.cpp b/Telegram/SourceFiles/window/window_connecting_widget.cpp
-index 5cab6428..85c4488f 100644
+index 5cab642..85c4488 100644
 --- a/Telegram/SourceFiles/window/window_connecting_widget.cpp
 +++ b/Telegram/SourceFiles/window/window_connecting_widget.cpp
 @@ -323,7 +323,7 @@ void ConnectionState::refreshState() {
@@ -11084,7 +11225,7 @@ index 5cab6428..85c4488f 100644
  			|| state == MTP::DisconnectedState
  			|| (state < 0 && state > -600)) {
 diff --git a/Telegram/SourceFiles/window/window_controller.cpp b/Telegram/SourceFiles/window/window_controller.cpp
-index e937c26a..d170e6b8 100644
+index e937c26..d170e6b 100644
 --- a/Telegram/SourceFiles/window/window_controller.cpp
 +++ b/Telegram/SourceFiles/window/window_controller.cpp
 @@ -415,7 +415,7 @@ void Controller::setupIntro(
@@ -11097,7 +11238,7 @@ index e937c26a..d170e6b8 100644
  	_widget.setupIntro(point, accountBeforeIntro, std::move(oldContentCache));
  }
 diff --git a/Telegram/SourceFiles/window/window_main_menu.cpp b/Telegram/SourceFiles/window/window_main_menu.cpp
-index 4077374b..398fe151 100644
+index 4077374..cc6c250 100644
 --- a/Telegram/SourceFiles/window/window_main_menu.cpp
 +++ b/Telegram/SourceFiles/window/window_main_menu.cpp
 @@ -23,13 +23,16 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
@@ -11126,15 +11267,16 @@ index 4077374b..398fe151 100644
  #include "mtproto/mtproto_config.h"
  #include "settings/sections/settings_advanced.h"
  #include "settings/sections/settings_calls.h"
-@@ -78,6 +82,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+@@ -78,6 +82,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
  #include "ui/unread_badge_paint.h"
  #include "ui/vertical_list.h"
  #include "wallet/wallet_panel.h"
 +#include "wallet/wallet_internal_gram.h"
++#include "mtproto/mtp_instance.h"
  #include "window/themes/window_theme.h"
  #include "window/window_controller.h"
  #include "window/window_main_menu_helpers.h"
-@@ -395,6 +400,7 @@ MainMenu::MainMenu(
+@@ -395,6 +401,7 @@ MainMenu::MainMenu(
  , _footer(_inner->add(object_ptr<Ui::RpWidget>(_inner.get())))
  , _telegram(
  	Ui::CreateChild<Ui::FlatLabel>(_footer.get(), st::mainMenuTelegramLabel))
@@ -11142,7 +11284,7 @@ index 4077374b..398fe151 100644
  , _version(AddVersionLabel(_footer)) {
  	if (st::mainMenuRadius <= 0 || !Exd::Md3::DrawerCorners()) {
  		setAttribute(Qt::WA_OpaquePaintEvent);
-@@ -429,11 +435,21 @@ MainMenu::MainMenu(
+@@ -429,11 +436,21 @@ MainMenu::MainMenu(
  		}
  	});
  
@@ -11169,7 +11311,7 @@ index 4077374b..398fe151 100644
  
  	rpl::combine(
  		heightValue(),
-@@ -446,7 +462,7 @@ MainMenu::MainMenu(
+@@ -446,7 +463,7 @@ MainMenu::MainMenu(
  
  	_telegram->setMarkedText(tr::link(
  		AppName.utf16(),
@@ -11178,7 +11320,7 @@ index 4077374b..398fe151 100644
  	_telegram->setLinksTrusted();
  	// The canary version is too long for the "Version {version}" form.
  	_version->setMarkedText(
-@@ -473,6 +489,8 @@ MainMenu::MainMenu(
+@@ -473,6 +490,8 @@ MainMenu::MainMenu(
  			controller->show(Box(AboutBox));
  		}));
  
@@ -11187,7 +11329,19 @@ index 4077374b..398fe151 100644
  	rpl::combine(
  		_toggleAccounts->rightSkipValue(),
  		rpl::single(rpl::empty) | rpl::then(rpl::merge(
-@@ -894,7 +912,7 @@ void MainMenu::setupMenu() {
+@@ -884,17 +903,17 @@ void MainMenu::setupMenu() {
+ 		tag("plugins");
+ 		const auto session = &controller->session();
+ 		addBadgedAction(
+-			tr::lng_wallet_menu(),
++			session->mtp().telegramNetwork() ? tr::lng_wallet_menu() : tr::lng_internal_gram_title(),
+ 			{ &st::walletMenuIcon },
+ 			session->appConfig().value(
+ 			) | rpl::map([=] {
+-				return session->appConfig().walletAvailable();
++				return !session->mtp().telegramNetwork() || session->appConfig().walletAvailable();
+ 			}) | rpl::distinct_until_changed(),
+ 			QDate(2026, 10, 9),
  			14
  		)->setClickedCallback([=] {
  			controller->window().hideSettingsAndLayer();
@@ -11196,7 +11350,7 @@ index 4077374b..398fe151 100644
  		});
  		tag("wallet");
  		addBadgedAction(
-@@ -1026,6 +1044,32 @@ void MainMenu::setupMenu() {
+@@ -1026,6 +1045,32 @@ void MainMenu::setupMenu() {
  	Exd::Navigation::ApplyMenuLayout(_menu, holder);
  }
  
@@ -11230,7 +11384,7 @@ index 4077374b..398fe151 100644
  	_inner->resizeToWidth(width());
  	updateControlsGeometry();
 diff --git a/Telegram/SourceFiles/window/window_main_menu.h b/Telegram/SourceFiles/window/window_main_menu.h
-index c111a93b..ead13b5a 100644
+index c111a93..ead13b5 100644
 --- a/Telegram/SourceFiles/window/window_main_menu.h
 +++ b/Telegram/SourceFiles/window/window_main_menu.h
 @@ -75,6 +75,8 @@ private:
@@ -11251,7 +11405,7 @@ index c111a93b..ead13b5a 100644
  	QPointer<Ui::SettingsButton> _nightThemeToggle;
  	rpl::event_stream<bool> _nightThemeSwitches;
 diff --git a/Telegram/SourceFiles/window/window_main_menu.style b/Telegram/SourceFiles/window/window_main_menu.style
-index a20a0f66..d2a2b02c 100644
+index a20a0f6..d2a2b02 100644
 --- a/Telegram/SourceFiles/window/window_main_menu.style
 +++ b/Telegram/SourceFiles/window/window_main_menu.style
 @@ -32,7 +32,7 @@ mainMenuCoverStatusLeft: mainMenuCoverNameLeft;
@@ -11272,8 +11426,60 @@ index a20a0f66..d2a2b02c 100644
 +mainMenuServerSkip: 2px;
  mainMenuToggleSize: 6px;
  mainMenuTogglePosition: point(30px, 30px);
+diff --git a/Telegram/SourceFiles/window/window_peer_menu.cpp b/Telegram/SourceFiles/window/window_peer_menu.cpp
+index 2b9d808..e8eb50c 100644
+--- a/Telegram/SourceFiles/window/window_peer_menu.cpp
++++ b/Telegram/SourceFiles/window/window_peer_menu.cpp
+@@ -132,6 +132,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
+ #include "ui/ui_utility.h"
+ #include "ui/vertical_list.h"
+ #include "wallet/wallet_panel.h"
++#include "wallet/wallet_internal_gram.h"
++#include "mtproto/mtp_instance.h"
+ #include "window/window_columns.h"
+ #include "window/window_controller.h"
+ #include "window/window_peer_menu_contact.h"
+@@ -2072,6 +2074,9 @@ void Filler::fillSearchResultMenuActions() {
+ }
+ 
+ void Filler::fillHistoryActions() {
++	if (_peer && !_controller->session().mtp().telegramNetwork()) {
++		addSendMoney();
++	}
+ 	addToggleMuteSubmenu(true);
+ 	addCreateTopic();
+ 	addInfo();
+@@ -4755,7 +4760,9 @@ void AddSendMoneyAction(
+ 			&& &controller->session() == session
+ 			&& &user->session() == session
+ 			&& session->data().userLoaded(userId) == user
+-			&& Wallet::CanOfferSendMoney(user);
++			&& (session->mtp().telegramNetwork()
++				? Wallet::CanOfferSendMoney(user)
++				: Wallet::CanSendGoram(user));
+ 	};
+ 	if (!canOffer()) {
+ 		return;
+@@ -4772,9 +4779,15 @@ void AddSendMoneyAction(
+ 				ShowAtTheEndMsgId);
+ 		}
+ 	};
+-	addAction(tr::lng_wallet_profile_send_money(tr::now), [=] {
++	addAction(session->mtp().telegramNetwork()
++		? tr::lng_wallet_profile_send_money(tr::now)
++		: tr::lng_internal_gram_send(tr::now), [=] {
+ 		if (canOffer() && !std::exchange(*activated, true)) {
+-			Wallet::OpenSendMoney(controller, user, sent);
++			if (session->mtp().telegramNetwork()) {
++				Wallet::OpenSendMoney(controller, user, sent);
++			} else {
++				Wallet::OpenGoram(controller, user);
++			}
+ 		}
+ 	}, &st::walletMenuIcon);
+ }
 diff --git a/Telegram/SourceFiles/window/window_restore_shell.cpp b/Telegram/SourceFiles/window/window_restore_shell.cpp
-index 0f11f8dc..41e4c333 100644
+index 0f11f8d..41e4c33 100644
 --- a/Telegram/SourceFiles/window/window_restore_shell.cpp
 +++ b/Telegram/SourceFiles/window/window_restore_shell.cpp
 @@ -30,7 +30,7 @@ RestoreShell::RestoreShell(
@@ -11286,7 +11492,7 @@ index 0f11f8dc..41e4c333 100644
  		QSize(st::windowShellMinWidth, st::windowShellMinHeight));
  	setupBody();
 diff --git a/Telegram/SourceFiles/window/window_saved_windows.cpp b/Telegram/SourceFiles/window/window_saved_windows.cpp
-index 055a2383..425e466b 100644
+index 055a238..425e466 100644
 --- a/Telegram/SourceFiles/window/window_saved_windows.cpp
 +++ b/Telegram/SourceFiles/window/window_saved_windows.cpp
 @@ -1095,7 +1095,7 @@ QString SavedWindows::shellTitle(
@@ -11299,7 +11505,7 @@ index 055a2383..425e466b 100644
  		? name
  		: (name + u" @ "_q + user);
 diff --git a/Telegram/cmake/generate_scheme.cmake b/Telegram/cmake/generate_scheme.cmake
-index 310e49d6..009437bb 100644
+index 310e49d..009437b 100644
 --- a/Telegram/cmake/generate_scheme.cmake
 +++ b/Telegram/cmake/generate_scheme.cmake
 @@ -28,9 +28,11 @@ function(generate_scheme target_name script scheme_files)
@@ -11315,7 +11521,7 @@ index 310e49d6..009437bb 100644
          ${scheme_files}
      )
 diff --git a/Telegram/cmake/td_mtproto.cmake b/Telegram/cmake/td_mtproto.cmake
-index 79a0a3c7..9358fc0c 100644
+index 79a0a3c..9358fc0 100644
 --- a/Telegram/cmake/td_mtproto.cmake
 +++ b/Telegram/cmake/td_mtproto.cmake
 @@ -19,6 +19,8 @@ PRIVATE

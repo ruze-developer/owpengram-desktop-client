@@ -96,10 +96,15 @@ int main() {
 		}, mtpc_updateShortSentMessage));
 	}
 	using namespace Wallet::InternalGram;
+	assert(Recipient(" goram:1780243200 ") == 1780243200);
+	assert(Recipient("gram:1780243200") == Recipient("1780243200"));
+	assert(!Recipient("goram:-1") && !Recipient("goram:1x"));
+	assert(OwnAddress("gram:42", 42) && OwnAddress("goram:42", 42));
+	assert(!OwnAddress("42", 42) && !OwnAddress("gram:43", 42));
 	assert(ParseAmount("1,000000001") == kScale + 1);
 	assert(ParseAmount("0.0000000001") == 0);
 	assert(ParseAmount("9223372036.854775808") == 0);
 	assert(Payload(1, "ok") == QByteArray("GRAM/1 1\nok"));
 	assert(!Payload(0, "ok") && !Payload(1, QString(1025, u'a')));
-	puts("MTProto 236/233/236, login, messages, channels, topics and GRAM OK");
+	puts("MTProto 236/233/236, login, messages, channels, topics and GORAM OK");
 }
