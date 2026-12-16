@@ -1,0 +1,88 @@
+name: eblaGram Setup x64
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Successful eblaGram Windows x64 Actions run ID
+        required: true
+        type: string
+  push:
+    branches: [feature/eblagram-ci]
+    paths: ['installer/**', '.github/workflows/eblagram-setup.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  setup:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: installer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: installer
+          persist-credentials: false
+      - name: Select successful build from this branch
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_ID: ${{ inputs.run_id }}
+        run: |
+          $id = $env:SOURCE_ID
+          if (!$id -and (Test-Path source.txt)) { $id = (Get-Content -Raw source.txt).Trim() }
+          if (!$id) { exit 0 }
+          if ($id -notmatch '^[0-9]+$') { throw 'Expected a run ID' }
+          $info = gh api "repos/$env:GITHUB_REPOSITORY/actions/runs/$id" | ConvertFrom-Json
+          if ($info.conclusion -ne 'success' -or $info.path -ne '.github/workflows/eblagram-windows.yml' -or $info.head_branch -ne $env:GITHUB_REF_NAME -or $info.head_repository.full_name -ne $env:GITHUB_REPOSITORY) { throw 'Unexpected source build' }
+          "id=$id" >> $env:GITHUB_OUTPUT
+          "Source commit $($info.head_sha) from run $id" >> $env:GITHUB_STEP_SUMMARY
+      - uses: actions/download-artifact@v4
+        if: steps.source.outputs.id
+        with:
+          name: eblaGram-Windows-x64
+          path: installer/dist
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.source.outputs.id }}
+      - name: Create test fixture when no source build is selected
+        if: "!steps.source.outputs.id"
+        run: |
+          New-Item -ItemType Directory -Force dist/python/tgws
+          Copy-Item "$env:SystemRoot/System32/where.exe" dist/eblaGram.exe
+          'fixture' | Set-Content dist/python/python311.dll
+          'fixture' | Set-Content dist/python/tgws/exd_tgws.py
+      - name: Verify application and build installer
+        env:
+          BUILD_ID: ${{ steps.source.outputs.id }}
+        run: |
+          if ($env:BUILD_ID) {
+            if ((Get-Item dist/eblaGram.exe).VersionInfo.ProductName -ne 'eblaGram') { throw 'Wrong product' }
+            foreach ($line in (Get-Content dist/SHA256SUMS.txt)) {
+              if ($line -notmatch '^([a-f0-9]{64})  (.+)$') { throw 'Invalid checksum' }
+              if ((Get-FileHash -LiteralPath ("dist/" + $Matches[2])).Hash -ne $Matches[1]) { throw "Checksum mismatch $line" }
+            }
+          }
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (!(Test-Path $iscc)) {
+            choco install innosetup -y --no-progress
+            if ($LASTEXITCODE) { throw 'Inno Setup installation failed' }
+          }
+          & $iscc /Qp setup.iss
+          if ($LASTEXITCODE) { throw 'ISCC failed' }
+      - name: Test both choices, profile preservation and uninstall
+        run: ./check.ps1
+      - name: Record installer SHA256
+        if: steps.source.outputs.id
+        run: |
+          $hash = (Get-FileHash out/eblaGram-Setup-x64.exe).Hash
+          "$hash  eblaGram-Setup-x64.exe" | Set-Content out/SHA256SUMS.txt -Encoding ascii
+          "SHA256 $hash" >> $env:GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        if: steps.source.outputs.id
+        with:
+          name: eblaGram-Setup-x64
+          path: installer/out/
+          if-no-files-found: error
+          retention-days: 14

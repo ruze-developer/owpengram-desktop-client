@@ -1,0 +1,11 @@
+{
+  "ayu_features": true,
+  "ayu_keep_deleted": true,
+  "ayu_edit_history": true,
+  "ghost_read": true,
+  "ghost_online": true,
+  "ghost_typing": true,
+  "ghost_stories": true,
+  "ghost_offline": true,
+  "ayu_ghost_read_after": false
+}
