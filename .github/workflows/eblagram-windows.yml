@@ -189,9 +189,9 @@ jobs:
           $env:CMAKE_BUILD_PARALLEL_LEVEL = '2'
           $env:_LINK_ = '/CGTHREADS:1 /INCREMENTAL:NO /DEBUG:NONE'
           foreach ($jobs in @(2,1)) {
-            $env:_CL_ = "/MP$jobs"
+            $env:_CL_ = "/MP$jobs /diagnostics:classic"
             $log = "$env:OG_ROOT\desktop\logs\msbuild-$jobs.log"
-            $argsList = @('out\Telegram.sln','/t:Telegram','/p:Configuration=Release',"/p:CL_MPCount=$jobs",'/m:1','/nr:false','/v:minimal')
+            $argsList = @('out\Telegram.sln','/t:Telegram','/p:Configuration=Release',"/p:CL_MPCount=$jobs",'/m:1','/p:UseStructuredOutput=false','/p:StructuredOutput=false','/nr:false','/v:minimal')
             $proc = Start-Process -FilePath $builder -ArgumentList $argsList -RedirectStandardOutput $log -RedirectStandardError "$log.stderr" -PassThru -NoNewWindow
             while (!$proc.WaitForExit(60000)) {
               $os = Get-CimInstance Win32_OperatingSystem
@@ -201,9 +201,12 @@ jobs:
             }
             $proc.WaitForExit()
             Get-Content -LiteralPath $log -Tail 15
+            if ($proc.ExitCode -ne 0) {
+              Select-String -Path $log -Pattern 'error C[0-9]+|error LNK[0-9]+|OutOfMemoryException' | Select-Object -First 20
+            }
             Get-Content -LiteralPath "$log.stderr" -Tail 10
             if ($proc.ExitCode -eq 0) { break }
-            if ($jobs -eq 1 -or !(Select-String -Path $log -Pattern 'error C(3859|1076|1060)|paging file is too small' -Quiet)) {
+            if ($jobs -eq 1 -or !(Select-String -Path $log -Pattern 'error C(3859|1076|1060)|paging file is too small|OutOfMemoryException|error MSB4018' -Quiet)) {
               throw "MSBuild exited with code $($proc.ExitCode)"
             }
           }
@@ -257,3 +260,38 @@ jobs:
             Get-ChildItem "$env:OG_ROOT\desktop\logs\*.log" -ErrorAction SilentlyContinue |
               ForEach-Object { Select-String -Path $_.FullName -Pattern 'error [A-Z]+[0-9]+|fatal:|error:|failed:|CMake Error|not recognized|not find|not found|denied' | Select-Object -Last 35 | ForEach-Object { $_.Line -replace '[a-fA-F0-9]{32}','***' }; Get-Content $_ -Tail 120 | ForEach-Object { $_ -replace '\b[0-9a-fA-F]{32}\b','***' } }
           }
+
+  installer:
+    needs: desktop
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: installer
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: eblaGram-Windows-x64
+          path: installer/dist
+      - name: Compile and test eblaGram Setup
+        shell: pwsh
+        working-directory: installer
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (!(Test-Path $iscc)) {
+            choco install innosetup -y --no-progress
+            if ($LASTEXITCODE) { throw 'Inno Setup installation failed' }
+          }
+          & $iscc /Qp setup.iss
+          if ($LASTEXITCODE) { throw 'ISCC failed' }
+          ./check.ps1
+          $hash = (Get-FileHash out/eblaGram-Setup-x64.exe).Hash
+          "$hash  eblaGram-Setup-x64.exe" | Set-Content out/SHA256SUMS.txt -Encoding ascii
+          "Setup SHA256 $hash" >> $env:GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eblaGram-Setup-x64
+          path: installer/out/
+          if-no-files-found: error
+          retention-days: 14
