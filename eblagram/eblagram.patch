@@ -11533,3 +11533,57 @@ index 79a0a3c..9358fc0 100644
      mtproto/details/mtproto_dcenter.cpp
      mtproto/details/mtproto_dcenter.h
      mtproto/details/mtproto_domain_resolver.cpp
+diff --git a/Telegram/SourceFiles/boxes/url_auth_box_content.cpp b/Telegram/SourceFiles/boxes/url_auth_box_content.cpp
+index 7d5294c..caa3c59 100644
+--- a/Telegram/SourceFiles/boxes/url_auth_box_content.cpp
++++ b/Telegram/SourceFiles/boxes/url_auth_box_content.cpp
+@@ -71,7 +71,7 @@ void ShowMatchCodesBox(
+ 		const QStringList &codes,
+ 		Fn<void(QString)> callback,
+ 		bool isApp) {
+-	box->setWidth(st::boxWidth);
++	box->setWidth(st::boxWideWidth);
+ 	box->setStyle(st::urlAuthBox);
+ 
+ 	const auto content = box->verticalLayout();
+@@ -88,14 +88,21 @@ void ShowMatchCodesBox(
+ 	Ui::AddSkip(content);
+ 	Ui::AddSkip(content);
+ 
+-	const auto buttons = content->add(
+-		object_ptr<Ui::HorizontalFitContainer>(
+-			content,
+-			st::boxRowPadding.left() * 2),
+-		st::boxRowPadding);
+-	buttons->resize(0, st::urlAuthCodesButton.height);
+-
++	// Leave room for five full-size emoji even at fractional UI scales.
++	constexpr auto kCodesPerRow = 5;
++	const auto gap = st::boxRowPadding.left() / 4;
++	Ui::HorizontalFitContainer *buttons = nullptr;
++	auto index = 0;
+ 	for (const auto &code : codes) {
++		if ((index++ % kCodesPerRow) == 0) {
++			if (buttons) {
++				Ui::AddSkip(content);
++			}
++			buttons = content->add(
++				object_ptr<Ui::HorizontalFitContainer>(content, gap),
++				st::boxRowPadding);
++			buttons->resize(0, st::urlAuthCodesButton.height);
++		}
+ 		auto emojiLength = 0;
+ 		const auto emoji = Ui::Emoji::Find(code, &emojiLength);
+ 		const auto emojiCode = (emoji && (emojiLength == code.size()));
+@@ -162,7 +169,10 @@ void ShowMatchCodesBox(
+ 			}, overlay->lifetime());
+ 			overlay->paintOn([=](QPainter &p) {
+ 				if (state->image) {
+-					const auto side = st::urlAuthCodesButton.height;
++					const auto side = qMin(overlay->width(), overlay->height());
++					if (side <= 0) {
++						return;
++					}
+ 					const auto frame = state->image->image(side);
+ 					const auto visible = frame.isNull()
+ 						? 0
