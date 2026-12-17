@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 112" role="img" aria-label="Gragment">
+ <defs>
+  <linearGradient id="ice" x2=".8" y2="1"><stop stop-color="#98f6ff"/><stop offset="1" stop-color="#14b6fb"/></linearGradient>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#139bff"/><stop offset="1" stop-color="#0051ed"/></linearGradient>
+ </defs>
+ <path fill="#f3fbff" d="M33 5h53l16 26H48z"/>
+ <path fill="url(#ice)" d="M33 5 48 31 24 72 1 58z"/>
+ <path fill="#0663f2" d="M1 58 48 85l-17 22z"/>
+ <path fill="#12c3f5" d="M48 85h27l14 22H31z"/>
+ <path fill="#0043ad" d="M75 65h18L82 76z"/>
+ <path fill="url(#sky)" d="M87 65 113 51l6 7-30 49-14-22z"/>
+ <path fill="#00e8ef" d="M60 47h52l3 5-28 13H43z"/>
+</svg>

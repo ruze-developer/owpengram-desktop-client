@@ -1,142 +1,51 @@
 <p align="center">
-  <img src="media/readme/eblaGram_splash.png" alt="eblaGram" width="440">
+  <img src="media/readme/eblaGram.png" width="124" height="124" alt="eblaGram">
 </p>
-
-# 💻 eblaGram for Desktop
-
-**One familiar app. Any server you trust.**
-
-eblaGram for Desktop is a multi-server messenger built on a fast, familiar
-experience. Use the official network, your own private server, or any community
-node — each account independent, all in one app. Private by design, comfortable
-to use, and free from lock-in.
-Additionally, eblaGram features [exDesktop](https://github.com/metawka/exDesktop) functions.
-
-> 🪟🐧 **Available now for Windows** — grab a build from the
-> [Releases](https://github.com/ruze-developer/owpengram-desktop-client/releases)
-> tab. The web client is live at https://web.lozhka.fun https://web.telegram.org/k;
-> macOS and Linux is planned.
-
-> 🔗 Built on **MTProto API layer 233**, on top of Telegram Desktop `v7.4.1`.
-
+<h1 align="center">eblaGram Desktop</h1>
+<p align="center">Telegram, GoGram и собственные серверы OwpenGram в одном клиенте для Windows x64.</p>
 <p align="center">
-  <img src="media/readme/desktop_hero.png" alt="eblaGram Desktop — chats" width="880">
+  <a href="https://github.com/ruze-developer/owpengram-desktop-client/actions/runs/50055366736/artifacts/17131959448"><strong>Скачать установщик</strong></a> ·
+  <a href="https://github.com/ruze-developer/owpengram-desktop-client/actions/runs/50055366736/artifacts/17133177080">Портативная версия</a> ·
+  <a href="https://gragment-gogram.tealhorse4096.chatgpt.site">Gragment</a>
 </p>
 
----
+## Первый запуск
 
-## 📥 Download
+1. Скачайте архив для Windows x64. Для загрузки из GitHub Actions войдите в GitHub.
+2. Распакуйте архив. Запустите `eblaGram-Setup-x64.exe` или, для портативной версии, `eblaGram.exe`. Оставьте папку `python` рядом с клиентом.
+3. Выберите сеть перед входом. Для своего сервера укажите адрес и порт, полученные у администратора. У каждой сети отдельная сессия.
 
-Builds live in the
-[Releases](https://github.com/ruze-developer/owpenGram-desktop-client/releases) tab.
+Ссылки сверху ведут на [сборку №7](https://github.com/ruze-developer/owpengram-desktop-client/actions/runs/50055366736). GitHub хранит её файлы 14 дней. Позже проверьте [последние сборки](https://github.com/ruze-developer/owpengram-desktop-client/actions/workflows/eblagram-windows.yml) или [релизы](https://github.com/ruze-developer/owpengram-desktop-client/releases). Тестовые сборки не подписаны.
 
-| Platform | File | What it is |
-|---|---|---|
-| 🪟 Windows | `eblaGram.exe` | **The client itself, no installer** — put it in a folder of its own and run it. Windows 10/11 x64, built against Qt 6 like the official Windows client. |
+## Что умеет клиент
 
-`tg://` and `owpg://` links work in both cases — the app registers itself as
-their handler on first launch, no install step involved. What the `.deb` adds is
-the desktop integration around that: an entry in the application menu with the
-right name and icons, `eblaGram` on your `PATH`, D-Bus activation, and a fixed
-install path, so the link handler doesn't break the day you move the binary
-somewhere else.
-## 🔄 Updates
+- **Несколько сетей.** Переключайтесь между аккаунтами Telegram и OwpenGram. Ссылки `owpg://` открывают объекты соответствующего сервера.
+- **Настройки exDesktop.** Персонализируйте интерфейс и поведение клиента. Плагины выполняют код на компьютере, поэтому устанавливайте их только из доверенных источников.
+- **GORAM.** На совместимых серверах откройте кошелёк или отправьте GORAM в личном чате. Проверьте получателя и сумму перед подтверждением. Результат перевода виден в истории кошелька. Комментарии хранятся на сервере открытым текстом.
+- **Вход через GoGram.** Когда сайт запрашивает подтверждение, сверьте название сайта и выберите эмодзи с экрана входа.
 
-The client updates itself from the project's GitHub releases: it compares the
-release tag (`O10` → build 10; minor releases such as `O10.1` count as 10.1,
-between `O10` and `O11`) with the number it was built with, downloads the
-file for your platform, verifies its size and SHA-256, and offers the usual
-"Restart and update" button in Advanced settings. Details and the reasoning
-are in [docs/updates.md](docs/updates.md). A build made with release number
-`0` is a local dev build and never updates itself.
+## <img src="media/readme/Gragment.svg" width="26" alt=""> Gragment
 
-## 🚀 Try it without setting up anything
+[Открыть Gragment](https://gragment-gogram.tealhorse4096.chatgpt.site) · [GoGram Web](https://web.lozhka.fun)
 
-We run a **public eblaGram server**, and it is already built into this client —
-no address to type, no key to paste, no Docker. Install the app, and on the
-server-selection screen at login pick **eblaGram** instead of Telegram, then
-sign in as usual.
+Найдите профиль по `@username` и откройте его в eblaGram. Для размещения предложения нужен работающий сервер входа GoGram. Предложение о продаже само по себе не передаёт права на имя. Автоматические расчёты и обмен звёзд на GORAM пока не подключены.
 
-That account sits alongside your Telegram one, so you can try the project
-without leaving anything behind. When you want your own server later, you add
-it in the same app and keep both.
+## Сборка из исходников
 
-## ✨ Why you'll like it
+Windows-сборка использует закреплённую версию [exDesktop](https://github.com/metawka/exDesktop/tree/aa7e945e5b263b48f14f7ae4b71ee02c7c27a2cf) и патч из ветки [feature/eblagram-ci](https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci). Чтобы получить дерево исходников, выполните в пустой папке
 
-- 🌐 **Multi-server** — add accounts on different servers and switch between them freely.
-- 🏠 **Bring your own server** — connect to a server you host and fully control.
-- 🔎 **Adding one takes an address** — type `host:port`, the client fetches the server's key, DC and identity itself.
-- 🧠 **Familiar & comfortable** — the experience you already know, no learning curve.
-- 🔒 **Private** — talk on infrastructure you trust, away from the cloud.
-- 🛡️ **Censorship-resistant** — your own server stays reachable when others are blocked.
-- 🆓 **Open source** — read it, audit it, build it yourself.
+```sh
+git clone --branch feature/eblagram-ci --single-branch https://github.com/ruze-developer/owpengram-desktop-client.git integration
+git clone https://github.com/metawka/exDesktop.git desktop
+git -C desktop checkout --detach aa7e945e5b263b48f14f7ae4b71ee02c7c27a2cf
+git -C desktop apply --check ../integration/eblagram/eblagram.patch
+git -C desktop apply ../integration/eblagram/eblagram.patch
+git -C desktop submodule update --init --recursive
+```
 
-## 🌐 How multi-server works
+[Инструкция для разработчиков](https://github.com/ruze-developer/owpengram-desktop-client/blob/feature/eblagram-ci/eblagram/README.md) · [Этапы сборки Windows](https://github.com/ruze-developer/owpengram-desktop-client/blob/feature/eblagram-ci/.github/workflows/eblagram-windows.yml) · [Совместимость функций](https://github.com/ruze-developer/owpengram-desktop-client/blob/feature/eblagram-ci/eblagram/FEATURES.ru.md)
 
-Every account is tied to a server, and you choose that server when you sign in.
-eblaGram comes with ready-to-use options:
-
-- **Telegram** — the official network (use your normal Telegram account)
-- **eblaGram** — our public server, live and ready to use, already in the list
-- **Custom** — any server you or your community runs
-
-Add several accounts on different servers and they stay cleanly separated —
-different identities, different data, one app. Separation is real, not cosmetic:
-each account's cached peers, files and ids are scoped to the server they came
-from, so two servers that happen to hand out the same numeric id never bleed
-into each other. Official Telegram accounts still count against Telegram's own
-limit (3, or 6 with Premium); self-hosted ones aren't subject to that — the only
-ceiling is the app's own **50 accounts in total**, across every server combined.
-
-Remove a server and every account on it goes with it — no orphaned logins left
-behind pointing at a host that no longer exists.
-
-<p align="center">
-  <img src="media/readme/desktop_multiserver.png" alt="Server selection and accounts grouped by server" width="880">
-</p>
-
-## 🔌 Connect your own server
-
-On the **server selection screen** (shown when you log in or add a new account),
-click **➕ Add server** and type the address — `chat.example.com:2398`, or
-`48.102.206.129:2398`. That is the only field you have to fill in.
-
-The client then asks the server who it is (`/eblaGram/server-info` on that same
-port) and fills in the rest by itself: RSA public key, data-centre id, and the
-name, description and icon the server's operator set. Rename it or swap the icon
-if you like — those are yours to edit. Save, pick the server, log in as usual.
-
-Everything it fetched is still editable under **Advanced** — server type, DC id,
-RSA key — for a server that doesn't answer that endpoint, or when you want to
-pin the key yourself.
-
-> Only `host:port` is ever taken from a link or typed in. The identity a server
-> claims is fetched from that address directly, so nobody can hand you a link
-> that misrepresents whose server you're about to trust.
-
-Operators can hand out a ready-made **`owpg://addserver?host=...&port=...`**
-link: opening it pops the Add server box pre-filled with the address. By design
-it carries nothing else — no key, name or DC.
-
-Server name, description and icon refresh on their own whenever a server list is
-shown, so a rebrand on the operator's side appears without you re-adding
-anything. Only those cosmetics — host, port, key and DC id are never touched
-after you've saved them.
-
-Don't have a server yet? Spin one up in one command:
-👉 [owpengram-server](https://github.com/OwpenGram/OwpenGram-server)
-
-## 📦 Part of the eblaGram project
-
-- 🚀 [Server](https://github.com/OwpenGram/OwpenGram-server)
-- 🤖 [Android client] We don’t have one, but we’re planning on it.
-- 🌐 [Web client](https://github.com/owpengram/owpengram-web-client)
-- 🎁 [Gift packs](https://github.com/owpengram/owpengram-giftpacks)
-- 🏢 [GitHub organization](https://github.com/owpengram)
-
-## 💬 Community
-
-- 📢 Channel: [@eblaGram](https://t.me/eblaGram)
+eblaGram объединяет разработки [OwpenGram](https://github.com/owpengram), exDesktop и Telegram Desktop. При распространении сохраняйте лицензию, файлы LEGAL и уведомления об авторах.
 
 ## 📄 License
 
@@ -180,3 +89,4 @@ Based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) and [ex
 ---
 
 ⭐ If eblaGram is useful to you, a star on GitHub helps a lot.
+
