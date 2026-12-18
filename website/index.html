@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="eblaGram — мессенджер, который объединяет привычное общение, свободу выбора серверов и собственную экосистему.">
+  <meta property="og:title" content="eblaGram — твой мир общения">
+  <meta property="og:description" content="Один мессенджер. Твои правила. Твои серверы.">
+  <meta property="og:type" content="website">
+  <title>eblaGram — твой мир общения</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="eblaGram — главная">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>ebla<span class="brand-accent">Gram</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav">
+      <a href="#features">Возможности</a>
+      <a href="#ecosystem">Экосистема</a>
+      <a href="#privacy">Приватность</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-cta" href="#download">Скачать <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> НОВЫЙ ВЗГЛЯД НА ОБЩЕНИЕ</div>
+        <h1>Твой мессенджер.<br><span class="gradient-text">Твои правила.</span></h1>
+        <p class="hero-lead">Общайся, создавай свои пространства и выбирай, где живут твои разговоры. Всё необходимое — в одном приложении.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#download">Попробовать eblaGram <span>→</span></a>
+          <a class="button button-quiet" href="https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci" target="_blank" rel="noreferrer">Изучить проект <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-icon">✳</span><span>Windows 10/11 · x64</span><span class="meta-dot"></span><span>Экспериментальная сборка</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Концепт интерфейса eblaGram">
+        <div class="glow glow-a"></div><div class="glow glow-b"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="app-window">
+          <div class="app-top"><div class="window-dots"><b></b><b></b><b></b></div><div class="app-top-title">eblaGram <span>PREVIEW</span></div><div class="top-more">•••</div></div>
+          <div class="app-body">
+            <aside class="app-rail"><div class="rail-logo">e</div><div class="rail-item active">▤</div><div class="rail-item">◎</div><div class="rail-item">◈</div><div class="rail-bottom">⚙</div></aside>
+            <div class="chat-list"><div class="chat-heading">Сообщения <span>＋</span></div><div class="fake-search">⌕ &nbsp; Поиск</div>
+              <div class="chat-row selected"><div class="avatar av-purple">E</div><div class="chat-info"><strong>Команда eblaGram</strong><small>Добро пожаловать в будущее ✨</small></div><time>12:48</time></div>
+              <div class="chat-row"><div class="avatar av-blue">M</div><div class="chat-info"><strong>Миша</strong><small>Скинул тебе обновление</small></div><time>12:31</time></div>
+              <div class="chat-row"><div class="avatar av-orange">D</div><div class="chat-info"><strong>Дизайн · идеи</strong><small>Новый концепт готов</small></div><time>11:56</time></div>
+              <div class="chat-row"><div class="avatar av-green">G</div><div class="chat-info"><strong>GORAM</strong><small>Кошелёк подключён</small></div><time>Вчера</time></div>
+              <div class="chat-row"><div class="avatar av-pink">A</div><div class="chat-info"><strong>Аня</strong><small>Окей, до встречи!</small></div><time>Вчера</time></div>
+            </div>
+            <div class="conversation"><div class="conversation-head"><div class="avatar av-purple">E</div><div><strong>Команда eblaGram</strong><small><span class="online-dot"></span> сообщество</small></div><span class="conv-more">⌕　⋯</span></div>
+              <div class="date-pill">СЕГОДНЯ</div>
+              <div class="message incoming">Привет! Это eblaGram 👋<small>12:46</small></div>
+              <div class="message incoming">Один клиент для разных серверов, знакомый интерфейс и новые возможности.<small>12:47</small></div>
+              <div class="message outgoing">Звучит как мой следующий мессенджер ✨<small>12:48　✓✓</small></div>
+              <div class="composer"><span>☺</span><span>Сообщение...</span><b>➤</b></div>
+            </div>
+          </div>
+          <div class="app-caption">ИНТЕРФЕЙС-ПРЕВЬЮ · ДЕКОРАТИВНЫЙ МАКЕТ</div>
+        </div>
+        <div class="float-card float-server"><span class="float-icon">⌘</span><div><strong>Твои серверы</strong><small>Выбирай сам</small></div><span class="float-check">✓</span></div>
+        <div class="float-card float-wallet"><span class="coin">G</span><div><strong>GORAM</strong><small>Внутренние переводы</small></div></div>
+      </div>
+      <div class="hero-bottom"><span>01 / ПОДКЛЮЧАЙСЯ</span><span>ЛИСТАЙ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ ↓</span><span>СОЗДАН ДЛЯ ТЕБЯ</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Преимущества"><div class="ticker-track"><span>ОДНО ПРИЛОЖЕНИЕ</span><b>✳</b><span>СВОИ СЕРВЕРЫ</span><b>✳</b><span>СВОЯ ЭКОСИСТЕМА</span><b>✳</b><span>БОЛЬШЕ СВОБОДЫ</span><b>✳</b><span>ОДНО ПРИЛОЖЕНИЕ</span><b>✳</b><span>СВОИ СЕРВЕРЫ</span><b>✳</b><span>СВОЯ ЭКОСИСТЕМА</span><b>✳</b><span>БОЛЬШЕ СВОБОДЫ</span><b>✳</b></div></section>
+
+    <section class="intro section-wrap" id="features">
+      <div class="section-kicker">01 — ВОЗМОЖНОСТИ</div>
+      <div class="intro-grid"><h2>Знакомое общение.<br><span class="muted">Новые возможности.</span></h2><p>eblaGram объединяет привычный формат мессенджера с инструментами, которые дают больше контроля над своим цифровым пространством.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-icon purple">◉</div><div class="feature-content"><span class="card-index">01 / СВОБОДА ВЫБОРА</span><h3>Несколько миров.<br>Одно приложение.</h3><p>Переключайся между Telegram, OwpenGram и собственными серверами. Аккаунты и данные разных сетей остаются разделёнными.</p><div class="server-pills"><span><i class="dot dot-blue"></i> Telegram</span><span><i class="dot dot-purple"></i> OwpenGram</span><span><i class="dot dot-green"></i> Custom</span></div></div><div class="server-visual"><div class="server-node node-main">e</div><div class="server-node node-one">T</div><div class="server-node node-two">O</div><div class="server-node node-three">+</div><div class="server-line line-one"></div><div class="server-line line-two"></div><div class="server-line line-three"></div></div></article>
+        <article class="feature-card"><div class="feature-icon blue">✧</div><span class="card-index">02 / ВНЕШНИЙ ВИД</span><h3>Настрой под себя</h3><p>Темы, акценты, оформление и дополнительные настройки интерфейса.</p><div class="theme-preview"><span></span><span></span><span></span><span></span><span></span><b>Aa</b></div></article>
+        <article class="feature-card"><div class="feature-icon green">⌘</div><span class="card-index">03 / РАСШИРЕНИЯ</span><h3>Больше, чем клиент</h3><p>Поддержка плагинов и дополнительных инструментов. Устанавливай только то, чему доверяешь.</p><div class="plugin-preview"><span>✳</span><span>⌘</span><span>◈</span><span>＋</span></div></article>
+        <article class="feature-card"><div class="feature-icon orange">◷</div><span class="card-index">04 / КАЖДЫЙ ДЕНЬ</span><h3>Всё под рукой</h3><p>Сообщения, медиа, каналы, группы и инструменты для комфортного общения.</p><div class="bubble-preview"><i></i><i></i><i></i><b>eblaGram</b></div></article>
+      </div>
+    </section>
+
+    <section class="ecosystem section-wrap" id="ecosystem">
+      <div class="section-kicker">02 — ЭКОСИСТЕМА</div>
+      <div class="ecosystem-head"><h2>Не просто мессенджер.<br><span class="muted">Целая экосистема.</span></h2><p>Создаём пространство, где сервисы дополняют друг друга. И это только начало.</p></div>
+      <div class="ecosystem-list">
+        <a class="eco-item" href="https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci" target="_blank" rel="noreferrer"><div class="eco-symbol eco-ebla">e<span>✳</span></div><div class="eco-copy"><h3>eblaGram <em>DESKTOP</em></h3><p>Главный центр общения. Один клиент — несколько сетей.</p></div><span class="eco-status">ОСНОВНОЙ ПРОДУКТ</span><span class="eco-arrow">↗</span></a>
+        <a class="eco-item" href="https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci" target="_blank" rel="noreferrer"><div class="eco-symbol eco-goram">G</div><div class="eco-copy"><h3>GORAM <em>WALLET</em></h3><p>Внутренние переводы между пользователями поддерживающих серверов.</p></div><span class="eco-status">ВНУТРИ СЕТИ</span><span class="eco-arrow">↗</span></a>
+        <a class="eco-item" href="https://github.com/owpengram" target="_blank" rel="noreferrer"><div class="eco-symbol eco-server">⌘</div><div class="eco-copy"><h3>OwpenGram <em>NETWORK</em></h3><p>Серверная инфраструктура и возможность создавать собственные пространства.</p></div><span class="eco-status">ОТКРЫТЫЙ ПРОЕКТ</span><span class="eco-arrow">↗</span></a>
+        <a class="eco-item" href="https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci" target="_blank" rel="noreferrer"><div class="eco-symbol eco-plugins">✳</div><div class="eco-copy"><h3>PLUGINS <em>EXTENSIONS</em></h3><p>Расширяй возможности клиента с помощью дополнительных модулей.</p></div><span class="eco-status">РАСШИРЕНИЯ</span><span class="eco-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="wallet-section section-wrap">
+      <div class="wallet-panel"><div class="wallet-copy"><div class="section-kicker">03 — ВНУТРЕННИЙ КОШЕЛЁК</div><h2>Твои переводы.<br><span class="gradient-text">Твоя история.</span></h2><p>GORAM — внутренняя валюта поддерживающих серверов eblaGram. Отправляй её собеседникам прямо из чата и проверяй операции в истории кошелька.</p><ul><li><span>✓</span> Переводы между пользователями</li><li><span>✓</span> История операций</li><li><span>✓</span> Подтверждение получателя и суммы</li></ul><small class="wallet-note">GORAM — внутренняя серверная единица учёта. Это не криптовалюта и не банковский счёт. Возможности зависят от сервера.</small></div><div class="wallet-art"><div class="wallet-orb"></div><div class="wallet-card"><div class="wallet-card-top"><span>GORAM WALLET</span><span class="wallet-chip">G</span></div><div class="wallet-balance-label">ВНУТРЕННИЙ БАЛАНС</div><div class="wallet-balance">2 450 <small>GORAM</small></div><div class="wallet-card-bottom"><span>eblaGram ecosystem</span><span>•••• 2048</span></div></div><div class="transaction"><span class="transaction-icon">↗</span><div><b>Перевод отправлен</b><small>@username · только что</small></div><strong>−120 G</strong></div></div></div>
+    </section>
+
+    <section class="privacy section-wrap" id="privacy"><div class="privacy-copy"><div class="section-kicker">04 — КОНТРОЛЬ И ПРИВАТНОСТЬ</div><h2>Твоё пространство.<br><span class="muted">Твой выбор.</span></h2><p>Выбирай инфраструктуру, которой доверяешь. Подключай собственный сервер и держи разные аккаунты отдельно.</p><a class="text-link" href="https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci" target="_blank" rel="noreferrer">Посмотреть исходный код <span>↗</span></a></div><div class="privacy-points"><div><span class="privacy-number">01</span><div><b>Выбирай сервер</b><p>Официальная сеть, OwpenGram или свой сервер.</p></div><span class="privacy-check">✓</span></div><div><span class="privacy-number">02</span><div><b>Разделяй аккаунты</b><p>Данные и идентификаторы разных сетей изолированы.</p></div><span class="privacy-check">✓</span></div><div><span class="privacy-number">03</span><div><b>Проверяй расширения</b><p>Плагины могут выполнять код локально — доверяй только проверенным.</p></div><span class="privacy-check">✓</span></div></div></section>
+
+    <section class="download section-wrap" id="download"><div class="download-card"><div class="download-glow"></div><div class="section-kicker">05 — НАЧНИ СЕЙЧАС</div><h2>Твой следующий<br><span class="gradient-text">мессенджер.</span></h2><p>Попробуй экспериментальную сборку eblaGram для Windows. Скачай приложение, распакуй архив и запусти.</p><div class="download-actions"><a class="button button-primary" href="https://github.com/ruze-developer/owpengram-desktop-client/actions/workflows/eblagram-windows.yml?query=branch%3Afeature%2Feblagram-ci" target="_blank" rel="noreferrer">Открыть сборки Windows <span>↗</span></a><a class="button button-outline" href="https://github.com/ruze-developer/owpengram-desktop-client/tree/feature/eblagram-ci/eblagram" target="_blank" rel="noreferrer">Инструкция по установке</a></div><div class="download-foot"><span>WINDOWS 10 / 11</span><span>64-BIT</span><span>ТЕСТОВАЯ СБОРКА</span></div></div></section>
+
+    <section class="faq section-wrap" id="faq"><div class="section-kicker">06 — FAQ</div><div class="faq-layout"><h2>Есть вопросы?<br><span class="muted">У нас есть ответы.</span></h2><div class="faq-list">
+      <details><summary>Что такое eblaGram?<span>＋</span></summary><p>Экспериментальный настольный мессенджер на основе интеграции exDesktop и OwpenGram. Он объединяет знакомый формат общения с поддержкой нескольких сетей и дополнительными функциями.</p></details>
+      <details><summary>На каких устройствах работает eblaGram?<span>＋</span></summary><p>Текущая интеграционная сборка ориентирована на Windows x64. Поддержка других платформ зависит от дальнейшей разработки.</p></details>
+      <details><summary>Можно ли подключить свой сервер?<span>＋</span></summary><p>Да. Клиент предусматривает добавление собственного сервера по адресу host:port. Возможности и совместимость зависят от серверной реализации.</p></details>
+      <details><summary>Что такое GORAM?<span>＋</span></summary><p>Это внутренняя единица учёта для переводов на поддерживающих серверах. Она не является блокчейн-активом, не имеет гарантированного денежного курса и не предназначена для вывода в фиат.</p></details>
+      <details><summary>Это официальный релиз?<span>＋</span></summary><p>Нет. Сейчас это экспериментальная сборка. Возможны ошибки, а некоторые функции требуют отдельной проверки на совместимых серверах.</p></details>
+    </div></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span>ebla<span class="brand-accent">Gram</span></span></a><p>Один мессенджер.<br>Больше свободы.</p><div class="footer-links"><a href="#features">Возможности</a><a href="#ecosystem">Экосистема</a><a href="#download">Скачать</a><a href="https://github.com/ruze-developer/owpengram-desktop-client" target="_blank" rel="noreferrer">GitHub ↗</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> eblaGram. Независимый экспериментальный проект.</span><span>Создано для общения ✳</span></div><p class="legal-note">Проект основан на exDesktop и Telegram Desktop. При распространении сохраняются соответствующие лицензии и уведомления об авторстве. eblaGram не является официальным продуктом Telegram.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
